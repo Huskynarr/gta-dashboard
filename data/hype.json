@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-28T14:37:41.730Z",
+  "updated": "2026-11-28T23:00:49.714Z",
   "topics": [
     {
       "key": "retail",
       "label": "Handel & Marken",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (Netto OR Edeka OR supermarket OR retailer OR merchandise OR Kooperation OR Vorbestellung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28Netto+OR+Edeka+OR+supermarket+OR+retailer+OR+merchandise+OR+Kooperation+OR+Vorbestellung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 21,
+      "count7d": 40,
       "count24h": 1,
-      "publisherCount": 16,
+      "publisherCount": 28,
       "capped": false,
       "series": [
         {
@@ -17,57 +17,57 @@
         },
         {
           "date": "2026-11-23",
-          "count": 5
+          "count": 7
         },
         {
           "date": "2026-11-24",
-          "count": 8
+          "count": 10
         },
         {
           "date": "2026-11-25",
-          "count": 3
+          "count": 6
         },
         {
           "date": "2026-11-26",
-          "count": 3
+          "count": 6
         },
         {
           "date": "2026-11-27",
-          "count": 2
+          "count": 10
         },
         {
           "date": "2026-11-28",
-          "count": 0
+          "count": 1
         }
       ],
       "items": [
         {
-          "title": "GTA 6 zum Black Friday 2026: Die besten Deals zum Loszocken - CHIP",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMXZObktYSjJ3Vjh0d3lxNVRhZXRPYy1wSTVOd0Q4NWNnWWxaUW44UUZlbWx2Z0VmeXplWS0ya3l1VXNBUk5feHFPZjJKRnhkTk5UM0RWX1Y4bVNpcnB0eC10d04wUEtJT3RvQUh2TmM3RFJjY244cFFMMGEzbjBqdDlxOXVQbE9xUk1XVWViYmFpOXhHdTlza3BGSVpQODlIUkExd3l4LVN1bTZON0l0Rllicm0xLXpMZ2FRSUZCYVlIZlRKTk54WGl6UDUybENtTng2NU53?oc=5",
-          "source": "CHIP",
-          "pubDate": "Fri, 27 Nov 2026 14:44:00 GMT"
+          "title": "«Traum geht in Erfüllung»: Der in Luzern lebende Street-Artist 1010 malt Murals für GTA - Luzerner Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ0x3Q0VaelJFLUlRSnBtT2ZDcFY1aGx2cy1md1BYak9GbFdRRlRvRW04eVAxY3RNdlEtdWd1X1liNzRBanZhY1dicEpJZndRVDUxUE1GbzJhV1RsbG1vMFdQbkhvUFRjel9PMXVJVWxGM3p2aU5oY1pCSVFMNTJwT3EzNjZTUnNkWGt3NFN5T2QtczNsRlhEZEtOaHlRSWVvdnJlZC1yWUxXWWQzT0YxODlkMzdMNGt1Q043dmpJT21wMS1RWm42TlJB?oc=5",
+          "source": "Luzerner Zeitung",
+          "pubDate": "Sat, 28 Nov 2026 04:00:00 GMT"
         },
         {
-          "title": "GTA 6 bei Lidl kaufen: Wer gewartet hat, kann sparen - Giga",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcmNubmNSc2hPUS0yd3hDWUdtZUdZaUNrUkdudThjRzJyUndad1d6a0NYVWp0ajNiaDRPcHd2UUs2T28zZnlTa3VEYm5ReG5BNTE2R25scnFXYW5PMnZtSDU3NkVUeUZTbDhzSW9WTXpiTkUtT0ZJQ1pCSElvSE5MMDZBajhVcFV3NXNQZWdLT19WWkhfSkFOTEFFV0k4MXRCWVF3YVAyVQ?oc=5",
+          "title": "Take-Two Aktie: Rockstar zählt Milliarden an der Kasse - Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaFR3UzFYT0FscGI5Znlzcmw4YXhxREItWTNHc3c3X19mSkNmbDQtYTNFNDBNYWpiYmNsLVhXZTlQbU56WTFYTXJSR2R2MHdidzVIWG51b0Jsc1dqVEtaLXJKSVZwZl81cDZWX1N1REs2ZjJicmNySzhGTThMUFY3Z3VyVm84NW56a25xMWZpVTJOQVBwY0dRVkI1OE15YXYwRHAyQ09ZeFdzdw?oc=5",
+          "source": "Börse Express",
+          "pubDate": "Fri, 27 Nov 2026 18:30:19 GMT"
+        },
+        {
+          "title": "GTA 6 Online: Alles, was wir wissen - EGW.News",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSkUyN3Z3REcxZW1OMGlGSFFReVNtd3dZWFBQTkV1OFFfcFhSaEZvSlhvaDl5RlNXQTR1U1JBOWdyR0E4a0ZfV2FyUmpndzRaUG1Id3dIUVF0SDFHS3pWVm51dGlaTWhvcUQ2SFBmemVDZFhCQ1NPbzI0SkVUQjNiMTlwWV84dw?oc=5",
+          "source": "EGW.News",
+          "pubDate": "Fri, 27 Nov 2026 18:05:57 GMT"
+        },
+        {
+          "title": "Pokémon-Karten: Netto verkauft Destined Rivals Elite-Trainer-Box auf Englisch noch günstiger - Giga",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYkZxa2pUWkpDVS1LMGlTZExfMFBMQ2JQSkpabkljcnVFVE9XYkZ0ZnVvMUQ4OUFFTWhydzBpOWZ2TUpHSldqRWllZjN1bEJYTE5JYWVTbkhzS04yY054NUp3MmduTWZPUnFkMmhXbWFCdnFha1VpV1RuZlMtbnhsZDV1a3VaSlJ5a0RKMGNnQmRGdWtIbXBxckFSOHhQUzVjMDFqQlpPWHVXaW5ScnNvbmRRcFRLTWlmcm84bW8tN3RacDZ1RFVHREJDWnJFOHRoUUhEWHRtX2Z6SWNORjdR?oc=5",
           "source": "Giga",
-          "pubDate": "Fri, 27 Nov 2026 07:22:10 GMT"
-        },
-        {
-          "title": "GTA 6 auf PC & Smartphone spielen - wie es schon jetzt funktioniert - CHIP",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPS1Q3b0JkWFVENGpDcGJuN2lGQ3VrNUp3bDVHMzNNSVl6RUkyN0w4OEJYVW9yejFGUWp6cHZzZlVjcW04UXloVFJsanNVYUV4U2JSMV9CNFo1Y01KdmZOMkpSSzc4UjhoQ3BpZjF6WjRuMEg4RlRERlJsZ0pLS2t4N3pJVU1EbHoyX2VTaU0xMm9rZnBSX2x5SVZ3Nlc5RU5ZdnkyWU0wVHp4eUxTSXlUUlBnbzVzbWR0bU9oV3dOblpVUGc1dHB0NE1GR1BTZWpOWHhsYWtB?oc=5",
-          "source": "CHIP",
-          "pubDate": "Thu, 26 Nov 2026 16:09:00 GMT"
-        },
-        {
-          "title": "GTA VI: Panini bringt offizielle Sammelkarten im Dezember 2026 auf den Markt - DVD-Forum.at",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pTlloTmY2ajVFRGJTRlFYcGdRYzJIZkFCTXZMOVZIX1hkcFVsS2pTNU4xTkpZSUh6c1R0T3ZocU1MR0V6Tm4yN0U0VTVLMDdxNWtTOHhyakx0anE4QThoMFdpRXQ2VTJ0ZXl0MU1tamNvaVk?oc=5",
-          "source": "DVD-Forum.at",
-          "pubDate": "Thu, 26 Nov 2026 09:31:39 GMT"
+          "pubDate": "Fri, 27 Nov 2026 15:12:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-11-28T14:37:41.730Z",
+      "updated": "2026-11-28T23:00:49.714Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -155,23 +155,23 @@
         },
         {
           "date": "2026-11-24",
-          "count": 9
+          "count": 10
         },
         {
           "date": "2026-11-25",
-          "count": 5
-        },
-        {
-          "date": "2026-11-26",
-          "count": 3
-        },
-        {
-          "date": "2026-11-27",
           "count": 6
         },
         {
+          "date": "2026-11-26",
+          "count": 6
+        },
+        {
+          "date": "2026-11-27",
+          "count": 10
+        },
+        {
           "date": "2026-11-28",
-          "count": 0
+          "count": 1
         }
       ]
     },
@@ -181,67 +181,67 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (PS5 OR Xbox OR OLED OR SSD OR hardware OR bundle) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28PS5+OR+Xbox+OR+OLED+OR+SSD+OR+hardware+OR+bundle%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 100,
-      "count24h": 10,
-      "publisherCount": 37,
+      "count24h": 24,
+      "publisherCount": 35,
       "capped": true,
       "series": [
         {
           "date": "2026-11-22",
-          "count": 4
+          "count": 1
         },
         {
           "date": "2026-11-23",
-          "count": 9
+          "count": 3
         },
         {
           "date": "2026-11-24",
-          "count": 13
+          "count": 4
         },
         {
           "date": "2026-11-25",
-          "count": 23
+          "count": 13
         },
         {
           "date": "2026-11-26",
-          "count": 28
+          "count": 30
         },
         {
           "date": "2026-11-27",
-          "count": 18
+          "count": 25
         },
         {
           "date": "2026-11-28",
-          "count": 5
+          "count": 24
         }
       ],
       "items": [
         {
-          "title": "Die PS5 ist doch nicht die beste Konsole für GTA 6 - Giga",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1hHd1RyZy1jYjBNMHp4WTZsT29jWDc3Z1JhRzd3V2tfMjl5bFJ1ZjN6cWNLTFRxM1hCYnVONU9LdUFPNzRha1B3WW9yQ0Q2bjltTzB4bzFqOV9QM1Zhd1NPLXZrY2NLMC1SZllDQVdCM09ucTB2ZDBsQXVfWnhmaEhCUGNfUTQxei1wZ05MVGVsbURnMl94akVIQTZiejFleVU5cU5RZmI?oc=5",
+          "title": "Nach PS5 Pro Jailbreak: GTA 6 läuft mit 4K bei bis zu 120 FPS - www.notebookcheck.com",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLVJ1LUEzVnRDZmpKTGZUM1FrT2gzVjhQM3l0by1Xb195RmVfYjVxSDNxTlBFeGZXZHVFcHZYbGZELTFsVXkzeVp1V3lDTTZ4XzJXOUQ0ems4RzE1WjdwekdTTnlmVEY4eEdCSFhIa1NwYk0xWGUxQWdMRzdfdzZWODlwX1hmY2ZOY2hKd2JuX0lJbGZBbEh2NWdjeXRaZzZUaVBka2xjeHBZdw?oc=5",
+          "source": "www.notebookcheck.com",
+          "pubDate": "Sat, 28 Nov 2026 22:52:00 GMT"
+        },
+        {
+          "title": "GTA 6: Diese 21 Fehler nerven Spieler! Welche Lösungen wirklich helfen - DailyGame.at",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IOUVfZWZMQ1cwQjFGZzR2WTZCWDViM3Jld2w1NWtrdHdtTjlzM2s3UEo1WlU3UG5kS1czMmQwTHptNkMxRWk0M2s1YmlLNXBmUDVZbWxnVlJrTjRRU0FTSlhQSDNabmtuUGpudw?oc=5",
+          "source": "DailyGame.at",
+          "pubDate": "Sat, 28 Nov 2026 21:19:36 GMT"
+        },
+        {
+          "title": "Die Bildrate von GTA 6 auf der PS5 Pro wurde durch das Hacken des Spiels von 60 auf 120 FPS erhöht. - GameGPU",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQVltNFBsMkhEeGRSajQ5NVhPWHBSWTZId3gtS0pyd25fYzZkYmRHcWxWUkJWNzFJNnlReEhULXlpNVpfbVlwVmllTVJETUIzTFlWRjBEZl9MOFRtODlzZ0JSQnl5dUpVOTRJbG9tbE9rLXp4c1pudTF3bE1YUnJTVEw0SXp6LWtpbGxDX0Zjc2d6U05CT3lHdUVyQWhCRENURWJ3YjN4VFMxRXB6RmtGV0VVRW9VU3M?oc=5",
+          "source": "GameGPU",
+          "pubDate": "Sat, 28 Nov 2026 20:13:31 GMT"
+        },
+        {
+          "title": "„Nicht stark genug”: Rockstar erklärt die Schwachstelle von GTA 6 - Giga",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd0pYY3RESWk5V1B2ZkxiWWs4ajY1QkNNZ1ZxQUNlRnFEUnhIWklEcVI3Zm1ZMTMzdzFsVFBRckZXRHRWcDNwNkxvNlcxU2tJZXRTd0ZzdjFUcDRpaHdoY2RhZVk1WHN2VHB4X3Bnbk00SHg1V1ZULVQyWFpyMy0yeU5IX3dCd1NKRXZ0YjJNNXlvbzVjWG1DSE5lamF5RDNnQ0JSQTVzT1JGcFVKRFJjY0ZpUS11eV9h?oc=5",
           "source": "Giga",
-          "pubDate": "Sat, 28 Nov 2026 13:28:00 GMT"
-        },
-        {
-          "title": "GTA 6 auf dem PC: Bastler träumen vom eigenen Port – und laufen direkt vor Take-Twos Wand - PlayFront",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTGZURXZENGpiUWVRMDhwNi1TaW9HU3JqajlXVFhpTkgxaE8zQTlXRzFyamtzc3JoaklRUzAtSUZtWjJxeE1FUTViRVI2UTE2dm81TW9jcXc2WVJvNnloYkpCY1dEcGNid3RZcjl6U1dkZ21hRTBRdTVrT05DUmQ3NUVHemh1OHRVR29ZN0Z1bGhNYlBGbFIzRHJyUGdmSlFldU9aeWM2OEVFWHlHdmc?oc=5",
-          "source": "PlayFront",
-          "pubDate": "Sat, 28 Nov 2026 10:00:00 GMT"
-        },
-        {
-          "title": "Black-Friday-Deal für GTA VI: So zockst du noch heute das Kult-Game - HIFI.DE",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMHN1TGlRSzQ1M1U1UU1mcFlOQ0drUjZHbG93V3c5MWxuN0l4OGUyTGlvVm8weFlicFhaWFBRQUdVWk5mU2xpaFl4bmZ4ZE1iMXBkVnNMdXpmUDVUX3R6NHdESlNia1FFSWhXVVNhOHo4cko1UGhpM2xoelk2cmlUbTJSMThHRnFzZ1p1Rmo2NHhxWDVMdkExNk1XTTlscTQ?oc=5",
-          "source": "HIFI.DE",
-          "pubDate": "Sat, 28 Nov 2026 09:36:38 GMT"
-        },
-        {
-          "title": "GTA 6: PS5-Spieler macht einen großen Fehler, den ihr unbedingt vermeiden müsst - Giga",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVnc5Z1VBRWJIMTg0aEpLQXg4SF84S1NFWHUyUlN5Qzdaa3JWTzB2MmhlWFNYd2NRc2lKaTNnRkQ1OU1XTl9Tck1uVmpKQk1UeGhTR0JxdzRmNElmUEpkaEJId0lRd3R5Z25QYW9sNGlnZlNHOVlwclFiUjRWWTY4eG0xUEZpUEZvUjRYdTJHSUV6S210RjY5LWFoLTd3RTJJaHVscGQ5UE5rUXlEcjktTGFJei1RT09EZmFod0RrdE81N1ZvTGlOejZSSUhOZw?oc=5",
-          "source": "Giga",
-          "pubDate": "Sat, 28 Nov 2026 07:39:44 GMT"
+          "pubDate": "Sat, 28 Nov 2026 19:24:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-11-28T14:37:41.730Z",
+      "updated": "2026-11-28T23:00:49.714Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -345,7 +345,7 @@
         },
         {
           "date": "2026-11-28",
-          "count": 5
+          "count": 24
         }
       ]
     },
@@ -354,9 +354,9 @@
       "label": "Creator & Social",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (YouTube OR Twitch OR TikTok OR streamer OR creator OR viral) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 41,
-      "count24h": 5,
-      "publisherCount": 29,
+      "count7d": 39,
+      "count24h": 3,
+      "publisherCount": 27,
       "capped": false,
       "series": [
         {
@@ -365,11 +365,11 @@
         },
         {
           "date": "2026-11-23",
-          "count": 5
+          "count": 4
         },
         {
           "date": "2026-11-24",
-          "count": 5
+          "count": 4
         },
         {
           "date": "2026-11-25",
@@ -402,9 +402,9 @@
           "pubDate": "Sat, 28 Nov 2026 10:00:00 GMT"
         },
         {
-          "title": "Song-Revival dank „GTA VI“: Sylvie Vartans Hit aus den 80ern geht viral - exxpress",
+          "title": "Song-Revival dank „GTA VI“: Sylvie Vartans Hit aus den 80ern geht viral - Exxpress",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmtvb3hVSDk0TTdXMTZjbWJJa2dJcmdrQU9IaTQ1YUJZRjM4WF9mTWRaajRiMUhUVGRiTm9CN3JxMEJXNHBXVWJBcmtTaGg0MTYwMk9yWU9wQ21tbGNxSjZnLUN3MHV3akxEZ01UNDROODY1eGhVN2Y1Z3dpRktjdlFTSGp0M0UzYVROX1U1UDZNYUtXdFcyM3Q3WWxnbW5P?oc=5",
-          "source": "exxpress",
+          "source": "Exxpress",
           "pubDate": "Sat, 28 Nov 2026 08:30:01 GMT"
         },
         {
@@ -415,7 +415,7 @@
         }
       ],
       "status": "ok",
-      "updated": "2026-11-28T14:37:41.730Z",
+      "updated": "2026-11-28T23:00:49.714Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -529,40 +529,46 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (preload OR download OR launch OR edition OR Speicherplatz OR Veröffentlichung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28preload+OR+download+OR+launch+OR+edition+OR+Speicherplatz+OR+Ver%C3%B6ffentlichung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 100,
-      "count24h": 9,
+      "count24h": 4,
       "publisherCount": 43,
       "capped": true,
       "series": [
         {
           "date": "2026-11-22",
-          "count": 6
+          "count": 4
         },
         {
           "date": "2026-11-23",
-          "count": 16
+          "count": 10
         },
         {
           "date": "2026-11-24",
-          "count": 23
+          "count": 26
         },
         {
           "date": "2026-11-25",
-          "count": 19
+          "count": 21
         },
         {
           "date": "2026-11-26",
-          "count": 16
-        },
-        {
-          "date": "2026-11-27",
           "count": 17
         },
         {
+          "date": "2026-11-27",
+          "count": 18
+        },
+        {
           "date": "2026-11-28",
-          "count": 3
+          "count": 4
         }
       ],
       "items": [
+        {
+          "title": "GTA 6: Diese eine Einstellung solltet ihr unbedingt noch vor Spielstart ändern - 4P.de",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQWphZjRYcExvNkRDM2VWbFh2TGZ1VGJuZXZ1RGMxamJLTnRxT3BCR3pUZFdwZUdYUnR2WmVmMlN3UXJMeDdzd3h6bFAzUFpRYng5SmNpQUFBeXJBVWEwR1NCOGxoYXQyeU11RXBWaUtIRmxlaVpTRmZRSHd2V0dhV1Y1aldOdm5YUkZzN0xKQQ?oc=5",
+          "source": "4P.de",
+          "pubDate": "Sat, 28 Nov 2026 18:23:39 GMT"
+        },
         {
           "title": "GTA VI: PlayStation-Rekord mit 39 Mio. PS5-Spielern - NeoTeo",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUt6RVJ1QVpQaXBXRXk4Umx0LXhTMjN0dVBubmljSFoyNTBtWVZSV2lZalotMUxIZEowSHBmR3lIX09OVFQxM1VjQmdFV3g1aU5kbWItNEhDS1hXQnBtR3dycGUzalVxVlpOUzRGTVRYclpHYXJXMENucWs2STZNV2UxRnZaazBSdVFXZnExS0p3Zw?oc=5",
@@ -580,16 +586,10 @@
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kekRESGJrR3UtQUdXckZaNy16OUNLOFMyN0g2SlJaRWF2RXE1azJkZjBfdko3M2g0WmpmaERQWWxPUnFUWHdjRmh4b1MwRVpxQ3YyYkxESTI4Qy10US04dmpKdXl3WEZGdmgteXFuc0R0ZDJYc1ZobVByZGY?oc=5",
           "source": "Vietnam.vn",
           "pubDate": "Sat, 28 Nov 2026 04:19:23 GMT"
-        },
-        {
-          "title": "GTA 6 auf PC & Smartphone spielen - so geht's - CHIP",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZVROUU9rVE5LRUxSRzhmaTdUSmh1eXllVkVBMHBOVXZIdkVibzJZN1RZQk1RSlFzZy1OdW9rel91V2RtVHhnZUhLci1Bakktb0xna2hxSmpFZU5fdE9ObzhKTWFCd1ZXb09MczdFMFA1QWVocUFGMklqekNxODJDSXVnOFJvRmJHbHExNWIxS3E1LW1vbWwtOEl4OWRUUU1BNFpQYmtNZjk2MnFBaGVMdEROd1VvdW9Q?oc=5",
-          "source": "CHIP",
-          "pubDate": "Fri, 27 Nov 2026 19:20:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-11-28T14:37:41.730Z",
+      "updated": "2026-11-28T23:00:49.714Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -693,7 +693,7 @@
         },
         {
           "date": "2026-11-28",
-          "count": 3
+          "count": 4
         }
       ]
     }
@@ -1298,6 +1298,13 @@
       "at": "2026-11-28T14:37:41.718Z",
       "version": "hype-v1",
       "score": 100,
+      "coverage": 2,
+      "signature": "news+reddit"
+    },
+    {
+      "at": "2026-11-28T23:00:49.701Z",
+      "version": "hype-v1",
+      "score": 55,
       "coverage": 2,
       "signature": "news+reddit"
     }
