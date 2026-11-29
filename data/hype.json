@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T14:38:32.878Z",
+  "updated": "2026-11-29T23:25:11.613Z",
   "topics": [
     {
       "key": "retail",
@@ -7,13 +7,13 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (Netto OR Edeka OR supermarket OR retailer OR merchandise OR Kooperation OR Vorbestellung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28Netto+OR+Edeka+OR+supermarket+OR+retailer+OR+merchandise+OR+Kooperation+OR+Vorbestellung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 21,
-      "count24h": 1,
+      "count24h": 0,
       "publisherCount": 16,
       "capped": false,
       "series": [
         {
           "date": "2026-11-23",
-          "count": 5
+          "count": 4
         },
         {
           "date": "2026-11-24",
@@ -25,7 +25,7 @@
         },
         {
           "date": "2026-11-26",
-          "count": 4
+          "count": 5
         },
         {
           "date": "2026-11-27",
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "updated": "2026-11-29T14:38:32.878Z",
+      "updated": "2026-11-29T23:25:11.613Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -185,67 +185,67 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (PS5 OR Xbox OR OLED OR SSD OR hardware OR bundle) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28PS5+OR+Xbox+OR+OLED+OR+SSD+OR+hardware+OR+bundle%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 100,
-      "count24h": 9,
+      "count24h": 15,
       "publisherCount": 36,
       "capped": true,
       "series": [
         {
           "date": "2026-11-23",
-          "count": 9
+          "count": 4
         },
         {
           "date": "2026-11-24",
-          "count": 16
+          "count": 4
         },
         {
           "date": "2026-11-25",
-          "count": 11
+          "count": 6
         },
         {
           "date": "2026-11-26",
-          "count": 24
+          "count": 25
         },
         {
           "date": "2026-11-27",
-          "count": 20
+          "count": 26
         },
         {
           "date": "2026-11-28",
-          "count": 15
+          "count": 20
         },
         {
           "date": "2026-11-29",
-          "count": 3
+          "count": 15
         }
       ],
       "items": [
         {
-          "title": "PS5 dank GTA 6 fast überall vergriffen: Doch mit diesen Tarifen bekommt ihr die Konsole - Netzwelt",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdm5CVzNUS0hKcHJZR3Jhb2QzRDdIYW1LVm5hUXVsd0pvVzVDSElLNFBTak5QX2dJYUduM1FPNGpsRFByelpVNEw3Y0RPRkM0ZGtVWTIwTU5IbTZZbDJFR3AxSmlpWnlueVZCZF9RNDdNd3hIQklXVlFsN3N3UDdyV0U2d3Y2NElJUVhHYTZPdld4MnBWOFg2cVJxeFByRkhQM2xwUk5VVy12M1lQUWVveQ?oc=5",
-          "source": "Netzwelt",
-          "pubDate": "Sun, 29 Nov 2026 11:45:00 GMT"
+          "title": "GTA-6-Grafikvergleich: Trailer und Retail-Version - NeoTeo",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR0o2LUdEczdYWTZYR0NWR3FuRGVYREVMNENNeW9lUmVUSnM3OTY0dDBsb1NseW9RYUFiMm83T285QmUwZGpmeEY2LWVfMGdmWTg2bXlqRGxXZmJpZXRnM3g0YThjQmRIU1ZSeWJVTHUwTXlQZkc0QVZmeXBfQnk2TXd3?oc=5",
+          "source": "NeoTeo",
+          "pubDate": "Sun, 29 Nov 2026 22:03:35 GMT"
         },
         {
-          "title": "GTA 6 läuft auf modifizierter PS5 Pro wohl mit über 50 FPS - Allround-PC",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZjNzcGIyek02Z1FtN1pPN3lPS1lrOU50eXFsM1hZQjFvUEZpbFpGVHg1QWFKSmxxWll0UVVOeEt3ajNzVUZMLVdwM04zdEliZUNzdVRQVmpUb1dqQXdkR21OU25SZXJfdm1MRG9Kc05fRVFrdk04T1dELU9VM3hmWERpLTd4VkVHVFY3OGladnZGODJlOE5MaThPR25YQQ?oc=5",
-          "source": "Allround-PC",
-          "pubDate": "Sun, 29 Nov 2026 06:24:00 GMT"
+          "title": "GTA 6 auf Xbox One, Smartphone und Handheld spielen – so funktionieren Xbox Cloud Gaming & Remote Play - TopTechNews",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV0xXTlJqdExYMmlQU09PdzlwRDlDN3F5VEhtOGdiaElhd0tPLTZTVV9nVy1scnJrQmhmcWlOTlhTMFV6RzdXdTNaR3dVa1I3UHFGWWNLSFVUbUJsU3UteG9GeU5pS19VZURhUXEtaWxuTllzZmpnQ0k0aUg4RHRKamNXUFlBX29abk4zQ0pEcGV6Y2Z3Qnc4R0lTaWFiQmdCS1QtaXF3T2tuTEJhcWhrdURTeXBZemtyemNmeDdsYlNvbUpvMjdjWmVFcUIzQV9oU0E?oc=5",
+          "source": "TopTechNews",
+          "pubDate": "Sun, 29 Nov 2026 20:49:06 GMT"
         },
         {
-          "title": "Black Friday GTA VI: So zockst du das Kult-Game noch heute - HIFI.DE",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeE1CdGpFNXlqbXFNeGNTTkp4NHM2bDlVMVNBUmU2bGN0RXQ1MkJnY2JTTVlacGNSZEwyLXh1c2tKb0VtbFNtNU01dXpUekhkV1FiMmNERGJaaDN0R2FkTHpRWUxlYkJhang5NlE0SzNNeXM2LWFWNHRzaWpTZ3c4V1MwMUw5VFhWd0ZsSFFaRk85ZDdITllvRXcyNHA4X3M?oc=5",
-          "source": "HIFI.DE",
-          "pubDate": "Sun, 29 Nov 2026 00:35:34 GMT"
+          "title": "GTA 6 : Warum Rockstar bewusst auf die Kettensäge als Waffe verzichtet hat - PC Games Hardware",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTRnak9hWkJ0aU5hdlRvX3pKUmZZRS1kSlhBTkRPWGM2ZlhmNFZlZkUzcW5UNHlianI2dDlHejN3bVJBLTE4NVRMQjY3bzdwN0dtSXNXdWw4aUhXaWVFMThzdnMxQWpZZVlpS29nUURMN0t3QVBBSXhCYTl2UmZYMG5lejhuX0xqNm1TUEZZT3pWTzBqaWd5Wlg1azdwVTZ5eWhaSzkyQkh2ZEk?oc=5",
+          "source": "PC Games Hardware",
+          "pubDate": "Sun, 29 Nov 2026 18:30:00 GMT"
         },
         {
-          "title": "„Nicht stark genug”: Rockstar erklärt die Schwachstelle von GTA 6 - Giga",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd0pYY3RESWk5V1B2ZkxiWWs4ajY1QkNNZ1ZxQUNlRnFEUnhIWklEcVI3Zm1ZMTMzdzFsVFBRckZXRHRWcDNwNkxvNlcxU2tJZXRTd0ZzdjFUcDRpaHdoY2RhZVk1WHN2VHB4X3Bnbk00SHg1V1ZULVQyWFpyMy0yeU5IX3dCd1NKRXZ0YjJNNXlvbzVjWG1DSE5lamF5RDNnQ0JSQTVzT1JGcFVKRFJjY0ZpUS11eV9h?oc=5",
-          "source": "Giga",
-          "pubDate": "Sat, 28 Nov 2026 19:24:00 GMT"
+          "title": "GTA 6 im Test: Mein Fazit nach einer Woche - mobiFlip",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nLVdYNk5sd0xvX1hQbmhacW1BaUVUYTNoTDZTa2lZb2ZZRjRMTVZiaTVrTFVSa0pMYjNFczY2VmJXak5vYWpidnZ6ZWRlX25ndG1xcHdSdmVCWlBmQVRwLW9FMGo3Q2xnQmVDNHdQMEVodllq0gF6QVVfeXFMTWNvNjVoRXhCRVNpVFRDbnAydDI2azFGcGhsTkZpU3Z5SG9hb25va0dUdDRveEE1c0V3WWM4WENRbTRNLUFKbXBZYm5reGpsMXJzWXVsMTBIQmRWbGJnT2g0NzkyMmp3d0pJTW5lendxaDVQLWZUaGd2ZEE?oc=5",
+          "source": "mobiFlip",
+          "pubDate": "Sun, 29 Nov 2026 17:00:44 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-11-29T14:38:32.878Z",
+      "updated": "2026-11-29T23:25:11.613Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -353,7 +353,7 @@
         },
         {
           "date": "2026-11-29",
-          "count": 3
+          "count": 15
         }
       ]
     },
@@ -362,8 +362,8 @@
       "label": "Creator & Social",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (YouTube OR Twitch OR TikTok OR streamer OR creator OR viral) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 36,
-      "count24h": 2,
+      "count7d": 33,
+      "count24h": 1,
       "publisherCount": 23,
       "capped": false,
       "series": [
@@ -381,7 +381,7 @@
         },
         {
           "date": "2026-11-26",
-          "count": 10
+          "count": 8
         },
         {
           "date": "2026-11-27",
@@ -393,7 +393,7 @@
         },
         {
           "date": "2026-11-29",
-          "count": 2
+          "count": 1
         }
       ],
       "items": [
@@ -402,12 +402,6 @@
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ0ZsSFZ5eEZxWV9ud29kWjlXczhwelpHY0dOclpFa1JEWWV0ZWZpYUk1RUdBQlkyUmhFdmdVV2RFRXQzSnIxNU1xTVZSVDgyUjNNMEg2R0lwanR1c2FTZnlJZy0yOUs5RExabml6VHRKSG5mX1Z5Q2VjX2ozZktzaG1STHFRRmNxeldXMmNfc3pRQVNsR3dBRDQ3Q0tQUkFfeFk4Vg?oc=5",
           "source": "PC Games (DE)",
           "pubDate": "Sun, 29 Nov 2026 13:00:00 GMT"
-        },
-        {
-          "title": "‘GTA 6’ Release Time Revealed: What Time Can You Start Playing ‘Grand Theft Auto VI’? - IMDb",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wb2MwSUNaRWV0dzY3RTFtZXVQN1ZJV0J3VjBzbDhKamRpVE16ZmNWajgwU0w1ZHB4OUhEQnoxeHMwYzlFblpFdWtVWDBSTEZrdGc?oc=5",
-          "source": "IMDb",
-          "pubDate": "Sun, 29 Nov 2026 11:30:10 GMT"
         },
         {
           "title": "GTA 6-Erfolg, aber keine Einigung: Rockstar stoppt die Gewerkschaft - PC Games (DE)",
@@ -420,10 +414,16 @@
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVVaY3Zuem9IRGNvX1luZlVlcmoxWVNhdWY0anZESE5XbHdZbXdLX3BfTFo1SzNMNlJLMFJNSXRQZlJtS3FpRlVPN3BTcEdiLWJBMTJ0a1IxREhuajBpSVdoSUlHdGZOeXhHSTE2SDQ1cmJaY21qVWdrU0tYVmxyX3ZZN3FnMkpsZG9MQnVSMFZXYzFETU05ZUZDTFpuQjdYQk9RM1ZBRWZ1X1c2d2c?oc=5",
           "source": "XboxDynasty",
           "pubDate": "Sat, 28 Nov 2026 10:00:00 GMT"
+        },
+        {
+          "title": "Song-Revival dank „GTA VI“: Sylvie Vartans Hit aus den 80ern geht viral - exxpress",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSmtvb3hVSDk0TTdXMTZjbWJJa2dJcmdrQU9IaTQ1YUJZRjM4WF9mTWRaajRiMUhUVGRiTm9CN3JxMEJXNHBXVWJBcmtTaGg0MTYwMk9yWU9wQ21tbGNxSjZnLUN3MHV3akxEZ01UNDROODY1eGhVN2Y1Z3dpRktjdlFTSGp0M0UzYVROX1U1UDZNYUtXdFcyM3Q3WWxnbW5P?oc=5",
+          "source": "exxpress",
+          "pubDate": "Sat, 28 Nov 2026 08:30:01 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-11-29T14:38:32.878Z",
+      "updated": "2026-11-29T23:25:11.613Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -540,10 +540,10 @@
       "label": "Release & Download",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (preload OR download OR launch OR edition OR Speicherplatz OR Veröffentlichung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28preload+OR+download+OR+launch+OR+edition+OR+Speicherplatz+OR+Ver%C3%B6ffentlichung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 100,
+      "count7d": 62,
       "count24h": 6,
-      "publisherCount": 43,
-      "capped": true,
+      "publisherCount": 35,
+      "capped": false,
       "series": [
         {
           "date": "2026-11-23",
@@ -551,19 +551,19 @@
         },
         {
           "date": "2026-11-24",
-          "count": 26
+          "count": 10
         },
         {
           "date": "2026-11-25",
-          "count": 18
+          "count": 4
         },
         {
           "date": "2026-11-26",
-          "count": 17
+          "count": 12
         },
         {
           "date": "2026-11-27",
-          "count": 20
+          "count": 16
         },
         {
           "date": "2026-11-28",
@@ -571,10 +571,22 @@
         },
         {
           "date": "2026-11-29",
-          "count": 4
+          "count": 6
         }
       ],
       "items": [
+        {
+          "title": "Take-Two Aktie: Anleger lauern auf GTA VI für den PC - Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdnNJS3JJczN2MHhubzlqdkFJX2c0WWNNYURMdUZQSXlEWk5RYnBHMERmUjdBekt6cktTTDlETlhPeWRwZ1hTY0R4Qjd6QlRRay15eUZWRl9kZ3NOdlpWUjdZOXZ1dWMwRDIyWHdOYjJXaTQwM0R5aTQ2X0JadGtvS09sYll0S3BpU0ZLTFhpSVhTdUNMbjlDTUUyN1N2WG14OEVnU21IQQ?oc=5",
+          "source": "Börse Express",
+          "pubDate": "Sun, 29 Nov 2026 16:54:08 GMT"
+        },
+        {
+          "title": "GTA VI wird in Schachteln ohne Disc verkauft: Fast 400.000 Exemplare in Frankreich - Informat.ro",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmk4cENvdERYQ3lNUkZ0T3JlV2tvWHdaX1JrZTdIY1ByUzhFQndIcWdjSkktbEgzZzF5VjluSGZkUTlBRXJuYVFxWXFZM1NGcEYxZG9VZWRnMkRIbHZqTE5TMUVjc3pWZ3RkRDdGdXJuMzFlY0xhVVM5cWlmM3p0dUJIWk5YY2U3Q0dFYlRVdXNXOEhrZ3RKaklJS1BqZw?oc=5",
+          "source": "Informat.ro",
+          "pubDate": "Sun, 29 Nov 2026 16:39:48 GMT"
+        },
         {
           "title": "GTA 6: Launch-Woche zieht fast ein Drittel der Gaming-Aufmerksamkeit auf sich - zulasten von Live-Service-Spielen - PLAY3.DE",
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdE1ieWdOanZYSGRaZjFFcXNQSUhmOERUSHpZQVhxUUQyQlRiVTdjNExMdW42bWFPT2IxdFpldzhERG1SS1IzVzB3cUZBTmFRUXlQZ0E0SE43eERsd2o4ZUJobWRfaUNiRlAtN0tRWDY4ZTU0OGw3YlBxTXI4cDIxdGhGUGdpQlJGdmNnQXowN1dLNHl2QXk1dmM2aXRGaERzZ192bDI4anBhbEVhSGpsN3VYSVV0QnNLTkFRTk0xdmh0RWVXNGotTm5QSFl2elRiQU8wazg3emI1NGM?oc=5",
@@ -586,22 +598,10 @@
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNemFscDF0V1BfbDFEZ0p5b1hjSVB1TGlaZjBnYmFVMDNWZWJFNWZ4WXUzN1VwWXRJUWttNjNXUVVBUi1Qb3k5dFNELU1KaDA1X1hWd2ljTWhQUS1kcXR6N0xEcjBKdzJreFRQcG1yZDNYR2ZiNWRaeGtTWUp2bllWNFNqQmItSE9CMmJGLUNTVG1aMURDMmxoY3l5MDhabk50TDBqOHV6aFJwTnVzajYzenhpMEw?oc=5",
           "source": "XboxDynasty",
           "pubDate": "Sun, 29 Nov 2026 08:13:00 GMT"
-        },
-        {
-          "title": "Die Verkaufszahlen zu Grand Theft Auto VI aus Japan – und einige Einordnungen dazu - jpgames.de",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa3p0VmRuQktMNzVYSFFKMHR5VUllMUxudmUySGd2bHpaMHE2WjVZeGxyXzduMTFDUEtfVzQ5Wm5oQ2ZORGsxTWx1bVZrYmRpd2d3MGxPTTRCeHpQVzZJbnNlNkhDOG5nd1kzMnZmOHhYZHJ1SWdmYl9BMDF4YmVyWEZtU3hLUE5pODVDMFNtSlNnc25nT19UdU5vdThwQ0dESGc?oc=5",
-          "source": "jpgames.de",
-          "pubDate": "Sun, 29 Nov 2026 06:34:51 GMT"
-        },
-        {
-          "title": "Hermès-Taschen und Nike-Schuhe profitieren vom GTA VI-Hype. - Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12b09MWWVsTDNUeHlBTGtGUzNlRGhRV2xQZ3oxXzF6TmIxV2xEWGJHZkJYdWQtaG9KZmFpSXNaTzJFRjRRTFNoMzcxMm0xclZtREZwVnl4Sk1MX1JWUm5obDZvdnJ6NWpsY1Z4OEFMU1RFdlQ2WU9SOQ?oc=5",
-          "source": "Vietnam.vn",
-          "pubDate": "Sun, 29 Nov 2026 01:10:45 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-11-29T14:38:32.878Z",
+      "updated": "2026-11-29T23:25:11.613Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -709,7 +709,7 @@
         },
         {
           "date": "2026-11-29",
-          "count": 4
+          "count": 6
         }
       ]
     }
@@ -1328,6 +1328,13 @@
       "at": "2026-11-29T14:38:32.874Z",
       "version": "hype-v1",
       "score": 100,
+      "coverage": 2,
+      "signature": "news+reddit"
+    },
+    {
+      "at": "2026-11-29T23:25:11.610Z",
+      "version": "hype-v1",
+      "score": 57,
       "coverage": 2,
       "signature": "news+reddit"
     }
