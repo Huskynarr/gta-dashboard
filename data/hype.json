@@ -1,35 +1,31 @@
 {
-  "updated": "2026-11-30T17:32:58.565Z",
+  "updated": "2026-12-01T07:58:53.132Z",
   "topics": [
     {
       "key": "retail",
       "label": "Handel & Marken",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (Netto OR Edeka OR supermarket OR retailer OR merchandise OR Kooperation OR Vorbestellung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28Netto+OR+Edeka+OR+supermarket+OR+retailer+OR+merchandise+OR+Kooperation+OR+Vorbestellung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 30,
-      "count24h": 2,
-      "publisherCount": 22,
+      "count7d": 22,
+      "count24h": 4,
+      "publisherCount": 14,
       "capped": false,
       "series": [
         {
-          "date": "2026-11-24",
-          "count": 6
-        },
-        {
           "date": "2026-11-25",
-          "count": 3
+          "count": 1
         },
         {
           "date": "2026-11-26",
-          "count": 5
+          "count": 3
         },
         {
           "date": "2026-11-27",
-          "count": 11
+          "count": 10
         },
         {
           "date": "2026-11-28",
-          "count": 2
+          "count": 0
         },
         {
           "date": "2026-11-29",
@@ -37,15 +33,25 @@
         },
         {
           "date": "2026-11-30",
-          "count": 2
+          "count": 3
+        },
+        {
+          "date": "2026-12-01",
+          "count": 1
         }
       ],
       "items": [
         {
-          "title": "Mit einer Spende für die \"Bergziege\" ruft sich Terranigma wieder in Erinnerung - jpgames.de",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOclBYM2NVa2trbGZyR0tIT2k5ZFBpZHFJcDU3U1VDSkxhUTRQQWtEWFJEX2RzcHJQM21hYnlaZnRmRWRZTXlmbW5IZWVaWm85LTcwSVBnREtnZC1KcFFldnpUMjVHekJ5NUdSU2ozSTV0ZF80VGI3a0VMM2xPSGNLcC1NT0ZNNXk5c2l4NFdOWlcxbGdMU1hXaGU0b1JFVGxaWVlyZFJpQ1o?oc=5",
-          "source": "jpgames.de",
-          "pubDate": "Mon, 30 Nov 2026 15:43:05 GMT"
+          "title": "Cultural Marketing: Wie Nestlé die GTA-VI-Welle mit Kitkat surft - Lebensmittel Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMmltRjJjNDdjdjdLVUR1TlNkRXpUdWRYU1NTa2RLM2Vvc3VSZUZwc2VuUHltYmw5OU1EdEN0VGpzNXg0QTVfSzZoTURJNGQyUmJ4T1JOLXp2cXpsM0VaeFhYX19wc2g1bGdYWDQxSE5PLXN1d29pcTRXRFBOQjdTUVhPd1JxWTdfTFhETVRSMEdIRlNPNmkxeHpEQ2hscVE4OHl3YUR6bkNvZjNHdFpvX0JEWTRQdjVuUnhzV3Q4dlZ4UDd6clE?oc=5",
+          "source": "Lebensmittel Zeitung",
+          "pubDate": "Tue, 01 Dec 2026 07:00:00 GMT"
+        },
+        {
+          "title": "GTA 6 für den PC: Was über den Release bekannt ist - Call of Duty Infobase",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUnZzV2VFMFBsMzNXR0ZMazRzbkE3SWUxd1BsQkdUd2tRMWZEcGNjT1pGZ2RTUE9ySm8wOVpVajI1VDM3T2NQclJWamRGUE9aNGFqUV9YM1ZNcXQ2V3FrQ0tmVnA4OXZXVmR4LWZUSW0wVTBrMFFzU0ZieHc1RDh1eFJ3Y2xPMm9UM2ZEQ3pn?oc=5",
+          "source": "Call of Duty Infobase",
+          "pubDate": "Mon, 30 Nov 2026 20:27:13 GMT"
         },
         {
           "title": "GTA-6-Controller fast überall ausverkauft: Hier gibt es sie noch - CHIP",
@@ -54,20 +60,14 @@
           "pubDate": "Mon, 30 Nov 2026 12:05:00 GMT"
         },
         {
-          "title": "GTA 6 am Black Friday 2026: Die besten Deals zum Loszocken - CHIP",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUHFlSnpZZHNRV0VXcXBmV2l1S3l2Ym5fM1otbkl1YkZPanhuTGZIcG44QlE2MkNDZ0lYMmxJb09FckhWVzVITHRUOWtCdGk3MG1EeTh5Nmh2MFVHTGJpYWZoX2d3dDRBT0xQM245bDRwZEloUnR2ZHcxa0ZrWVFNUXlvbDI2ZGkyLTR1bl9WTm1pUGdkdFlMZC1iX0poOUQ2c2ZaaW9LTzQ2VjEwS0VXcVJ5UkF0cnJPNER2UzdOSzBrakpXbHhHeTdQTzFsdVJibzJtYTlmOFB0UQ?oc=5",
-          "source": "CHIP",
-          "pubDate": "Sat, 28 Nov 2026 17:03:00 GMT"
-        },
-        {
-          "title": "«Traum geht in Erfüllung»: Der in Luzern lebende Street-Artist 1010 malt Murals für GTA - Luzerner Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ0x3Q0VaelJFLUlRSnBtT2ZDcFY1aGx2cy1md1BYak9GbFdRRlRvRW04eVAxY3RNdlEtdWd1X1liNzRBanZhY1dicEpJZndRVDUxUE1GbzJhV1RsbG1vMFdQbkhvUFRjel9PMXVJVWxGM3p2aU5oY1pCSVFMNTJwT3EzNjZTUnNkWGt3NFN5T2QtczNsRlhEZEtOaHlRSWVvdnJlZC1yWUxXWWQzT0YxODlkMzdMNGt1Q043dmpJT21wMS1RWm42TlJB?oc=5",
-          "source": "Luzerner Zeitung",
-          "pubDate": "Sat, 28 Nov 2026 04:00:00 GMT"
+          "title": "Grand Theft Auto VI : 420 Millionen Stunden – Streaming-Konkurrenz soll pulverisiert sein - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUnh6VHozWDNCUmhseFFhWko3bExObnZxV1p6ZWYxdWZtcVROVklpVUtKUFJobVBPRTd4X0tGanl2SlRYSjRVaTI4ZFJsWks5bkhhcGtRZkRqOVRPdGlQSUJtbVRmbnBSd0FiaXRGczFPS0RWMTRHQXZnTTBMM1FtU21CZC1vZ1FwSnZvMlkyZXFCaXdIc0E4b2loQkxCTEdCZVp1RXR0RUM2Z21oZmZEUDZXM2N0d0Y5SHc?oc=5",
+          "source": "XboxDynasty",
+          "pubDate": "Mon, 30 Nov 2026 10:00:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-11-30T17:32:58.565Z",
+      "updated": "2026-12-01T07:58:53.132Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -179,7 +179,11 @@
         },
         {
           "date": "2026-11-30",
-          "count": 2
+          "count": 3
+        },
+        {
+          "date": "2026-12-01",
+          "count": 1
         }
       ]
     },
@@ -189,17 +193,13 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (PS5 OR Xbox OR OLED OR SSD OR hardware OR bundle) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28PS5+OR+Xbox+OR+OLED+OR+SSD+OR+hardware+OR+bundle%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 100,
-      "count24h": 42,
+      "count24h": 47,
       "publisherCount": 36,
       "capped": true,
       "series": [
         {
-          "date": "2026-11-24",
-          "count": 6
-        },
-        {
           "date": "2026-11-25",
-          "count": 3
+          "count": 4
         },
         {
           "date": "2026-11-26",
@@ -207,49 +207,53 @@
         },
         {
           "date": "2026-11-27",
-          "count": 14
-        },
-        {
-          "date": "2026-11-28",
-          "count": 16
-        },
-        {
-          "date": "2026-11-29",
           "count": 9
         },
         {
+          "date": "2026-11-28",
+          "count": 12
+        },
+        {
+          "date": "2026-11-29",
+          "count": 8
+        },
+        {
           "date": "2026-11-30",
-          "count": 39
+          "count": 48
+        },
+        {
+          "date": "2026-12-01",
+          "count": 4
         }
       ],
       "items": [
         {
-          "title": "Grand Theft Auto VI : Casino-Türen bleiben zu – Rockstar erklärt warum - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1hnRTBNUjFrM1ZsaFE0Tk1SMW5SbmkxNlIwYWJ0TFVtUzVCQVRMNkl6VXVRd19pRk53NTlzMl9vSXE5WlA5eUFpN3NGdEtEdUdxYVluMkFzWjBwdExKc3hHVXk2NjY3RURhbnpsc0d6Q3hmMUZXcjhZRkFQMGpBbzZIWlhnaHcwVVZRQzM5cjljM1lvdWFtc0ZLaEZHeW1iTXIw?oc=5",
+          "title": "GTA 6 bringt die PS5 an ihre Grenzen - techbook",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jTmFodHFmemIyNDhnOTlOZGJPdGRJZ2ttbDc1aERiZF9FRkVBUUhBVTdnNGw3ZmhtWlJ2ZFBEVUZGS1BLM0RxcU1YWnF1VUkwSTg5ZUkxOUZlZWQzQVlfWVp5MGxhWjNxLVpHNmtKcE1qLXAwbFZv?oc=5",
+          "source": "techbook",
+          "pubDate": "Tue, 01 Dec 2026 07:30:00 GMT"
+        },
+        {
+          "title": "Grand Theft Auto VI : Fahrzeugphysik im Duell mit GTA V - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObjEwcjRQT0dKT2pkeks5RjliY1hmWWl0TzhrUk55UU5ycUVHZVJGcFFQbUJsYlhGeHpBSnRxUU9pcXpiZTF6bUd3ellPV1FDWHQ4aUZ3VkIyM21WMTIyZXNUTW43RG5neThKOHhudU1hRUlONTVhdVZxTFE4TUtmcFVETy1KS2NlM3d5TThWQQ?oc=5",
           "source": "XboxDynasty",
-          "pubDate": "Mon, 30 Nov 2026 16:45:00 GMT"
+          "pubDate": "Tue, 01 Dec 2026 06:00:00 GMT"
         },
         {
-          "title": "Die neusten Wertungen der Famitsu mit GTA VI – aber ohne den \"perfect score\" - jpgames.de",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWlNaWGgwYW15TmdFYkZoZElLTk5sWmRxcE9qLUJ3RGRYLU5IU0pxc3VnQ0VyMEdRYTJjbDMxaDJldGM3SzdGU010WEtTQkJKanlrc3pXVEJuX2xRU0lPZjBxcG8zS3IxZXAwQWlEYXJDTTlrY2tyRWlGWXZGemg5c2RhY0xwMUxoTVI1V0xsMlhqanVoUzllR3p1ZkdjaUV1VXc?oc=5",
-          "source": "jpgames.de",
-          "pubDate": "Mon, 30 Nov 2026 15:57:52 GMT"
+          "title": "Take-Two Aktie: GTA VI dominiert die Spielzeit - Finanztrends",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWWpLNHVGX3dNS1FEOURqaXhQemF3cnNWejhxeEM0WS1fcS1RRVB0a0VXZHhoaFpOcWtZME5Id0tWZjlDb1FGcFl2MVhuRjhlekJyWGZZS0dLR0hTNGVvWXNnVXMtbUdYZHh1MUNweDc0ZzVIVFZVNl91TnZCUGUzbA?oc=5",
+          "source": "Finanztrends",
+          "pubDate": "Tue, 01 Dec 2026 05:56:06 GMT"
         },
         {
-          "title": "GTA VI auf Apple Silicon: Projekt zeigt erste Erfolge - heise online",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFV4enhJcC1iS0hqMlg4Rml3S1VTcGh3TUJmbnZaX29OQVpqNEU2VWJDTzJ1WlptWEJ2bHphaV9vSFFwQW1fZW9WM3RBS2xhVHQ5a2txd3FjcHgtNUZLdkM2b2ZxX2lkTnVVajN3c2lYWnM2aXR2Q0M0dllPYUlqT0VhTU5qeWtBU0h2RW5tVFctSlpRNG0yaE9qWW9GRThGclE?oc=5",
-          "source": "heise online",
-          "pubDate": "Mon, 30 Nov 2026 15:46:00 GMT"
-        },
-        {
-          "title": "GTA 6: Rockstar verteilt Update 930.087.001 - das ändert sich jetzt auf PS5 und Xbox - Netzwelt",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd0hsMjNCbmZJd01RdnBpaXY3UEkwSTZ6Y0d6ZGhfdHNEV2IwaGt5SE5JVmtzNTY5QU9FcFNoLTUydHFmemZJclcyS0RoRGN3T1Exa1ZIS3BFS28wRjcxV2dLb09XMTRXMkhKNjFOeVptNDZ1ME1pVUNQekdxQmlUYmFlTFBoQ3FqeFZyM04teEstb1RZRjQ0Yy1oenpmSFU?oc=5",
-          "source": "Netzwelt",
-          "pubDate": "Mon, 30 Nov 2026 15:42:20 GMT"
+          "title": "Grand Theft Auto VI : Über 40 Prozent der gesamten Spielzeit auf Xbox und PS5 - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGw0cEp3NFRyUGJGMlU5MGNuNG05M2E4Z1k2dXZVamZiQ0FHeVIyX1QxSGFtQWJuaWJnQ192ckdBekxmcVZscXpCajBEblFRMUNnU3RsYlFpbUtNc25GN09wbVV3anhsNDI5WVVWUHBIV2txNWpmU2VnWWJ1NjBGRElWeHYzZkdlQzE0dW5LdjZwM3BycTVFTzlJX1d6b0VBejlZWHgwdkIyQ0VrS2c?oc=5",
+          "source": "XboxDynasty",
+          "pubDate": "Tue, 01 Dec 2026 05:45:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-11-30T17:32:58.565Z",
+      "updated": "2026-12-01T07:58:53.132Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -361,7 +365,11 @@
         },
         {
           "date": "2026-11-30",
-          "count": 39
+          "count": 48
+        },
+        {
+          "date": "2026-12-01",
+          "count": 4
         }
       ]
     },
@@ -370,41 +378,53 @@
       "label": "Creator & Social",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (YouTube OR Twitch OR TikTok OR streamer OR creator OR viral) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 33,
-      "count24h": 10,
-      "publisherCount": 24,
+      "count7d": 52,
+      "count24h": 12,
+      "publisherCount": 27,
       "capped": false,
       "series": [
         {
-          "date": "2026-11-24",
-          "count": 4
-        },
-        {
           "date": "2026-11-25",
-          "count": 1
+          "count": 3
         },
         {
           "date": "2026-11-26",
-          "count": 6
+          "count": 12
         },
         {
           "date": "2026-11-27",
-          "count": 8
+          "count": 11
         },
         {
           "date": "2026-11-28",
-          "count": 2
+          "count": 4
         },
         {
           "date": "2026-11-29",
-          "count": 1
+          "count": 3
         },
         {
           "date": "2026-11-30",
           "count": 10
+        },
+        {
+          "date": "2026-12-01",
+          "count": 2
         }
       ],
       "items": [
+        {
+          "title": "GTA 6 bringt die PS5 an ihre Grenzen - techbook",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jTmFodHFmemIyNDhnOTlOZGJPdGRJZ2ttbDc1aERiZF9FRkVBUUhBVTdnNGw3ZmhtWlJ2ZFBEVUZGS1BLM0RxcU1YWnF1VUkwSTg5ZUkxOUZlZWQzQVlfWVp5MGxhWjNxLVpHNmtKcE1qLXAwbFZv?oc=5",
+          "source": "techbook",
+          "pubDate": "Tue, 01 Dec 2026 07:30:00 GMT"
+        },
+        {
+          "title": "GTA 6: Schon das zweite Update nach dem Release – Rockstar behebt über 100 Fehler - PC Games (DE)",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXBiTk9lMGZzVmdMa3E5Tk0xWVhKVWhaQ1hVX1J3TERkNHBtdnVTSkZEM2Ewc0xLa0NHTEhJVDFkdUxRMGJSRzJsQVFMZS0yek96QUlZdWN6RUdYeFZ2QUkxTndGTmhPdzduei1zb1YxelhtUExRRkpQTHppU1JIaWdUTUZSY1ZQTHZFdkhfMF8xSEFvQmc?oc=5",
+          "source": "PC Games (DE)",
+          "pubDate": "Tue, 01 Dec 2026 07:15:00 GMT"
+        },
         {
           "title": "GTA 6: 1.003.000 beseitigt Abstürze und GPS-Fehler - games.gg",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkFTeWEwMUxIdERaSmFTZ01CUm1XRUVMLUk1Z2xqVGFiMkYyNWFNS2FBQjc2NExBU2JKbnR1Q3A4T1o4T1locG9XVzRnbTNIRzVVWTZ3WmFiUC1lN3EwT1ZZZnVtc0M1Y09pTm9vcmxrdTIxN2pSeHJ5bUtHY1QzTUxhTW1YeFc2X2c?oc=5",
@@ -416,22 +436,10 @@
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdllpVnJ3a25JRzFDd3E3RTF1Ujl6UjNVeTQ4bkVZNTkzRlFWdFMySXVWaUFTZDdJLVIwVDluN1lEcm5EYXFsZTFVNnMtNXdRY01FS21leXhZN0NQWmRjY0dZdFkzNmkzei12SkVyQ0xRTWctNnVTSlJmdmpBaGVhWVRBeEV0RGJ3cTdWb0Z3?oc=5",
           "source": "games.gg",
           "pubDate": "Mon, 30 Nov 2026 16:13:07 GMT"
-        },
-        {
-          "title": "Grand Theft Auto VI : Streaming-Hype bricht ein – Fast 88 Prozent weniger Zuschauer - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQkI5d0hUNTNjaG1ZZU5zZ1R5QWYtek05c2xHRlJZVGJoRUxUNEV1WkNfRzBaLVVRb3g0NDBqZmJGN2Ric2owR3pVMXgyTHR3VXBVWDZjRm5ObHBpYUFBT2pPUlZqLUtXbFNXYkFKeHhNbGJNeDJmVWs1U2VTNHBqdWVydVBGc3I5eVBWSEZfd2JuWDJ3RmhvWmM2X0hmaDU5WUZ0Y0t2UVBXdHRuZWUzOGl3?oc=5",
-          "source": "XboxDynasty",
-          "pubDate": "Mon, 30 Nov 2026 14:30:00 GMT"
-        },
-        {
-          "title": "GTA 6: Inoffizieller PC-Port ScarlettPort jetzt verfügbar - games.gg",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNckFhMnBjeFBuVHBpdmE3SWtjQ25EOU9Cb1p1RndRTFpNUFNSM1A1TDc0dFkyQlJTbzlWaDQzWkpPR2l4TGZGSThiMFZCN0hEb2VhNURHY3VXSVlKM0NMX2k0Zk04Ym4xdzdJenFYazlTaG56V3JUelBsWEFEQmRNUmxjbUgyd3VtTGhONHUyRTI?oc=5",
-          "source": "games.gg",
-          "pubDate": "Mon, 30 Nov 2026 13:16:11 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-11-30T17:32:58.565Z",
+      "updated": "2026-12-01T07:58:53.132Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -535,15 +543,19 @@
         },
         {
           "date": "2026-11-28",
-          "count": 3
+          "count": 4
         },
         {
           "date": "2026-11-29",
-          "count": 2
+          "count": 3
         },
         {
           "date": "2026-11-30",
           "count": 10
+        },
+        {
+          "date": "2026-12-01",
+          "count": 2
         }
       ]
     },
@@ -552,38 +564,38 @@
       "label": "Release & Download",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (preload OR download OR launch OR edition OR Speicherplatz OR Veröffentlichung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28preload+OR+download+OR+launch+OR+edition+OR+Speicherplatz+OR+Ver%C3%B6ffentlichung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 56,
+      "count7d": 53,
       "count24h": 14,
-      "publisherCount": 32,
+      "publisherCount": 30,
       "capped": false,
       "series": [
         {
-          "date": "2026-11-24",
-          "count": 11
-        },
-        {
           "date": "2026-11-25",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-11-26",
-          "count": 7
-        },
-        {
-          "date": "2026-11-27",
-          "count": 7
-        },
-        {
-          "date": "2026-11-28",
           "count": 5
         },
         {
+          "date": "2026-11-27",
+          "count": 5
+        },
+        {
+          "date": "2026-11-28",
+          "count": 4
+        },
+        {
           "date": "2026-11-29",
-          "count": 8
+          "count": 6
         },
         {
           "date": "2026-11-30",
-          "count": 13
+          "count": 15
+        },
+        {
+          "date": "2026-12-01",
+          "count": 0
         }
       ],
       "items": [
@@ -591,29 +603,29 @@
           "title": "GTA 6: 1010-Snapmatic-Post und Wandgemälde - So holt ihr den Grotti - GamePro",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNG1BbmZfTFVreXJFbHVyQjVmM2xPZjZpZk45NzNBX0UyS0dsM3ZlMEI0YVJRYlp2Zi1OMEcxWGJTSlFYRWdFc3B1d3pGR1gwby1NNVM4TXdXVUNaejlReVlJQUVCT1Zha0FhSkhvaWpKbHR4eWhBcV80eHo3U3lFTzVGcy1QUmg5QzRqUzZYS0xQM091Unc?oc=5",
           "source": "GamePro",
-          "pubDate": "Mon, 30 Nov 2026 16:46:49 GMT"
+          "pubDate": "Mon, 30 Nov 2026 23:08:56 GMT"
         },
         {
-          "title": "GTA 6: The Album gelingt, was noch keinem Videospiel-Soundtrack zuvor gelungen ist - - PLAY3.DE",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTGg5M3RaSS1HNlphRHpxZmwtTTdZbDQ3anRRWGtsN0ozYlpldEROSzc4MGV4SEg3bnhvZXYxeGpxbnZzSFRiYlBBWHNsYW13d0MzMnRMQmlia2JGZllLeUtzRXktZTdIR0ZuejJpcnVtTDNOX1JTaDhwNnY4QTgtSm0xQ2VTWFNQbl8zOFRaa2otd2dpNmI3cUJVRFg4WmVUVFJfMUJsTzh5djNndWtTNFBfRQ?oc=5",
-          "source": "PLAY3.DE",
-          "pubDate": "Mon, 30 Nov 2026 13:23:00 GMT"
+          "title": "GTA 6 Online: Wann geht es los? Alles, was wir bisher wissen - games.gg",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTU5ZRjB3MGNjZWJRUDduOEZjOFU4Y2o1OXN5cml4RGNQdmxteWt5U2FHdVdzV1h6Z1J4enRzZGRrZThOZWdsZmVZUFZsc1ZKa0tMMlowQWdlR05VejJaR3hHSkJSSmkxTU50VjFiM1M0a0FIMVh6eW5obldMXzl3bU9tRVp2Njk0NEpvMlNGa2xwc1djUnN6MHVVQkRoSDYxTzFYcWpIazU?oc=5",
+          "source": "games.gg",
+          "pubDate": "Mon, 30 Nov 2026 17:47:09 GMT"
         },
         {
-          "title": "Grand Theft Auto VI : 13 Jahre gewartet – und jetzt dauert der Download über eine Woche - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTFhtNFc5X2Y3UVVtdVc5enRKaFdVOUQ2bGk2VXRudTlLSjVWeVl5NHVpY1doRV9zSlVBTlBkRnNEdGdiOUZDc2NObWR4ODZ1Wnp6ZzJCXzlNSkZDY2pxX3RaUnFWRHNRUU01dGpmTHhwNW9lczM2d3dwb2ZHeW5fSEFROUJ6MTlReUJKRW5Za2pQTkhlUm5BYTJySURXQm4tRFVUV2J0ZGdpSDdBT19mVU4xbmRRakxl?oc=5",
-          "source": "XboxDynasty",
-          "pubDate": "Mon, 30 Nov 2026 12:30:00 GMT"
+          "title": "GTA VI: Neuer Patch räumt bei Missionen, Abstürzen und Grafik auf - Android Digital",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRHFqMTRlN05rNml6LXVXMmdUTWktSkRVejVGalRYQklBbFM0dUlsV1FYM2pWV1VMODAxUHM3UHpzYThNUmxPQzVaWC1aNlY4Y0ZNZDdPXy1Udk5rWjFoZGx2SjlNaUFMXzNUb0tDRGIwNVZzSVYxdXFuYm5sZDVrUEx0aw?oc=5",
+          "source": "Android Digital",
+          "pubDate": "Mon, 30 Nov 2026 15:41:36 GMT"
         },
         {
-          "title": "Take-Two Interactive: Piper Sandler hebt Kursziel nach „GTA 6“-Launch auf 305 Dollar - Investing.com Deutsch",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQUhVS0FFQi1Edjl1ZTA4ZkFQWVo0ckJnMTRCVk1IazZKMy1TREJGaVl2UkNjZkNxVTlkYU5FSjRCTU8xbUxxMXRXODdVZF8yM1hkZW9HYmFVN0FmMTJVTEpBRXBhQWpHQjZfZmQwRHJVLXhtemZPVUpVeE5HQ0NEblRXSXdGWUdXdkdOTFl6YUZ5YWw1b2swNi1FRE5aRDZtZHF6UVJLRUtzQ0xvc2Mydm9ZMXhBSzRMT1FyMnViSEstYWVyS1d2RHpha0o3cDdxQ0pIeg?oc=5",
-          "source": "Investing.com Deutsch",
-          "pubDate": "Mon, 30 Nov 2026 12:10:00 GMT"
+          "title": "Grand Theft Auto VI: Update 930.087.001 behebt über 120 Fehler - Caschys Blog",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQmlJYWtwLXkzbFYxUWUySGM4c2h3d1Rqdy1xbDJoakZPdklPUm81c0VkMERfWDBzdGpNdFdFTHVfYlVHaGNmNFYzOTBpZTNSUzlzWlFoOEZsa2ktT2h5QWZLZ1ZKS2laYlZWRENETHZEQ090djZ2WUhhQ2xOSDRIRlhCOE0yR1E2aVBvLUZwYlhQMG5JTWhv?oc=5",
+          "source": "Caschys Blog",
+          "pubDate": "Mon, 30 Nov 2026 13:30:57 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-11-30T17:32:58.565Z",
+      "updated": "2026-12-01T07:58:53.132Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -725,7 +737,11 @@
         },
         {
           "date": "2026-11-30",
-          "count": 13
+          "count": 15
+        },
+        {
+          "date": "2026-12-01",
+          "count": 0
         }
       ]
     }
@@ -1358,6 +1374,13 @@
       "at": "2026-11-30T17:32:58.560Z",
       "version": "hype-v1",
       "score": 82,
+      "coverage": 2,
+      "signature": "news+reddit"
+    },
+    {
+      "at": "2026-12-01T07:58:53.128Z",
+      "version": "hype-v1",
+      "score": 100,
       "coverage": 2,
       "signature": "news+reddit"
     }

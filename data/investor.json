@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:32:45.756Z",
+  "updated": "2026-12-01T07:58:40.306Z",
   "earnings": {
     "title": "Q2 2027 Take-Two Interactive Software, Inc. Earnings Conference Call",
     "dateLabel": "November 9, 2026 at 9:30 PM UTC",
@@ -18,7 +18,7 @@
     "revenueHigh": 1700000000,
     "earningsDate": "2027-02-09",
     "earningsCallDate": "2026-11-09",
-    "isEstimate": false,
+    "isEstimate": true,
     "epsYearAgo": 1.4619,
     "analysts": 20,
     "source": "Yahoo Finance quoteSummary"
