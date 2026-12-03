@@ -1,27 +1,23 @@
 {
-  "updated": "2026-12-02T14:40:57.272Z",
+  "updated": "2026-12-03T19:07:39.917Z",
   "topics": [
     {
       "key": "retail",
       "label": "Handel & Marken",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (Netto OR Edeka OR supermarket OR retailer OR merchandise OR Kooperation OR Vorbestellung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28Netto+OR+Edeka+OR+supermarket+OR+retailer+OR+merchandise+OR+Kooperation+OR+Vorbestellung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 23,
-      "count24h": 2,
-      "publisherCount": 17,
+      "count7d": 24,
+      "count24h": 1,
+      "publisherCount": 14,
       "capped": false,
       "series": [
-        {
-          "date": "2026-11-26",
-          "count": 1
-        },
         {
           "date": "2026-11-27",
           "count": 11
         },
         {
           "date": "2026-11-28",
-          "count": 0
+          "count": 1
         },
         {
           "date": "2026-11-29",
@@ -29,45 +25,49 @@
         },
         {
           "date": "2026-11-30",
-          "count": 3
+          "count": 4
         },
         {
           "date": "2026-12-01",
-          "count": 6
+          "count": 4
         },
         {
           "date": "2026-12-02",
+          "count": 2
+        },
+        {
+          "date": "2026-12-03",
           "count": 1
         }
       ],
       "items": [
         {
-          "title": "„Pazifisten“-Durchgang: Spieler schafft „GTA 6“ ohne eigenen Kill - BuzzFeed.de",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWWwxanladUF2cTFmS3JrQ2VQdWxSai0tRVM4NDUwWVRtWFYtbDhDNzVCTnprcVExZlBicXdtVzFnR2tYQ203QTZaM05IN0VmLWRmUVViaDJ3V3VkX3U5aU9nSl91RmhPY1paODRMUlNfRFlJM3IyWUM3NlBNNjAtTmotbGs2dGhiSlVMOGZKOWxRNHRyTFFJRUJoamNTMndVUmkzNVFNdw?oc=5",
-          "source": "BuzzFeed.de",
-          "pubDate": "Wed, 02 Dec 2026 14:15:00 GMT"
+          "title": "Helldivers 2 x Dune: Wüsten-Legionäre - Kooperation angekündigt - OnPSX",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLUg2VGpEVGpKdlFFeTZYNklVOEVTVUNrTlU4cE5MU1NPd09NTUtvS2Fla3hVZS0wVDROQ1psa3VkZ25FLUY2ZXgtbzdGd09kYzZDTTN1WVJFam8tN1FpM3VIeXdjRUM4ZF8zTGd2SWszTURhdnVCOHNINHZxZEY2NjJrY0NmU0FWRG1aRW5YQXI?oc=5",
+          "source": "OnPSX",
+          "pubDate": "Thu, 03 Dec 2026 18:53:45 GMT"
         },
         {
-          "title": "GTA 6 für den PC: Was über den Release bekannt ist - Call of Duty Infobase",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUnZzV2VFMFBsMzNXR0ZMazRzbkE3SWUxd1BsQkdUd2tRMWZEcGNjT1pGZ2RTUE9ySm8wOVpVajI1VDM3T2NQclJWamRGUE9aNGFqUV9YM1ZNcXQ2V3FrQ0tmVnA4OXZXVmR4LWZUSW0wVTBrMFFzU0ZieHc1RDh1eFJ3Y2xPMm9UM2ZEQ3pn?oc=5",
-          "source": "Call of Duty Infobase",
-          "pubDate": "Tue, 01 Dec 2026 23:19:52 GMT"
-        },
-        {
-          "title": "Steam Machine wird wegen steigender Speicherpreise teurer - mobidevices.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmtJRElOZFgtVS1JUy0xOVc2YjVNaGJ4OXVwY1YyOUlsTHowcVgtMldoRTZPeHVGWHNuakV3VkVRNF96YXlBUm9tZUl2RXJ6Y0JpYTJMUm1pWVB0RmFUUmJtaHpFWkE5VHRVVlYzc0w2NGkzenBpZnhOSWpndE9BM2M5d01fZzlhREsxTXJoQzRWMWRqWFNr?oc=5",
-          "source": "mobidevices.com",
-          "pubDate": "Tue, 01 Dec 2026 14:38:35 GMT"
+          "title": "GTA 6 auf Playstation und Xbox: Technik-Test zeigt, welche Konsole die Nase vorn hat - CHIP",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZ1hHekxnOVZxSFgwQUp4VVphTmQ4ZTFrWWtmazF3NHZPTjdyS2RfNk1kUW5hZnQtNWVLaEFxZG9sRDJnY3YtU3AyNXp3c2MtWDhuazQ0SEFaVGRsQ3E1ZUtzWHN1ZHBaTUpiRWR0RkFRWHA3OC01S0ZsdldETk83eUEzWE1kQWNJRmwzbXREeWozU2xlQkk4aVMwWWtZT0NlWkNoOU9PZ2dabi1VVjFFLVpIMUNSZ3ROTF93UDJQWG9FaGYxUUpqMjVpazZtcXVSX0xyRS0wbHBDS2ttczcwRkZmcFFaeHQyYlNNcV93SQ?oc=5",
+          "source": "CHIP",
+          "pubDate": "Wed, 02 Dec 2026 16:25:00 GMT"
         },
         {
           "title": "GTA-6-Controller nahezu überall ausverkauft: Hier gibt es sie noch - CHIP",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeHVZVkRLYWM1XzJoZXFNTmRiTWFBeVNpNThRRWE0MGJPeXVoVEl3ZXNERXFOSmQ5WXJxemVMaEVuMktQYjNRTk41V1BoRTdzaUZ0U2tFZHpPZHhLVklncjZrVjVTNkxFWVZ5NjBuN3lKaDh5cUprOFNNeldnUkpYVUYxZEpJRkVFOUl6MjJfaHhjbzF1WXZQZTZrek9PUER5MV9HUE1QOVpOTFJUMGE2MlR3VEdjNGxtYkZHNm1pVXVYWmJiLXdDX2gwRjQ3OVdSQWtCczVFcEE4Mlh3SEktQg?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSHFZdUZWWDRFRkR3bmtKa0dMQ1ItX3B1aHJuRm5JeFBReGpTME5qUlB4TEt6QnBEVTRUNUtqSXNwMFpwZTRhaTdFRzlnMTBFQnloR09Qb3R5ZkpsR0hVOWdqVGZVem1iWWVRM1ZleldfYVNVeGRtRjBNZERnX1lndENjUVlNOXBfWHBmemFkS01VTTE2VDRvMFR4eTVuM2Vqd0taRV8zbjN0X3R4TVZBMVMyc053Zzd2U1ZLb1oyczdma2VSRVlRS0RwTnhuMEdJM2kzeHZyYjR4RS02cVE?oc=5",
           "source": "CHIP",
-          "pubDate": "Tue, 01 Dec 2026 13:00:00 GMT"
+          "pubDate": "Wed, 02 Dec 2026 09:49:00 GMT"
+        },
+        {
+          "title": "GTA 6 stürzt auf der PS5 ab: Sony empfiehlt Rückerstattung - PCGH",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa0pIOTFKYWJhOHN2SGV2Zl80STk3Z05XVkdZaGFHMzZtQ1dzY3NfcldSUGVJejRJT20xWXh4aEYxVVRCQkJuR3AxZXNaeDZ6Y0RSelBsUmhuM3c5dlJfNmlVcjR3WVZIb09JQ1ZmeUJBd2pfS3lCUmZ0N0kweW1XclgyV2VoSTZkcEpMdjdONkxCOUNZYUVjNzl6d3BMSFRsUExCT0NWSHJTdUxWdmVqQ2dR?oc=5",
+          "source": "PCGH",
+          "pubDate": "Tue, 01 Dec 2026 11:30:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-02T14:40:57.272Z",
+      "updated": "2026-12-03T19:07:39.917Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -179,7 +179,7 @@
         },
         {
           "date": "2026-11-30",
-          "count": 3
+          "count": 4
         },
         {
           "date": "2026-12-01",
@@ -187,6 +187,10 @@
         },
         {
           "date": "2026-12-02",
+          "count": 2
+        },
+        {
+          "date": "2026-12-03",
           "count": 1
         }
       ]
@@ -196,68 +200,68 @@
       "label": "Hardware & Setup",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (PS5 OR Xbox OR OLED OR SSD OR hardware OR bundle) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28PS5+OR+Xbox+OR+OLED+OR+SSD+OR+hardware+OR+bundle%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 100,
-      "count24h": 17,
-      "publisherCount": 38,
-      "capped": true,
+      "count7d": 95,
+      "count24h": 29,
+      "publisherCount": 32,
+      "capped": false,
       "series": [
         {
-          "date": "2026-11-26",
-          "count": 6
-        },
-        {
           "date": "2026-11-27",
-          "count": 9
+          "count": 11
         },
         {
           "date": "2026-11-28",
-          "count": 6
+          "count": 4
         },
         {
           "date": "2026-11-29",
-          "count": 10
+          "count": 3
         },
         {
           "date": "2026-11-30",
-          "count": 29
+          "count": 14
         },
         {
           "date": "2026-12-01",
-          "count": 28
+          "count": 19
         },
         {
           "date": "2026-12-02",
-          "count": 10
+          "count": 16
+        },
+        {
+          "date": "2026-12-03",
+          "count": 28
         }
       ],
       "items": [
         {
-          "title": "GTA VI: Reparaturwerkstatt meldet zahlreiche PS5-Defekte – auch Xbox betroffen - DVD-Forum.at",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VVlJGY2dOZzNUeW5maUJaWkNLTFpfTG1teU5YcjdPZVlNaFkycE1TMWFRU0FreS10Wm5ZaGJYQXVUZmM3Rk1NZUYxZkg2Ql82ZS1odnVaVjJKb0ZxS2VWTm1lZ1diTVIxWjlPOUlBd21saHQ4YVE?oc=5",
-          "source": "DVD-Forum.at",
-          "pubDate": "Wed, 02 Dec 2026 12:54:04 GMT"
-        },
-        {
-          "title": "GTA 6 ist drauf spielbar: Wer keine PS5 mehr bekommen hat, sollte sich diese Konsole anschauen - Netzwelt",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbE90Y21nOXlrQVJTREVhLU5CWmg0VDA0OHdsalFVRUtJZWRCeUFxNjV6QmxVUDVCLTlQWHVBUEw1a0pxVFFqMy1FSTE4Z3ZtNXA4d2o2MFRXNVNldDB4emNKck5FeC0wM3lsb1RpalhaM0dQR3NOT0ZNT0JIMDRBSDFtRmpRazZGYk43V0d3dU51TjlxZldLMXBKU0ppT0RsN2w5SkNJUVg3REZrYkZYM3Rrd19LSm0tVnc?oc=5",
-          "source": "Netzwelt",
-          "pubDate": "Wed, 02 Dec 2026 11:15:00 GMT"
-        },
-        {
-          "title": "Grand Theft Auto VI : PS5-Reparaturflut – Xbox bleibt die Ausnahme - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM3c0LUVsMGpoNUhRdGwwNkZQRVlSNXAtTUliUTZNMTVOVFpyVDJ0S0ZaOHpXZ25YMWM1a3NjSUh1NjZjeVUtQW9XdFZCdXZnTzBVTklobU1lR0dtWENvOTZzeElvblZ0c2F5Wk9feU9INDB2dWtvNTByQ0Q1WHpWOExxS250dEc5ZmczajhpbjFwY1RUbzJmM3Vqaw?oc=5",
+          "title": "Grand Theft Auto VI : PS5 Slim – Nur zwei von fünf Konsolen gerettet - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGQxMWxHa1VPTVJSbDh4cFZyeXlRaWhaMjJicUxUdWR2Q1p1TC0zT0N2Qnozc0VCQ3dIQU9BdUpUcXhfZDUySDFyc3ZtRW9iUXc2Zkw0YzR3T3B3eUJCWWZLMFMtd3pGTS03bTl2anJudEQ4UV96VHowZU9WQ1dzSExRSjdpeXAwM0p5bVJCeURHSXFudWZtckxVNDZVUEk?oc=5",
           "source": "XboxDynasty",
-          "pubDate": "Wed, 02 Dec 2026 11:00:00 GMT"
+          "pubDate": "Thu, 03 Dec 2026 19:00:00 GMT"
         },
         {
-          "title": "GTA 6: Rockstar schiebt Xbox-Spielern einen Riegel vor - Giga",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSmVEalFnQ3VEMEJsZmVwU1lkUUFMWFRfZ2dqLXMybDJUdXdUcHozME1admY2MGFpVUZES1ItQTNwM3FLUDl0bTlwVTYyV0dpX1dRTFc1TVYwWlZoRExsemVhc1MzRXh5eDNQOUJDUm44Y1I4alJVQzR3bVJYWGpGWXNIbVJnQncxa2dqTzJvZS1wRVZLR19lcTc1WWVoMHpSTXFXUjRZSENRdw?oc=5",
-          "source": "Giga",
-          "pubDate": "Wed, 02 Dec 2026 08:54:00 GMT"
+          "title": "Grand Theft Auto VI : Rockstar nimmt offenbar Asmongold aufs Korn - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHRWQl91elpTc3JMc3dZd0M4MFdxOHN4Vzlkb1ZvYWsxWUhSX0xSNUhZOXFhX2tMU216S0Q5dnVMZWg2RGFsZzAxTlJCdVFvZ2RPc1pDN0l4TkgtdzFuUGxic21VY3ZBNXRHOG13VmdRZ2dKTkNfRzlxazl3bGxMb3JKWFIyQUZwX0VvQVhOVTg0N2FNYUhRaXFIZHE?oc=5",
+          "source": "XboxDynasty",
+          "pubDate": "Thu, 03 Dec 2026 18:00:00 GMT"
+        },
+        {
+          "title": "Grand Theft Auto VI : Liebe als Provokation in einer gespaltenen Welt - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSURNbmNBMDZKZ2FKSDc5RG8wdkFfdHFRdS1NUWZSTDlWVHNLYnBTRW9rUVlBZkVvTFZmdXZCQW9zc2EwSHBfWjZmRExvVU9iQXBWTGF2Umk2SmRMUmZacGdPUGh0aktyNzNid2Q1Um1sU19ZdENhWE5zRXc0UTZLaV9YaVpqaWFiblBNQW9rZzRZMnVWWHFGMzhLMVJoMUxpSFE?oc=5",
+          "source": "XboxDynasty",
+          "pubDate": "Thu, 03 Dec 2026 17:45:00 GMT"
+        },
+        {
+          "title": "Grand Theft Auto VI : 5 Milliarden Dollar – PS5 dominiert den Umsatz - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdzAyWkI5QS1iODFKQV9fWU4wMHZtc3JNLXgzNFZYNFdPNU1CWDJVM2F3SGVjR0RMdUZjTU13OWxKYTJfLThjTVdvbWVGcW1pOGhkTGFhSUlpc0tyeGZ4S09DMnBGLWIweFZLTGJpdU9aWVYtWlZ4UFVRb2lwTjBNaTE2aHdtU3dwM2VKX092eU5FWi1uY0Z6a21FTklOQQ?oc=5",
+          "source": "XboxDynasty",
+          "pubDate": "Thu, 03 Dec 2026 17:15:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-02T14:40:57.272Z",
+      "updated": "2026-12-03T19:07:39.917Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -377,7 +381,11 @@
         },
         {
           "date": "2026-12-02",
-          "count": 10
+          "count": 16
+        },
+        {
+          "date": "2026-12-03",
+          "count": 28
         }
       ]
     },
@@ -386,68 +394,68 @@
       "label": "Creator & Social",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (YouTube OR Twitch OR TikTok OR streamer OR creator OR viral) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 49,
-      "count24h": 8,
-      "publisherCount": 26,
+      "count7d": 23,
+      "count24h": 6,
+      "publisherCount": 17,
       "capped": false,
       "series": [
         {
-          "date": "2026-11-26",
-          "count": 8
-        },
-        {
           "date": "2026-11-27",
-          "count": 11
+          "count": 6
         },
         {
           "date": "2026-11-28",
-          "count": 3
-        },
-        {
-          "date": "2026-11-29",
           "count": 1
         },
         {
+          "date": "2026-11-29",
+          "count": 0
+        },
+        {
           "date": "2026-11-30",
-          "count": 9
+          "count": 2
         },
         {
           "date": "2026-12-01",
-          "count": 10
+          "count": 4
         },
         {
           "date": "2026-12-02",
+          "count": 4
+        },
+        {
+          "date": "2026-12-03",
           "count": 6
         }
       ],
       "items": [
         {
-          "title": "YouTube-Jahresrückblick 2026: Diese Themen haben Deutschland bewegt - STERN.de",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTGoxSTRyVDRUWi1xU1NaTFZtcDBQOGNUZWMyLWxMdXNIQ2d3bFZ6ai0td2lEQ3ZUbWhRV1YzZkJaT3BubllROFpqZi1lSjdndWVqRV9pdHZLUlZmWE50cjdsOVM3U2JZdG1ndkNUUl9HZWFkRmhxdUZrdjZzRnFaaWhPdHdXd2ZlVUhaY0ZZRlk3VllVYzRBZUk1Y0xUdjBkYmNwR21aX2I5NDdkV013?oc=5",
-          "source": "STERN.de",
-          "pubDate": "Wed, 02 Dec 2026 14:23:00 GMT"
+          "title": "Grand Theft Auto VI : Rockstar nimmt offenbar Asmongold aufs Korn - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHRWQl91elpTc3JMc3dZd0M4MFdxOHN4Vzlkb1ZvYWsxWUhSX0xSNUhZOXFhX2tMU216S0Q5dnVMZWg2RGFsZzAxTlJCdVFvZ2RPc1pDN0l4TkgtdzFuUGxic21VY3ZBNXRHOG13VmdRZ2dKTkNfRzlxazl3bGxMb3JKWFIyQUZwX0VvQVhOVTg0N2FNYUhRaXFIZHE?oc=5",
+          "source": "XboxDynasty",
+          "pubDate": "Thu, 03 Dec 2026 18:00:00 GMT"
         },
         {
-          "title": "»Habe mir eine PS5 gekauft« - Song von Carly Rae Jepsen geht wegen GTA 6 viral - und bekehrt den Pop-Star zum Gaming - GameStar",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOckY5Ql96Wi1aLUV0OW5HaWZhd3hjT2NONnhjV2UtdEtSeW9HMEoxOWs2N2ptTWd4cXY4SHUwN3JsWG9NSDUxRDVBTGU2dDQ4T21NbVIzZXpHZjZLUFVnV2NteElLVUVfNC00RGt3ZVNreC1RMUNaSVBiSVNoLW9kYU1oMVo0QUZIbm1LSWxPRE5Rc2luOW5wS1dGcEdZcGhTTUVvZ3pmNmNYZWxHZWVWVGlUR2NzVW1LQWYxTVJXQ3Vkd2ttYjBhVS1jRVdvbkJ1UkZ4ZnNjS21zNEZVWGwtUEFKYS1DRE9iaEJZ?oc=5",
+          "title": "„GTA 6 ist woke?“ – Die 6 größten Hot Takes im Realitätscheck | mit Heideltraut - GameStar",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOXzhJS0tIaV9WazdnbWVkZGMzRFNSUnJtb3dUd2hkVFlYYU1WUURmVTBpNjk2YmIyd051Q1NkRW84U1g2RXRrdk1OTHg4MzMyMENSRk9NeTFaZlA3SDJnREdKNTJ5dnRjcGlSZTU3a0pKY3hkdTV5QmtPSFNlQW05OEktYkZEWjdPc3RyUUxJTmpuZFN3dFlVdHQyZlRMLXNQNS1KWDdJdEhZVTVVa3pybnhKUUZFbV9qRGc?oc=5",
           "source": "GameStar",
-          "pubDate": "Wed, 02 Dec 2026 12:09:00 GMT"
+          "pubDate": "Thu, 03 Dec 2026 16:00:00 GMT"
         },
         {
-          "title": "GTA 6: Beliebtes Feature durch neuen Patch entfernt – Spieler haben bereits einen Workaround - PC Games (DE)",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbDF1WnIyS0xGYUhpMnhXdjVQQ3Iwc2RRMjFReDBwMHNqYXBzQWdLMEZjdkFLblZsZS1qSF9UOWVQOWtNM29nWUhOUGEzN0E0QlhEb0xjbzlSUTluSjlXdm1abkZfTldkeXFqVzBEOTRRaFBIbXFzY3ZyMkJLdzdyb25Beng5RnhMNUZiVzFTbWg?oc=5",
-          "source": "PC Games (DE)",
-          "pubDate": "Wed, 02 Dec 2026 11:30:00 GMT"
+          "title": "Mois hat GTA 6 nach 80h durchgespielt und kommt den Tränen nahe - Raptastisch",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObGpxeTAzTHlFYUtNaTZ0SXFqdmhCeVRrb3ZEZFVpTEh3WDZlVnQtY2lxT1BFeUtSdFJJd3ZMWldYMFNvT2xGWS1kSy1kc1NvdFh6eEJRYjVuX3VpSF8tV1NGV3FEYzMwTkUyUGR4aTJLUUUxNkFUcjBrQzRYbnZ5aXhaSEVURVh0NGlsb3hTSDRfdG1faXVIdm5TLXFoaW8zZ3c?oc=5",
+          "source": "Raptastisch",
+          "pubDate": "Thu, 03 Dec 2026 15:39:03 GMT"
         },
         {
-          "title": "YouTube-Jahresrückblick 2026: Die Trends und euer Recap - ifun.de",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYUxKMFk5aVhwbGhrbjh1cHg0SmdZa2RqU2dEenJ4WlpWUW1ScE96bXR1am41U3V4UjJDeHhGZG5KWjA5MnNNVzBWSWw3c2pCbXBDUHd2TGVjZWRGZHBteklldUM4THQtaXg2bWRZc0FmYmFUTEhkclB5cjF5Qi1XVWJ2ZkM0TEMzWU93?oc=5",
-          "source": "ifun.de",
-          "pubDate": "Wed, 02 Dec 2026 11:22:28 GMT"
+          "title": "YouTube-Jahresrückblick 2026: Diese Themen haben Deutschland bewegt - Merkur",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONldFOXZENEZPVEdDSENJV2xhVWlqSnBIQmEtLS1DTE9RSTd1RUI2RFpldlVDc3NjMHBacWVVTnZRdEJMV09pQVBvdHJ5dGFKSWVJakdMMVUtNW5DeFNrcEN3WGw4bnYtbmdGS0tEY0Q5eHRENmJySEtqRjJPNTJnVndqMmhjbU51N2pGTkJEdzdtSE1vdlJKNjBKbm9KMEpYR1NyYzUta2VsalVXd0F5SFZBSE9HUi1yLXc?oc=5",
+          "source": "Merkur",
+          "pubDate": "Thu, 03 Dec 2026 15:15:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-02T14:40:57.272Z",
+      "updated": "2026-12-03T19:07:39.917Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -568,6 +576,10 @@
         {
           "date": "2026-12-02",
           "count": 6
+        },
+        {
+          "date": "2026-12-03",
+          "count": 6
         }
       ]
     },
@@ -576,22 +588,18 @@
       "label": "Release & Download",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (preload OR download OR launch OR edition OR Speicherplatz OR Veröffentlichung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28preload+OR+download+OR+launch+OR+edition+OR+Speicherplatz+OR+Ver%C3%B6ffentlichung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 50,
-      "count24h": 12,
-      "publisherCount": 27,
+      "count7d": 86,
+      "count24h": 14,
+      "publisherCount": 39,
       "capped": false,
       "series": [
         {
-          "date": "2026-11-26",
-          "count": 5
-        },
-        {
           "date": "2026-11-27",
-          "count": 5
+          "count": 16
         },
         {
           "date": "2026-11-28",
-          "count": 0
+          "count": 5
         },
         {
           "date": "2026-11-29",
@@ -599,45 +607,49 @@
         },
         {
           "date": "2026-11-30",
-          "count": 16
+          "count": 18
         },
         {
           "date": "2026-12-01",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-12-02",
-          "count": 10
+          "count": 19
+        },
+        {
+          "date": "2026-12-03",
+          "count": 14
         }
       ],
       "items": [
         {
-          "title": "GTA 6 Spielzeit-Statistik: Werte richtig einordnen - NeoTeo",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKYVBGdm1zaGdYNWFaSFdaZTZTZjM3al8tcDl0OXZUa1ZCa1prR3lDeHVZQWVNNWFIeE1yc3V2NE5CLU5LeU1Qa3RuVWJJTW54MWJiSkhJaWthVEI4U1hmdHF1SzFFYlhMNm5SUzF0bjZjb2JXckE?oc=5",
-          "source": "NeoTeo",
-          "pubDate": "Wed, 02 Dec 2026 13:42:28 GMT"
+          "title": "GTA 6 Updates und Patch Notes im Überblick - Red Bull",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93SUIyTk1xYW13dno3MDFMSjB3eWMzYTFLa1QwbVNUVXY5aDAtemxxeFVTOW5FUEduWVpYQmtQRGotQVQxUzQ3ajJmTThxRmlNalRJdFJ0QllkakU?oc=5",
+          "source": "Red Bull",
+          "pubDate": "Thu, 03 Dec 2026 14:52:00 GMT"
         },
         {
-          "title": "GTA 6: Nach fristloser Entlassung von Mitarbeitern - Belegschaft erkennt Gewerkschaft nicht an - NDR.de",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS01fbnNJQjBfZVBSRkxfUHVrbTFXeGdwTVZkWjRrYlN5elRUSU1DbF8tYzdTNVA5RFRiS2MyZDNIa1pUajBzX013VEd6QjJON2xjMTVZWHdSTnFBbEh1M29QTmc1cENkeGMwOHIybGNsam1ROVVZcDVQWm8tR25hb3lVNEtDMXozUmJoSHNHM1JGZTg2Zl80TVNaOGxzVFpkUXlIOUZBRDVvOU9ZTUNZTVNGUk02dE93aUVnZXJSWURQc3pk?oc=5",
-          "source": "NDR.de",
-          "pubDate": "Wed, 02 Dec 2026 12:39:00 GMT"
-        },
-        {
-          "title": "GTA 6 und defekte PS5-Konsolen: Polnische Werkstatt stoppt Reparaturannahme - was ist mit Xbox? - PLAY3.DE",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdGNDbFJUOVY1WXM0M2ZPcjQ4R1J3R08tSkpWX256RFVNWXFiUnQwUEtuQVB1YThWWkh5OHJ5TGRqXzlxNWN3VDIxTU5IbDVXTkpyTXRRU3JvM0lITGZPay1RWGJtMklsaDJkaklBZkM0Y003c0xULTNNYTl6RzZ5eXN5LTcyenJva3A3YXZPcExqMFRYSnY2OTZsdzRZZ0VaZUJOd1p4NTVxbUdmTUZKdmU1V2FwVzJiZFdZMm9LbVkwUQ?oc=5",
+          "title": "GTA 6: Sorge um Boni und weitere Gründe - Rockstar-Belegschaft lehnt Gewerkschaft deutlich ab - PLAY3.DE",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbkt5TXBuUktmTU9ZM0xBZm1OUkNkbUhUOF90SGJKQWZEMW54N0w5RjVwTzhuMTN4bXZYeTRHZnkySzVZWUpkMkpLejlHQUtBdGc4ajdJeU45eUx3NVU4elNCTkhTanRnZGRUVlBUSGdueUI4VWgxNk9qUFlzc19BaEQtQVprUmFBcFo3U2wxWU9YTVZ2X3ptaWg1aHVielZadVRYQUIydUdiSDgzLXh0aURQakNzOWZCT1h3RDJvUmNLUQ?oc=5",
           "source": "PLAY3.DE",
-          "pubDate": "Wed, 02 Dec 2026 12:22:00 GMT"
+          "pubDate": "Thu, 03 Dec 2026 13:44:00 GMT"
         },
         {
-          "title": "Hat GTA 6 mit dem neuen Patch ein Grafik-Downgrade bekommen? Tech-Experten haben genau hingeschaut und eine eindeutige Antwort - GamePro",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHliMGJVMy1DWGxuVTZvWjJqSFcwSkpUOGhCeGluSV9xMEVqNWZfeUdtZzQ0MkRPRnJJbG5sdEFJSU1kdFVoYVk1Y21hWXQ3bDB5Yzl1RXE1RXBBQmthZlRjQ0hOSy1sMnVaOFh1czVFLVVaaTczNnY4UXdnYk8xcXFzUEJuYlQ1QzJoeHVjQk5lM2M?oc=5",
-          "source": "GamePro",
-          "pubDate": "Wed, 02 Dec 2026 12:21:00 GMT"
+          "title": "Rockstar hat auf den Twist zu Beginn von GTA 6 hingewiesen, ohne dass es irgendjemand von uns gemerkt hat - IGN Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeXppX3ctODg2OWkydU9ZekZtb1NKM0o0RF9zdWotT3llOGtJTW05YUhhZ0d1bl9zT2lITTVXN1lkZXhjNkZvV1lnM21kMjFmZTBXSDhibkV2YmgyVC1RYkhZTzk4aXJhSE4wZ2NOc2F5R0JYUUhHcFRadWJ4b1NYbm5pVEF1ZkJIdmh3cXlMZ0RueUxadGZqOTY4MGVoajlOQ0FWaXhORDlzeDI1dmpUc1BsaEVGbFYzMnFjSXV0V2Z5d1R0YmRqSW1ZYXM2UU9yQ1R1clB6Si1EekNOckZ3?oc=5",
+          "source": "IGN Deutschland",
+          "pubDate": "Thu, 03 Dec 2026 13:34:00 GMT"
+        },
+        {
+          "title": "GTA 6: Kosten für Musiklizenzen wohl geleakt – Rockstar soll bis zu 16 Millionen US-Dollar für Songs ausgegeben haben - IGN Deutschland",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZmswNFJMSkZIdEhMWWtiM3NzY2EwNDZkZUhnX1FSZUdKamVpbUlfa1ZKSFI4NnAzS0pfeDduTEVmcHR1STl4WGhRUllIV3V4VnF5T2RFNEgxa1k2UGtwOWxIUXhqWnNGRG1XbDZQdGxGY0lQeTludjF3UGViY1BXd3Zqc0VkaERkWnkwdWVqakVHTmJZQnRRMnBKdFFGYy1vYzY5c0JhZWhzbkhHWXRyc19MeDhtNHYyUFZDWDFmcjVQckhtTFpjMWRORzBXbVlqUlRDR1RhbEI3VVRud3VR?oc=5",
+          "source": "IGN Deutschland",
+          "pubDate": "Thu, 03 Dec 2026 12:00:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-02T14:40:57.272Z",
+      "updated": "2026-12-03T19:07:39.917Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -749,15 +761,19 @@
         },
         {
           "date": "2026-11-30",
-          "count": 16
+          "count": 18
         },
         {
           "date": "2026-12-01",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-12-02",
-          "count": 10
+          "count": 19
+        },
+        {
+          "date": "2026-12-03",
+          "count": 14
         }
       ]
     }
@@ -1404,6 +1420,13 @@
       "at": "2026-12-02T14:40:57.268Z",
       "version": "hype-v1",
       "score": 100,
+      "coverage": 2,
+      "signature": "news+reddit"
+    },
+    {
+      "at": "2026-12-03T19:07:39.910Z",
+      "version": "hype-v1",
+      "score": 87,
       "coverage": 2,
       "signature": "news+reddit"
     }

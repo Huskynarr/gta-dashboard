@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T14:40:44.543Z",
+  "updated": "2026-12-03T19:07:25.948Z",
   "earnings": {
     "title": "Q2 2027 Take-Two Interactive Software, Inc. Earnings Conference Call",
     "dateLabel": "November 9, 2026 at 9:30 PM UTC",
@@ -10,17 +10,17 @@
     "resultsUrl": null
   },
   "estimates": {
-    "epsAverage": 0.97026,
-    "epsLow": 0.9,
-    "epsHigh": 1.09,
-    "revenueAverage": 1655304900,
-    "revenueLow": 1625000000,
-    "revenueHigh": 1700000000,
+    "epsAverage": 5.04236,
+    "epsLow": 3.43,
+    "epsHigh": 8.88,
+    "revenueAverage": 4141468190,
+    "revenueLow": 3428000000,
+    "revenueHigh": 5510200000,
     "earningsDate": "2027-02-09",
     "earningsCallDate": "2026-11-09",
     "isEstimate": true,
-    "epsYearAgo": 1.4619,
-    "analysts": 20,
+    "epsYearAgo": -0.5,
+    "analysts": 8,
     "source": "Yahoo Finance quoteSummary"
   },
   "annualMeeting": {
