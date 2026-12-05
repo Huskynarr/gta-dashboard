@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:07:37.969Z",
+  "updated": "2026-12-05T00:17:30.382Z",
   "decix": {
     "fetchedAt": "2026-12-04T14:07:38.544Z",
     "meta": {
@@ -2305,11 +2305,11 @@
   "rockstar": {
     "status": 200,
     "ok": true,
-    "latencyMs": 482,
+    "latencyMs": 162,
     "bytes": 1468440,
     "title": "Grand Theft Auto VI – Rockstar Games",
     "preloadMention": true,
-    "checkedAt": "2026-12-04T14:07:25.273Z"
+    "checkedAt": "2026-12-05T00:17:17.663Z"
   },
   "preload": {
     "preorder": "2026-06-25T00:00:00+02:00",
@@ -2324,10 +2324,11 @@
     "note": "PS5: 10.11.2026, 00:00 lokal · Xbox: 10.11.2026, 00:00 GMT (01:00 CET) · Physical Code-in-Box: 12.11.2026 · Release: 19.11.2026, 00:00 lokal"
   },
   "sources": {
-    "decix": "ok",
+    "decix": "degraded",
     "decixHistory": "ok",
     "decixSites": "ok",
     "rockstar": "ok",
     "preload": "ok"
-  }
+  },
+  "decixError": "HTTP 403 Forbidden — https://www.de-cix.net/api/traffic/FRA/2days"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:07:25.205Z",
+  "updated": "2026-12-05T00:17:17.584Z",
   "source": "Yahoo Finance chart API",
   "series": {
     "7974": {
@@ -2128,15 +2128,15 @@
       "color": "#ff2e88",
       "currency": "USD",
       "exchange": "NasdaqGS",
-      "price": 229.2,
-      "previousClose": 244.95,
-      "changePct": -4.61,
-      "marketTime": "2026-12-03T21:00:00.000Z",
-      "dayHigh": 236.21,
-      "dayLow": 226.16,
+      "price": 232.38,
+      "previousClose": 247.51,
+      "changePct": 1.39,
+      "marketTime": "2026-12-04T21:00:00.000Z",
+      "dayHigh": 234.17,
+      "dayLow": 227.28,
       "fiftyTwoWeekHigh": 265.94,
       "fiftyTwoWeekLow": 183.86,
-      "volume": 4273184,
+      "volume": 2828595,
       "history": [
         {
           "date": "2025-11-07",
@@ -4289,6 +4289,14 @@
           "low": 226.16,
           "close": 229.2,
           "volume": 4275300
+        },
+        {
+          "date": "2026-12-04",
+          "open": 229.41,
+          "high": 234.17,
+          "low": 227.28,
+          "close": 232.38,
+          "volume": 2828595
         }
       ]
     },
@@ -4301,15 +4309,15 @@
       "color": "#ff7a18",
       "currency": "USD",
       "exchange": "NYSE",
-      "price": 57.1,
-      "previousClose": 92.1,
-      "changePct": -1.5,
-      "marketTime": "2026-12-03T21:04:07.000Z",
-      "dayHigh": 57.92,
-      "dayLow": 56.14,
+      "price": 59.74,
+      "previousClose": 95.21,
+      "changePct": 4.62,
+      "marketTime": "2026-12-04T21:02:07.000Z",
+      "dayHigh": 59.91,
+      "dayLow": 57.025,
       "fiftyTwoWeekHigh": 99.98,
       "fiftyTwoWeekLow": 33.88,
-      "volume": 6101719,
+      "volume": 10529502,
       "history": [
         {
           "date": "2025-11-07",
@@ -6462,6 +6470,14 @@
           "low": 56.14,
           "close": 57.1,
           "volume": 6101900
+        },
+        {
+          "date": "2026-12-04",
+          "open": 57.39,
+          "high": 59.91,
+          "low": 57.025,
+          "close": 59.74,
+          "volume": 10529502
         }
       ]
     },
@@ -6474,15 +6490,15 @@
       "color": "#ffc857",
       "currency": "PLN",
       "exchange": "Warsaw",
-      "price": 286.3,
+      "price": 285.7,
       "previousClose": 254.6,
-      "changePct": 1.96,
-      "marketTime": "2026-12-04T13:52:23.000Z",
+      "changePct": 1.75,
+      "marketTime": "2026-12-04T16:03:32.000Z",
       "dayHigh": 287.2,
       "dayLow": 277.8,
       "fiftyTwoWeekHigh": 297,
       "fiftyTwoWeekLow": 211.3,
-      "volume": 111952,
+      "volume": 213450,
       "history": [
         {
           "date": "2025-11-06",
@@ -8655,15 +8671,15 @@
       "color": "#9b5cff",
       "currency": "EUR",
       "exchange": "Paris",
-      "price": 2.973,
+      "price": 3.005,
       "previousClose": 6.284,
-      "changePct": 0.34,
-      "marketTime": "2026-12-04T13:50:37.000Z",
-      "dayHigh": 2.99,
+      "changePct": 1.42,
+      "marketTime": "2026-12-04T16:35:21.000Z",
+      "dayHigh": 3.005,
       "dayLow": 2.889,
       "fiftyTwoWeekHigh": 7.122,
       "fiftyTwoWeekLow": 2.889,
-      "volume": 353501,
+      "volume": 936120,
       "history": [
         {
           "date": "2025-11-06",
@@ -10884,15 +10900,15 @@
       "color": "#21e6c1",
       "currency": "USD",
       "exchange": "NYSE",
-      "price": 26.42,
-      "previousClose": 28.46,
-      "changePct": -2.47,
-      "marketTime": "2026-12-03T21:00:02.000Z",
-      "dayHigh": 26.88,
-      "dayLow": 26.365,
+      "price": 26.27,
+      "previousClose": 28.29,
+      "changePct": -0.57,
+      "marketTime": "2026-12-04T21:00:02.000Z",
+      "dayHigh": 26.775,
+      "dayLow": 26.26,
       "fiftyTwoWeekHigh": 28.65,
       "fiftyTwoWeekLow": 19.32,
-      "volume": 5927670,
+      "volume": 4698613,
       "history": [
         {
           "date": "2025-11-07",
@@ -13044,7 +13060,15 @@
           "high": 26.88,
           "low": 26.37,
           "close": 26.42,
-          "volume": 5928000
+          "volume": 5944100
+        },
+        {
+          "date": "2026-12-04",
+          "open": 26.52,
+          "high": 26.775,
+          "low": 26.26,
+          "close": 26.27,
+          "volume": 4698613
         }
       ]
     },
@@ -13057,15 +13081,15 @@
       "color": "#4da3ff",
       "currency": "USD",
       "exchange": "NasdaqGS",
-      "price": 467.11,
-      "previousClose": 477.73,
-      "changePct": -1.98,
-      "marketTime": "2026-12-03T21:00:01.000Z",
-      "dayHigh": 470.21,
-      "dayLow": 465.51,
+      "price": 450,
+      "previousClose": 480.84,
+      "changePct": -3.66,
+      "marketTime": "2026-12-04T21:00:01.000Z",
+      "dayHigh": 459.16,
+      "dayLow": 446.2,
       "fiftyTwoWeekHigh": 559.15,
       "fiftyTwoWeekLow": 349.2,
-      "volume": 20273463,
+      "volume": 27915997,
       "history": [
         {
           "date": "2025-11-07",
@@ -15217,7 +15241,15 @@
           "high": 470.31,
           "low": 465.51,
           "close": 467.11,
-          "volume": 20373000
+          "volume": 20402300
+        },
+        {
+          "date": "2026-12-04",
+          "open": 457.95,
+          "high": 459.16,
+          "low": 446.2,
+          "close": 450,
+          "volume": 27915997
         }
       ]
     },
@@ -15230,15 +15262,15 @@
       "color": "#7ef29d",
       "currency": "USD",
       "exchange": "NasdaqGS",
-      "price": 150.57,
-      "previousClose": 179.59,
-      "changePct": -0.76,
-      "marketTime": "2026-12-03T21:00:00.000Z",
-      "dayHigh": 152.33,
-      "dayLow": 146.1,
+      "price": 138.81,
+      "previousClose": 183.38,
+      "changePct": -7.81,
+      "marketTime": "2026-12-04T21:00:01.000Z",
+      "dayHigh": 141.18,
+      "dayLow": 136.51,
       "fiftyTwoWeekHigh": 243.37,
       "fiftyTwoWeekLow": 124.5,
-      "volume": 262985282,
+      "volume": 334956173,
       "history": [
         {
           "date": "2025-11-07",
@@ -17390,7 +17422,15 @@
           "high": 152.33,
           "low": 146.1,
           "close": 150.57,
-          "volume": 264097100
+          "volume": 265504100
+        },
+        {
+          "date": "2026-12-04",
+          "open": 140.05,
+          "high": 141.18,
+          "low": 136.51,
+          "close": 138.81,
+          "volume": 334956173
         }
       ]
     },
@@ -17403,15 +17443,15 @@
       "color": "#21e6c1",
       "currency": "USD",
       "exchange": "NYSE",
-      "price": 65.34,
-      "previousClose": 90.68,
+      "price": 64.56,
+      "previousClose": 90.99,
       "changePct": -1.19,
-      "marketTime": "2026-12-03T21:00:03.000Z",
-      "dayHigh": 65.47,
-      "dayLow": 63.73,
+      "marketTime": "2026-12-04T21:00:02.000Z",
+      "dayHigh": 66.21,
+      "dayLow": 64.45,
       "fiftyTwoWeekHigh": 92.78,
       "fiftyTwoWeekLow": 63.29,
-      "volume": 18974579,
+      "volume": 16698947,
       "history": [
         {
           "date": "2025-11-07",
@@ -19563,7 +19603,15 @@
           "high": 65.47,
           "low": 63.73,
           "close": 65.34,
-          "volume": 18983900
+          "volume": 18994300
+        },
+        {
+          "date": "2026-12-04",
+          "open": 65.54,
+          "high": 66.21,
+          "low": 64.45,
+          "close": 64.56,
+          "volume": 16698947
         }
       ]
     },
@@ -19576,15 +19624,15 @@
       "color": "#ff5c5c",
       "currency": "USD",
       "exchange": "NasdaqGS",
-      "price": 174.53,
-      "previousClose": 222.48,
-      "changePct": -0.66,
-      "marketTime": "2026-12-03T21:00:01.000Z",
-      "dayHigh": 175.42,
-      "dayLow": 170.56,
+      "price": 171.39,
+      "previousClose": 221.19,
+      "changePct": -1.8,
+      "marketTime": "2026-12-04T21:00:01.000Z",
+      "dayHigh": 176.49,
+      "dayLow": 171.032,
       "fiftyTwoWeekHigh": 239,
       "fiftyTwoWeekLow": 143.3,
-      "volume": 2601327,
+      "volume": 2741788,
       "history": [
         {
           "date": "2025-11-07",
@@ -21737,6 +21785,14 @@
           "low": 170.56,
           "close": 174.53,
           "volume": 3147400
+        },
+        {
+          "date": "2026-12-04",
+          "open": 175.08,
+          "high": 176.49,
+          "low": 171.032,
+          "close": 171.39,
+          "volume": 2741788
         }
       ]
     },
@@ -21749,15 +21805,15 @@
       "color": "#ff2e88",
       "currency": "EUR",
       "exchange": "XETRA",
-      "price": 37.16,
+      "price": 37.35,
       "previousClose": 18.58,
-      "changePct": -0.24,
-      "marketTime": "2026-12-04T13:51:10.000Z",
-      "dayHigh": 37.23,
+      "changePct": 0.27,
+      "marketTime": "2026-12-04T16:35:20.000Z",
+      "dayHigh": 37.35,
       "dayLow": 37.08,
       "fiftyTwoWeekHigh": 39.83,
       "fiftyTwoWeekLow": 14.8,
-      "volume": 6624,
+      "volume": 72080,
       "history": [
         {
           "date": "2025-11-06",
@@ -23962,15 +24018,15 @@
       "color": "#ffc857",
       "currency": "USD",
       "exchange": "NYSE",
-      "price": 25.43,
-      "previousClose": 23.21,
-      "changePct": -1.01,
-      "marketTime": "2026-12-03T21:00:03.000Z",
-      "dayHigh": 25.5,
-      "dayLow": 24.93,
+      "price": 25.2,
+      "previousClose": 22.95,
+      "changePct": -0.9,
+      "marketTime": "2026-12-04T21:00:02.000Z",
+      "dayHigh": 25.74,
+      "dayLow": 24.755,
       "fiftyTwoWeekHigh": 28.3,
       "fiftyTwoWeekLow": 17.79,
-      "volume": 5368581,
+      "volume": 5517342,
       "history": [
         {
           "date": "2025-11-07",
@@ -26123,6 +26179,14 @@
           "low": 24.93,
           "close": 25.43,
           "volume": 5371800
+        },
+        {
+          "date": "2026-12-04",
+          "open": 25.43,
+          "high": 25.74,
+          "low": 24.755,
+          "close": 25.2,
+          "volume": 5517342
         }
       ]
     },
@@ -26135,15 +26199,15 @@
       "color": "#ff9900",
       "currency": "USD",
       "exchange": "NasdaqGS",
-      "price": 258.78,
-      "previousClose": 232.38,
-      "changePct": -1.41,
-      "marketTime": "2026-12-03T21:00:01.000Z",
-      "dayHigh": 260.96,
-      "dayLow": 255.176,
+      "price": 254.52,
+      "previousClose": 229.11,
+      "changePct": -1.65,
+      "marketTime": "2026-12-04T21:00:01.000Z",
+      "dayHigh": 259.42,
+      "dayLow": 252.33,
       "fiftyTwoWeekHigh": 287.2,
       "fiftyTwoWeekLow": 196,
-      "volume": 34560670,
+      "volume": 37485399,
       "history": [
         {
           "date": "2025-11-07",
@@ -28295,7 +28359,15 @@
           "high": 260.96,
           "low": 255.18,
           "close": 258.78,
-          "volume": 34695800
+          "volume": 34739100
+        },
+        {
+          "date": "2026-12-04",
+          "open": 255.74,
+          "high": 259.42,
+          "low": 252.33,
+          "close": 254.52,
+          "volume": 37485399
         }
       ]
     }
@@ -33787,8 +33859,67 @@
           "changePct": -1.41
         }
       }
+    },
+    {
+      "ts": "2026-12-05T00:17:21.969Z",
+      "date": "2026-12-05",
+      "slot": "morning",
+      "prices": {
+        "7974": {
+          "price": 8641,
+          "changePct": 1.14
+        },
+        "TTWO": {
+          "price": 232.38,
+          "changePct": 1.39
+        },
+        "RBLX": {
+          "price": 59.74,
+          "changePct": 4.62
+        },
+        "CDR": {
+          "price": 285.7,
+          "changePct": 1.75
+        },
+        "UBI": {
+          "price": 3.005,
+          "changePct": 1.42
+        },
+        "SONY": {
+          "price": 26.27,
+          "changePct": -0.57
+        },
+        "MSFT": {
+          "price": 450,
+          "changePct": -3.66
+        },
+        "NVDA": {
+          "price": 138.81,
+          "changePct": -7.81
+        },
+        "UBER": {
+          "price": 64.56,
+          "changePct": -1.19
+        },
+        "DASH": {
+          "price": 171.39,
+          "changePct": -1.8
+        },
+        "DHER": {
+          "price": 37.35,
+          "changePct": 0.27
+        },
+        "GME": {
+          "price": 25.2,
+          "changePct": -0.9
+        },
+        "AMZN": {
+          "price": 254.52,
+          "changePct": -1.65
+        }
+      }
     }
   ],
-  "slot": "evening",
+  "slot": "morning",
   "errors": []
 }
