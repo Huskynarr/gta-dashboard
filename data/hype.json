@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-06T14:45:57.307Z",
+  "updated": "2026-12-06T23:41:24.381Z",
   "topics": [
     {
       "key": "retail",
       "label": "Handel & Marken",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (Netto OR Edeka OR supermarket OR retailer OR merchandise OR Kooperation OR Vorbestellung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28Netto+OR+Edeka+OR+supermarket+OR+retailer+OR+merchandise+OR+Kooperation+OR+Vorbestellung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 17,
-      "count24h": 1,
-      "publisherCount": 12,
+      "count7d": 20,
+      "count24h": 0,
+      "publisherCount": 14,
       "capped": false,
       "series": [
         {
@@ -17,19 +17,19 @@
         },
         {
           "date": "2026-12-01",
-          "count": 3
+          "count": 4
         },
         {
           "date": "2026-12-02",
-          "count": 1
+          "count": 3
         },
         {
           "date": "2026-12-03",
-          "count": 2
+          "count": 1
         },
         {
           "date": "2026-12-04",
-          "count": 4
+          "count": 5
         },
         {
           "date": "2026-12-05",
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "updated": "2026-12-06T14:45:57.307Z",
+      "updated": "2026-12-06T23:41:24.381Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -195,7 +195,7 @@
         },
         {
           "date": "2026-12-04",
-          "count": 4
+          "count": 5
         },
         {
           "date": "2026-12-05",
@@ -213,21 +213,21 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (PS5 OR Xbox OR OLED OR SSD OR hardware OR bundle) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28PS5+OR+Xbox+OR+OLED+OR+SSD+OR+hardware+OR+bundle%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 100,
-      "count24h": 5,
-      "publisherCount": 28,
+      "count24h": 4,
+      "publisherCount": 31,
       "capped": true,
       "series": [
         {
           "date": "2026-11-30",
-          "count": 17
+          "count": 9
         },
         {
           "date": "2026-12-01",
-          "count": 28
+          "count": 30
         },
         {
           "date": "2026-12-02",
-          "count": 12
+          "count": 15
         },
         {
           "date": "2026-12-03",
@@ -235,7 +235,7 @@
         },
         {
           "date": "2026-12-04",
-          "count": 16
+          "count": 17
         },
         {
           "date": "2026-12-05",
@@ -243,10 +243,16 @@
         },
         {
           "date": "2026-12-06",
-          "count": 2
+          "count": 4
         }
       ],
       "items": [
+        {
+          "title": "Grand Theft Auto VI : Fans wittern bereits einen Hinweis auf GTA 7 - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPajBxdDhwNHZwZHdqRnZwWThUcjNsUUdiZW5jUG4yZGo0dTlhSFc4a0pYNXl0QjJ4OTRqbVRiMlJRc0UzdndtZURJYTIyOXk3ZGNtQXFLeHlsT3N0T2g3bEZuMWFnZWhBSVVtNE9CcGF2a3Q3VXd4aXhJZmpVSVY5dXd1MkRwWlFLdDF0NUhMb0l1aURsUC1XRHpYMG9YUQ?oc=5",
+          "source": "XboxDynasty",
+          "pubDate": "Sun, 06 Dec 2026 16:33:00 GMT"
+        },
         {
           "title": "Grand Theft Auto VI : Missionen ohne Gewalt waren die härteste Nuss - XboxDynasty",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYmE2QklYakNnNzRVZHlBNzlyb1NqQUNjS3R6MndVVnkzcWttYWtYalF4Y3RPWlFuc1FuWUs4ME02b21nSXBlckpXZE51ZHRxMVZRMlc5dFlaSEQtZWpRcEt0c0lrTWFhMzdUODhzVWtwM1dyVmVPYUdGNFZyaGQ1NDNSNk5JMFJWc01nUWhjai1vSzA0NDFUSy1FM2d1M1Ni?oc=5",
@@ -254,26 +260,20 @@
           "pubDate": "Sun, 06 Dec 2026 11:45:00 GMT"
         },
         {
+          "title": "Grand Theft Auto VI : Walking-Dead-Star als freche Ladendiebin - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMFROS0h5djBZZXVOUExXRlo1cHAtdjVfWWRocjNQTXppQlY2aHZWS0Ywd1N0OWRCbkdxeGVUa1BYOHJPUTVta0FZT2UwN3k4eDg0azVYdjNJdEp2UlkzSjZxX2JfMUZYNm1tYzNkSWx4NWtIYnRaSHRJTE9mbVRpUUNqUWxrTkZKd0JxdEJ2MXdVLTAwTEtrZA?oc=5",
+          "source": "XboxDynasty",
+          "pubDate": "Sun, 06 Dec 2026 11:30:00 GMT"
+        },
+        {
           "title": "Grand Theft Auto VI : Modder verwandeln Leonida in eine Winterlandschaft - XboxDynasty",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVHNvdFVydmhFSURSOV9NaUI2dWtDX2p0Umx1TjNnN09lWENjSmVRUmdwdzR3STZMZnVRdmZLZ0JKa0M5V1JLd2hSZUJNUmIyZ2xYUUppYUZLby1lV0lvVW1UU2lLa0hSYm1mYi1JaXBUcmFMd3M0Sy1ObUZyZFo0ZjMtSnZlclpKZmtOS3llYlNwNF9VQ0ZlWFAwRjRodjNKUXNmOG53?oc=5",
           "source": "XboxDynasty",
           "pubDate": "Sun, 06 Dec 2026 10:45:00 GMT"
-        },
-        {
-          "title": "Grand Theft Auto VI : Zelda erobert die Metacritic-Krone zurück - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRRNUFKWXpOay1yYlg4QVhVdzBESWwtOC05LU5WWjdFVjRkNHhQcEtVdTFPOXRZdkFWSVJXRFd2ZmxXWnlWalA0dGRMd0VQX0JmMi1nY1Z5SWY2bkMyUWhPYUY1SXhvSkZRSFpUdmF6a2pfOHpMX0FoV1Y3a0ctdzRyazY3ZWFwdDE2akU1M25HczE4cHJLSzgtUQ?oc=5",
-          "source": "XboxDynasty",
-          "pubDate": "Sat, 05 Dec 2026 18:20:00 GMT"
-        },
-        {
-          "title": "Grand Theft Auto VI : 15.000 Dialogzeilen allein für Brian Heder - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTNBaE5lVjhWcFNNaUxGd0Y2cFBDLUF2SlVVV0NsZ0Q1QzlFMWwyb2I4ZkJvbU1CN282aHJEYzFocWN1aU5mUDgxNVVWRTdCRDA2Mm1ZRTZqRnBDWHUwTE1jNktNRlRsUTZvdXh3R0w0S1RXVGd3aWtNYmhLRjVUWUcxc0lNVXFHQjYxaFpseFB5czJaNWd0OGx0VDk?oc=5",
-          "source": "XboxDynasty",
-          "pubDate": "Sat, 05 Dec 2026 16:42:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-06T14:45:57.307Z",
+      "updated": "2026-12-06T23:41:24.381Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -401,7 +401,7 @@
         },
         {
           "date": "2026-12-04",
-          "count": 16
+          "count": 17
         },
         {
           "date": "2026-12-05",
@@ -409,7 +409,7 @@
         },
         {
           "date": "2026-12-06",
-          "count": 2
+          "count": 4
         }
       ]
     },
@@ -419,8 +419,8 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (YouTube OR Twitch OR TikTok OR streamer OR creator OR viral) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 48,
-      "count24h": 3,
-      "publisherCount": 22,
+      "count24h": 1,
+      "publisherCount": 21,
       "capped": false,
       "series": [
         {
@@ -433,11 +433,11 @@
         },
         {
           "date": "2026-12-02",
-          "count": 8
+          "count": 7
         },
         {
           "date": "2026-12-03",
-          "count": 9
+          "count": 8
         },
         {
           "date": "2026-12-04",
@@ -445,14 +445,20 @@
         },
         {
           "date": "2026-12-05",
-          "count": 6
+          "count": 7
         },
         {
           "date": "2026-12-06",
-          "count": 0
+          "count": 1
         }
       ],
       "items": [
+        {
+          "title": "Wetter in GTA 6: Kann es in Leonida schneien? Was hinter den Schnee-Clips aus dem Netz steckt - PC Games (DE)",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSk0yanZlWWJVSWVXdjFiVFhuNmxsVDFEQzZpb28tQTlUd1hCT1AzYVcwXzNvYW0xblhEX05PdV9LTVlLV2ltVjQzNWxwSFJNZnZaVUlzU0tuMWFIT2tKdzRRVmQ3UWFOU0VEZFRQaFZpRTJwVGdUQnBjcGdLZklsTGVSM2NvMFl1amhXVmVBYk1jRFlNem1nNkZn?oc=5",
+          "source": "PC Games (DE)",
+          "pubDate": "Sun, 06 Dec 2026 15:45:00 GMT"
+        },
         {
           "title": "GTA 6 Refund: PrincessUnicorn und die Call-of-Duty-Frage - destroy all fanboys!",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdENOV1I4X1lfamVXaDhISXVXQkhFUmc4OTZZVk96Y1MtRVZ5QUFVeFV3MjZPQllYRWU4THNHdHhmQkZIYk5DUmtydXZWS1BkM3RxYVk5YWg2X1FpRlBMeElHSTZfMnVaRFVyemhLSmU4TlJqYjB4UFA0MnBWZGY0QmRzSFRRNU0?oc=5",
@@ -470,16 +476,10 @@
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObHprb0ZPQlV1UHBWdU9NZm5GUnlBQnpnYUNVd0EycmxRN2ZkU3BCZHgwQVhvcFdHMDN3TDNwOGJVX015TXVPU3FVSWtXXzJFM1BvMVp6eUctRVZVZ2dFVFlWMGFBemZmUlVTMFUycVlrUjRjSVV3TXE1bXh2cHlfNWJjRQ?oc=5",
           "source": "games.gg",
           "pubDate": "Sat, 05 Dec 2026 16:57:12 GMT"
-        },
-        {
-          "title": "Grand Theft Auto VI : Kuriose Begegnung in Capri versteckt kostenloses Anime-Auto - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUXd2U05sNVpPQllJOU50YXBpVGdScnZXUWxmT1FkWUJXSHZyclU1NzBIVDJSNnNISTBhaGdPd1BuTjQxVV9PYlZvcG5aNHAwNnVZdk85MW5DMGJkdkRDTVNlcllEdzR1QVFJOExOVkhwT0U3dEJGMElQTVl3a2VhaUJicXNZMC1JN3BxcHFIZUF3QkFIVW5XejBsVVZVa1Izek9iV0FZdjlhYlRIZGo1WDdR?oc=5",
-          "source": "XboxDynasty",
-          "pubDate": "Sat, 05 Dec 2026 13:45:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-06T14:45:57.307Z",
+      "updated": "2026-12-06T23:41:24.381Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -611,11 +611,11 @@
         },
         {
           "date": "2026-12-05",
-          "count": 6
+          "count": 7
         },
         {
           "date": "2026-12-06",
-          "count": 0
+          "count": 1
         }
       ]
     },
@@ -624,22 +624,22 @@
       "label": "Release & Download",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (preload OR download OR launch OR edition OR Speicherplatz OR Veröffentlichung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28preload+OR+download+OR+launch+OR+edition+OR+Speicherplatz+OR+Ver%C3%B6ffentlichung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 64,
-      "count24h": 1,
-      "publisherCount": 35,
+      "count7d": 61,
+      "count24h": 2,
+      "publisherCount": 33,
       "capped": false,
       "series": [
         {
           "date": "2026-11-30",
-          "count": 11
+          "count": 10
         },
         {
           "date": "2026-12-01",
-          "count": 9
+          "count": 8
         },
         {
           "date": "2026-12-02",
-          "count": 13
+          "count": 15
         },
         {
           "date": "2026-12-03",
@@ -655,10 +655,16 @@
         },
         {
           "date": "2026-12-06",
-          "count": 1
+          "count": 2
         }
       ],
       "items": [
+        {
+          "title": "Take-Two Interactive: Veröffentlichung des GTA-VI-Trailers im Fokus - Aktienanalyse - AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHYzLVJObjc2UDRoc0piZGZPcmNlaGNXQm5hQmhQbnhYTGUwU21DZG1fb0NEbDVHU0FNZGJkakNNdm5zdXp6TThpelZRT3Z0cjRHc19jSFFHem5EZ1NCbnBIWWxqTzVOY3FaZjFmU1ZyNHU0aUQ4MXdIM2NYcHVZVnVId0VvaS0tWDlVeWJ5ampaZUw5d2luV0hZUmxlZWNvWVRaUFU1SEpXQXdVaEk2b2JtZkR5dFBQdWtKbWZSNzA?oc=5",
+          "source": "AktienCheck.de",
+          "pubDate": "Sun, 06 Dec 2026 13:39:55 GMT"
+        },
         {
           "title": "GTA 6 PC-Port: FitGirl, ElAmigos und der Wettlauf gegen Rockstar - TARNKAPPE.INFO",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYmpXYkhVU1lkVmdPZVNydnBFR3Z1Tm45SnFnd0lLYTRQMFV3OUFGOHFuVFo3M01MNFM4Nmp4R0J0OWQ3TWhtdGpMMlBWNXN4akRjUG5zNk1JN040Q3FtdmJqNEE5Z09DUEVyU1ZTZTVlb0dDbGE4LTdhbnlFdVVBZGE2SHdUT0EzNFBSMG9lQVBLWEk?oc=5",
@@ -676,16 +682,10 @@
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMFBvalhPeXVERWQyUzRYVTNJV0h3QkNENUxCcFI5S0hOUGxaS19odHZETFNRbVE4ZWpxRmJ4RHhEM1VGRHh1MVZiTWpFY1VuT3BHN0lxZEdRNXE0azlpd3VjMjlRTUl1VXdnTFdyOFJXTFlPaTNrZFNUM2twa0h3dUtUc01NNFk2UkJvMENfY0NCX3UzbnduanJHSHJ2M1RRWTFsMW9ZZDUtY1hCSEhxYQ?oc=5",
           "source": "Foro3D",
           "pubDate": "Sat, 05 Dec 2026 11:15:23 GMT"
-        },
-        {
-          "title": "Take-Two-DMCA-Hinweis deutet an, dass die PC-Veröffentlichung von GTA 6 bevorsteht - Gamereactor Deutschland",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLVN5VndGaHNMTkpoRUdUWDRaaEZzbW1vNzBzQWhCaGRwbVQtenhfOF9XYzM3VXRyS3d3andDekJfTU56NTV0UXd3ZllCSDgtcV9HeXluTmVtZFUtVG1EYXZRSkluMHQ3YXBPZFdobDkzSVl3ZFBoUk8tX3BhdUxqUjJtaEliVTBFWUdRMWVLcUQyaWFFU0UwdVBKbkZFNERj?oc=5",
-          "source": "Gamereactor Deutschland",
-          "pubDate": "Sat, 05 Dec 2026 11:01:46 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-06T14:45:57.307Z",
+      "updated": "2026-12-06T23:41:24.381Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -821,7 +821,7 @@
         },
         {
           "date": "2026-12-06",
-          "count": 1
+          "count": 2
         }
       ]
     }
@@ -1508,6 +1508,13 @@
     },
     {
       "at": "2026-12-06T14:45:57.303Z",
+      "version": "hype-v1",
+      "score": 57,
+      "coverage": 2,
+      "signature": "news+reddit"
+    },
+    {
+      "at": "2026-12-06T23:41:24.377Z",
       "version": "hype-v1",
       "score": 57,
       "coverage": 2,

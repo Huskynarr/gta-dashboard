@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:45:44.395Z",
+  "updated": "2026-12-06T23:41:11.581Z",
   "source": "Yahoo Finance chart API",
   "series": {
     "7974": {
@@ -2136,7 +2136,7 @@
       "dayLow": 227.28,
       "fiftyTwoWeekHigh": 265.94,
       "fiftyTwoWeekLow": 183.86,
-      "volume": 2828595,
+      "volume": 2838105,
       "history": [
         {
           "date": "2025-11-07",
@@ -13089,7 +13089,7 @@
       "dayLow": 446.2,
       "fiftyTwoWeekHigh": 559.15,
       "fiftyTwoWeekLow": 349.2,
-      "volume": 27915997,
+      "volume": 28213238,
       "history": [
         {
           "date": "2025-11-07",
@@ -15270,7 +15270,7 @@
       "dayLow": 136.51,
       "fiftyTwoWeekHigh": 243.37,
       "fiftyTwoWeekLow": 124.5,
-      "volume": 334956173,
+      "volume": 345830899,
       "history": [
         {
           "date": "2025-11-07",
@@ -19632,7 +19632,7 @@
       "dayLow": 171.032,
       "fiftyTwoWeekHigh": 239,
       "fiftyTwoWeekLow": 143.3,
-      "volume": 2741788,
+      "volume": 2742738,
       "history": [
         {
           "date": "2025-11-07",
@@ -26207,7 +26207,7 @@
       "dayLow": 252.33,
       "fiftyTwoWeekHigh": 287.2,
       "fiftyTwoWeekLow": 196,
-      "volume": 37485399,
+      "volume": 37754870,
       "history": [
         {
           "date": "2025-11-07",
@@ -34039,6 +34039,65 @@
     },
     {
       "ts": "2026-12-06T14:45:49.374Z",
+      "date": "2026-12-06",
+      "slot": "evening",
+      "prices": {
+        "7974": {
+          "price": 8641,
+          "changePct": 1.14
+        },
+        "TTWO": {
+          "price": 232.38,
+          "changePct": 1.39
+        },
+        "RBLX": {
+          "price": 59.74,
+          "changePct": 4.62
+        },
+        "CDR": {
+          "price": 285.7,
+          "changePct": 1.75
+        },
+        "UBI": {
+          "price": 3.005,
+          "changePct": 1.42
+        },
+        "SONY": {
+          "price": 26.27,
+          "changePct": -0.57
+        },
+        "MSFT": {
+          "price": 450,
+          "changePct": -3.66
+        },
+        "NVDA": {
+          "price": 138.81,
+          "changePct": -7.81
+        },
+        "UBER": {
+          "price": 64.56,
+          "changePct": -1.19
+        },
+        "DASH": {
+          "price": 171.39,
+          "changePct": -1.8
+        },
+        "DHER": {
+          "price": 37.35,
+          "changePct": 0.27
+        },
+        "GME": {
+          "price": 25.2,
+          "changePct": -0.9
+        },
+        "AMZN": {
+          "price": 254.52,
+          "changePct": -1.65
+        }
+      }
+    },
+    {
+      "ts": "2026-12-06T23:41:15.857Z",
       "date": "2026-12-06",
       "slot": "evening",
       "prices": {

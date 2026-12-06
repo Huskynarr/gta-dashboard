@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-06T14:45:59.819Z",
-  "startedAt": "2026-12-06T14:45:44.266Z",
-  "durationMs": 15553,
+  "lastRun": "2026-12-06T23:41:27.283Z",
+  "startedAt": "2026-12-06T23:41:11.470Z",
+  "durationMs": 15813,
   "runSlot": "evening",
   "release": {
     "preorder": "2026-06-25T00:00:00+02:00",
@@ -33,19 +33,19 @@
   "counts": {
     "stocks": 13,
     "stockHistory": 3512,
-    "snapshots": 97,
+    "snapshots": 98,
     "wikiSeries": 8,
     "newsQueries": 5,
     "decixPoints": 573,
-    "decixHistoryPoints": 10136,
+    "decixHistoryPoints": 10243,
     "decixDailyPeaks": 36,
-    "decixSitePoints": 30411,
-    "ixpSitePoints": 13065,
+    "decixSitePoints": 30732,
+    "ixpSitePoints": 13303,
     "filings": 11,
     "pressReleases": 6,
-    "hypeSnapshots": 98,
-    "timelineSnapshots": 98,
-    "archivedNews": 6083
+    "hypeSnapshots": 99,
+    "timelineSnapshots": 99,
+    "archivedNews": 6124
   },
   "errors": [
     "wiki:gta_en: HTTP 429 We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Grand_Theft_Auto_VI/daily/20260907/20261206",
