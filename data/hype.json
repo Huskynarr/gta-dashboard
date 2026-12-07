@@ -1,27 +1,23 @@
 {
-  "updated": "2026-12-06T23:41:24.381Z",
+  "updated": "2026-12-07T17:40:48.667Z",
   "topics": [
     {
       "key": "retail",
       "label": "Handel & Marken",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (Netto OR Edeka OR supermarket OR retailer OR merchandise OR Kooperation OR Vorbestellung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28Netto+OR+Edeka+OR+supermarket+OR+retailer+OR+merchandise+OR+Kooperation+OR+Vorbestellung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 20,
-      "count24h": 0,
-      "publisherCount": 14,
+      "count7d": 21,
+      "count24h": 3,
+      "publisherCount": 13,
       "capped": false,
       "series": [
         {
-          "date": "2026-11-30",
-          "count": 2
-        },
-        {
           "date": "2026-12-01",
-          "count": 4
+          "count": 3
         },
         {
           "date": "2026-12-02",
-          "count": 3
+          "count": 2
         },
         {
           "date": "2026-12-03",
@@ -29,7 +25,7 @@
         },
         {
           "date": "2026-12-04",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-12-05",
@@ -37,37 +33,41 @@
         },
         {
           "date": "2026-12-06",
-          "count": 0
+          "count": 1
+        },
+        {
+          "date": "2026-12-07",
+          "count": 3
         }
       ],
       "items": [
         {
-          "title": "Verändert der Pre-Release-Boom um „GTA VI“ die optimistischen Aussichten für die Take-Two-Aktie? - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZzZudTgzR19VeldRTU1XMXNzV0xCUlViYlhpVGVhNk8tcm11V1l1a19VNE9waTVneVZkLWJyaG15WlBpeHgtQ0RpT2YzSU5qSTlWM1ZjY2NqT1A1eTBoQ1kxNS10Ui1oLWZMTUNkOXF2YmJLVmNJQ01HR3RBdWNRODhpNDlyZUhKU29uVWtaSDNaM0ZCRVVOZmg5MHFjLUQ2ZlVxVHNpNm1PX0dJcTdvUnhiQ2d5SzFEMGJ0RW44NnJqNlRYQXIzV0ZIdk5kSFE0Z2pKRmxocXBNYnI5NEwxbzg3VGJEblHSAecBQVVfeXFMTmc2bnU4M0dfVXpXUU1NVzFzc1dMQlJVYmJYaVRlYTZPLXJtdVdZdWtfVTRPcGk1Z3lWZC1icmhteVpQaXh4LUNEaU9mM0lOakk5VjNWY2Njak9QNXkwaENZMTUtdFItaC1mTE1DZDlxdmJiS1ZjSUNNR0d0QXVjUTg4aTQ5cmVISlNvblVrWkgzWjNGQkVVTmZoOTBxYy1ENmZVcVRzaTZtT19HSXE3b1J4YkNneUsxRDBidEVuODZyajZUWEFyM1dGSHZOZEhRNGdqSkZsaHFwTWJyOTRMMW84N1RiRG5R?oc=5",
-          "source": "Simply Wall St",
-          "pubDate": "Sat, 05 Dec 2026 16:12:22 GMT"
+          "title": "„GTA 6“: Jason ritzt ein Herz für Lucia in einen Baum – hier findet ihr den Ort - Neue Westfälische",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeElVRXlHTXFRTWFXdnJrbEJSaTFDbUY0TldGRTBaSGtFOXdwZTI3b2RxWnRxWENtVkk0dk9Kbk5sMWo5bDZXaC1iVjJjNXhyVjJvcGIwUHU2VURjZXhZQ25SS0dmd1dHUHB5NkxIMXc3UzBGNG9VcnZqMjN5TXVSSXcwWGdhaUNyRmlDUHN1OVR2MFlRZ0htWWhVMFpzTFA2ZG5WanJUM19Qb1Zqa0NSaGZySWRDbWlDOFpSY3diYVFNQWZi?oc=5",
+          "source": "Neue Westfälische",
+          "pubDate": "Mon, 07 Dec 2026 17:00:00 GMT"
         },
         {
-          "title": "Marvel's Iron Man: Enthüllung, Gameplay und Release 2027 - destroy all fanboys!",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOXRPMXFrR0ZzTXBqbnlKaU9KZ1VDN0s1VUx5TXNjY1d5WHFQSHZDeWMzQ2szMHM1NXQzWGxCTi0xWmdKVmxwWUI0bExycUYwMVhLMDZLSHQxZEowS0VqQnVvTWtYZTN2aEZnaExKTWpvTEZfSS1ZWDVmeFFNNDNPUzRna3g0UHFqZll6eHV6eG5JY3c?oc=5",
-          "source": "destroy all fanboys!",
-          "pubDate": "Sat, 05 Dec 2026 10:05:34 GMT"
+          "title": "Take-Two Aktie: Chinas Staatsmedien stören sich an Flagge - Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanI1MkRCcE56LTFtcGh4OElvZ08yZ1dwWm1IZzEtT0NHSkhJWGNrZlp4R1VMbHB3MXlLaWJxQXVJSzZVWjZweFlQYi0ySnVmc2FrTVdTSVdqakN5bWlkZ3lRWExVV0pKZXdnbGlpV2doaGpyUGpLcUdla2xVcnIzeERkNUZVMU9IR0c5Zk1heHpqQnNVNUN6YnNRcE81YUprOHlxbFZoTkJlTzIydUE?oc=5",
+          "source": "Börse Express",
+          "pubDate": "Mon, 07 Dec 2026 13:46:09 GMT"
         },
         {
-          "title": "Carly Rae Jepsen spielt Run Away With Me in GTA 6 - destroy all fanboys!",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMkI1WnBDVmo1YVZDX0xJWUo0Z3N3Nk1wNm1PSFpkWEp6dmpyZHZKYUMzUngxMU1nMnR1SEJZVTBKb1o2Zy1BVm0tNTVPc2hRTDMwY1FCckp4NzVwdnFJbVFBZUdITG5qUXNwUm9CYVViWUtHSDl4cXQyb1RiWG1zaDZGckM4ak9tWWp6UXluMjJEV19Mai1nd2lWQ2JMakU?oc=5",
-          "source": "destroy all fanboys!",
-          "pubDate": "Sat, 05 Dec 2026 08:51:33 GMT"
+          "title": "„GTA 6“: Cabrio-Verdeck öffnen – so fahrt ihr mit offenem Dach - Neue Westfälische",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR1pCVXVZcGRLUnhKZVdpSDF1Z3ZJcDJ5dWRidDJHLTVScjhxRVQ4dW9BOVBFOUhweE8tS3JaU3BtektOWGYxRS1YbEFSOF9Vb1ItelRrNm1wTERDQndrSVdoS1BtLTk1NTloS3dWUG5hM18yTzZ3RnNjRXV0emt5TE5aQ2g3NXRSazVpNTdlaEFZZGlVMzYweUtOX3J6VFFzM3F6NVFPbTlnR2E2TVE?oc=5",
+          "source": "Neue Westfälische",
+          "pubDate": "Mon, 07 Dec 2026 10:59:00 GMT"
         },
         {
-          "title": "GTA 6 Trading Cards von Panini: Vorbestellung und Preise - destroy all fanboys!",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMklhU1p1LTBjeDBTUWg5TXJEWllKZm1fcGEwNERYZFNsOUxtV0R5Yjl1R1BFbThYX05hRVVMSWhfeXR4Q2l4T285SklDcUNpa1drWWlndFMzS2dUcmZYM29LTGhxYWE3TG9wbFdWNDlWNGhCQVFZSnRLc1paY2V5dDZn?oc=5",
+          "title": "GTA 6: Gratis-Map und Poster im Rockstar Store - destroy all fanboys!",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMEp2bnF6NUEyLWNaOThBQUZ2QUoxWDVqa1RHcG5qY2Z2T0d2d3BiQ1ZjbWNlMFRMLVV5SEJIZmRwandaR09qMnJPbXVZRnFQQ2o5ZDBCVTh5NmJiWDQ2Mk9ucG1iamJhZ25PVVJZbFEwd3NGZHZCaXoyUWtrY2R6V2h6VDJDbWlLajlJ?oc=5",
           "source": "destroy all fanboys!",
-          "pubDate": "Sat, 05 Dec 2026 07:31:14 GMT"
+          "pubDate": "Sun, 06 Dec 2026 01:48:31 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-06T23:41:24.381Z",
+      "updated": "2026-12-07T17:40:48.667Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -195,7 +195,7 @@
         },
         {
           "date": "2026-12-04",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-12-05",
@@ -203,7 +203,11 @@
         },
         {
           "date": "2026-12-06",
-          "count": 0
+          "count": 1
+        },
+        {
+          "date": "2026-12-07",
+          "count": 3
         }
       ]
     },
@@ -213,67 +217,67 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (PS5 OR Xbox OR OLED OR SSD OR hardware OR bundle) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28PS5+OR+Xbox+OR+OLED+OR+SSD+OR+hardware+OR+bundle%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 100,
-      "count24h": 4,
+      "count24h": 8,
       "publisherCount": 31,
       "capped": true,
       "series": [
         {
-          "date": "2026-11-30",
-          "count": 9
-        },
-        {
           "date": "2026-12-01",
-          "count": 30
+          "count": 29
         },
         {
           "date": "2026-12-02",
-          "count": 15
+          "count": 14
         },
         {
           "date": "2026-12-03",
-          "count": 20
+          "count": 23
         },
         {
           "date": "2026-12-04",
-          "count": 17
+          "count": 16
         },
         {
           "date": "2026-12-05",
-          "count": 5
+          "count": 3
         },
         {
           "date": "2026-12-06",
-          "count": 4
+          "count": 7
+        },
+        {
+          "date": "2026-12-07",
+          "count": 7
         }
       ],
       "items": [
         {
-          "title": "Grand Theft Auto VI : Fans wittern bereits einen Hinweis auf GTA 7 - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPajBxdDhwNHZwZHdqRnZwWThUcjNsUUdiZW5jUG4yZGo0dTlhSFc4a0pYNXl0QjJ4OTRqbVRiMlJRc0UzdndtZURJYTIyOXk3ZGNtQXFLeHlsT3N0T2g3bEZuMWFnZWhBSVVtNE9CcGF2a3Q3VXd4aXhJZmpVSVY5dXd1MkRwWlFLdDF0NUhMb0l1aURsUC1XRHpYMG9YUQ?oc=5",
+          "title": "Grand Theft Auto VI : Sportwagen oder Zukunft für den eigenen Sohn? - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZElNQlA4NkJPcHZLY3Z5ZmZhMnVvdWdnYndRYzFGSldaYW8zcmFrQ19RSDNzUExhRjBJOXZqNFNNZWtobjI1MnVtbFFNMkJlWTlKcmIyaGxVOE9acndXWkM0OWYtWm5lT29XdUd1bGhpVVhlVnB3UHF5SzVUeFFHQ1d4WTRwUmRVQmhIZzFfZFpaSUxVQnlFbjVJanJFT2s?oc=5",
           "source": "XboxDynasty",
-          "pubDate": "Sun, 06 Dec 2026 16:33:00 GMT"
+          "pubDate": "Mon, 07 Dec 2026 16:30:00 GMT"
         },
         {
-          "title": "Grand Theft Auto VI : Missionen ohne Gewalt waren die härteste Nuss - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYmE2QklYakNnNzRVZHlBNzlyb1NqQUNjS3R6MndVVnkzcWttYWtYalF4Y3RPWlFuc1FuWUs4ME02b21nSXBlckpXZE51ZHRxMVZRMlc5dFlaSEQtZWpRcEt0c0lrTWFhMzdUODhzVWtwM1dyVmVPYUdGNFZyaGQ1NDNSNk5JMFJWc01nUWhjai1vSzA0NDFUSy1FM2d1M1Ni?oc=5",
+          "title": "Grand Theft Auto VI : Rockstar lässt die Ingame-Werbebranche abblitzen - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSk1fbjlmdkwzMzI0ME9aUU9icS1TRFhGUlNLdUg4Ti1NYVg0RDF2ZUlYa2VHUUxtT3R6UVRRUXE2MFhQWXY5ZXp5UHl3Q0RIQW1TdTZPS1lob1ZSaU0taG1Za0llSXlkcW5YeXQ5MUJWbWNSaUpKSHNwNTdNQVZneXhsMHdrMEE4M3ZGWG9OZHFFOWtmMzdzRTF6UVZQRml3bXlRQw?oc=5",
           "source": "XboxDynasty",
-          "pubDate": "Sun, 06 Dec 2026 11:45:00 GMT"
+          "pubDate": "Mon, 07 Dec 2026 11:20:00 GMT"
         },
         {
-          "title": "Grand Theft Auto VI : Walking-Dead-Star als freche Ladendiebin - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMFROS0h5djBZZXVOUExXRlo1cHAtdjVfWWRocjNQTXppQlY2aHZWS0Ywd1N0OWRCbkdxeGVUa1BYOHJPUTVta0FZT2UwN3k4eDg0azVYdjNJdEp2UlkzSjZxX2JfMUZYNm1tYzNkSWx4NWtIYnRaSHRJTE9mbVRpUUNqUWxrTkZKd0JxdEJ2MXdVLTAwTEtrZA?oc=5",
-          "source": "XboxDynasty",
-          "pubDate": "Sun, 06 Dec 2026 11:30:00 GMT"
+          "title": "„GTA 6“: Cabrio-Verdeck öffnen – so fahrt ihr mit offenem Dach - Neue Westfälische",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR1pCVXVZcGRLUnhKZVdpSDF1Z3ZJcDJ5dWRidDJHLTVScjhxRVQ4dW9BOVBFOUhweE8tS3JaU3BtektOWGYxRS1YbEFSOF9Vb1ItelRrNm1wTERDQndrSVdoS1BtLTk1NTloS3dWUG5hM18yTzZ3RnNjRXV0emt5TE5aQ2g3NXRSazVpNTdlaEFZZGlVMzYweUtOX3J6VFFzM3F6NVFPbTlnR2E2TVE?oc=5",
+          "source": "Neue Westfälische",
+          "pubDate": "Mon, 07 Dec 2026 10:59:00 GMT"
         },
         {
-          "title": "Grand Theft Auto VI : Modder verwandeln Leonida in eine Winterlandschaft - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVHNvdFVydmhFSURSOV9NaUI2dWtDX2p0Umx1TjNnN09lWENjSmVRUmdwdzR3STZMZnVRdmZLZ0JKa0M5V1JLd2hSZUJNUmIyZ2xYUUppYUZLby1lV0lvVW1UU2lLa0hSYm1mYi1JaXBUcmFMd3M0Sy1ObUZyZFo0ZjMtSnZlclpKZmtOS3llYlNwNF9VQ0ZlWFAwRjRodjNKUXNmOG53?oc=5",
-          "source": "XboxDynasty",
-          "pubDate": "Sun, 06 Dec 2026 10:45:00 GMT"
+          "title": "Review: GTA 6 – Vice City begeistert mit einer lebendigen Spielwelt und einer außergewöhnlichen Geschichte - TopTechNews",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWEdqMlA5NFRNTWhMT2dnM2Z6S282NE9udGlmR1c5MHFla2J6WGNkcmpJbTVJQ2x2Vk9LQTNNdHFwWWVjN1M4QjhtMWJmQjhWbjR4cHgwQXRPdUY5bGZHeXhQUTNwZ0M1Z2RNMXo1bXZHX0haRC1xSlZsZXBYOVFNalFqRXR6bXBL?oc=5",
+          "source": "TopTechNews",
+          "pubDate": "Mon, 07 Dec 2026 10:58:41 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-06T23:41:24.381Z",
+      "updated": "2026-12-07T17:40:48.667Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -409,7 +413,11 @@
         },
         {
           "date": "2026-12-06",
-          "count": 4
+          "count": 7
+        },
+        {
+          "date": "2026-12-07",
+          "count": 7
         }
       ]
     },
@@ -418,18 +426,14 @@
       "label": "Creator & Social",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (YouTube OR Twitch OR TikTok OR streamer OR creator OR viral) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 48,
-      "count24h": 1,
-      "publisherCount": 21,
+      "count7d": 49,
+      "count24h": 2,
+      "publisherCount": 24,
       "capped": false,
       "series": [
         {
-          "date": "2026-11-30",
-          "count": 9
-        },
-        {
           "date": "2026-12-01",
-          "count": 11
+          "count": 13
         },
         {
           "date": "2026-12-02",
@@ -437,22 +441,38 @@
         },
         {
           "date": "2026-12-03",
-          "count": 8
+          "count": 10
         },
         {
           "date": "2026-12-04",
-          "count": 5
-        },
-        {
-          "date": "2026-12-05",
           "count": 7
         },
         {
+          "date": "2026-12-05",
+          "count": 8
+        },
+        {
           "date": "2026-12-06",
+          "count": 3
+        },
+        {
+          "date": "2026-12-07",
           "count": 1
         }
       ],
       "items": [
+        {
+          "title": "GTA 6: Schauspieler verrät riesigen Aufwand für einen Nebencharakter - PC Games (DE)",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkdRN1RYUnRMWDhMQ09vejZQcjZOWm1ERElXX1NMbnlpU1JfZDl6UWFRODd0SXQtSzV0UFh1NG9vcGNNOWlmdURvc2JfOUVXdHJsem1jaFlzdTJ6ZHRZeFZjUXc3Mm1Na3Bscnl3a1lDNEIzbTQzS1lPMGw3d3NEOWNSbmt5ZGJXeXJ6WUZ0Sk5aTmtrVEw2c3N1alNJQlhqWHYwUVFn?oc=5",
+          "source": "PC Games (DE)",
+          "pubDate": "Mon, 07 Dec 2026 10:15:00 GMT"
+        },
+        {
+          "title": "GTA 6: Brian-Sprecher Stephen Root nahm rund 15.000 Dialogzeilen auf - Phanimenal",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR0thVkJjcTBCQldTQUMwcUJPbVNyQkUxTWJfRG5GaWh5VHY3NV9wNDZnUW1QS3VuV2NBSVlVUV9jX1U2eXE4ZlZPVVUyMXkwS3dVUmZ0Zzd2TEwwWlFnSFZONGdyV0hjTG9jZnJqYWt3RGFmSG03MWlhVlprOHI0QnpXMHpMOTY0X2d4TElnRnhfeUg4aS1VbW1qMjAyYlZrblNz?oc=5",
+          "source": "Phanimenal",
+          "pubDate": "Sun, 06 Dec 2026 18:35:00 GMT"
+        },
         {
           "title": "Wetter in GTA 6: Kann es in Leonida schneien? Was hinter den Schnee-Clips aus dem Netz steckt - PC Games (DE)",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSk0yanZlWWJVSWVXdjFiVFhuNmxsVDFEQzZpb28tQTlUd1hCT1AzYVcwXzNvYW0xblhEX05PdV9LTVlLV2ltVjQzNWxwSFJNZnZaVUlzU0tuMWFIT2tKdzRRVmQ3UWFOU0VEZFRQaFZpRTJwVGdUQnBjcGdLZklsTGVSM2NvMFl1amhXVmVBYk1jRFlNem1nNkZn?oc=5",
@@ -460,26 +480,14 @@
           "pubDate": "Sun, 06 Dec 2026 15:45:00 GMT"
         },
         {
-          "title": "GTA 6 Refund: PrincessUnicorn und die Call-of-Duty-Frage - destroy all fanboys!",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdENOV1I4X1lfamVXaDhISXVXQkhFUmc4OTZZVk96Y1MtRVZ5QUFVeFV3MjZPQllYRWU4THNHdHhmQkZIYk5DUmtydXZWS1BkM3RxYVk5YWg2X1FpRlBMeElHSTZfMnVaRFVyemhLSmU4TlJqYjB4UFA0MnBWZGY0QmRzSFRRNU0?oc=5",
+          "title": "Dodos Rising aus GTA VI kapert PETA und stürmt Burger Shot in Miami - destroy all fanboys!",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRF9xSGxJbm52RFp2anJzTHBsYldLblV6U3JNdENING9mMTAxQVNnaUFmNkJEa3BTb253dWxyOEhVTU5qZTU3Q2MwbXJFb09tLXVBa3lJa0pudzg2aFpnb0lnV29tcmVhVm9adHNQWWlMZ0hLMTVTTG9zdmxMejJZaDZGVm91dHJIS2RqNEdn?oc=5",
           "source": "destroy all fanboys!",
-          "pubDate": "Sat, 05 Dec 2026 19:39:21 GMT"
-        },
-        {
-          "title": "GTA 6: Stephen Root hat nach eigenen Angaben 15.000 Zeilen als Brian aufgenommen - games.gg",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUU5oLXBPRE9HSEp3azZqd2FsUFY1OVdxbFBEWl9nY2lDY0U2UjVTR2xta2Y1Zm5UYjluaGNMSGNLZDJJQVRkeFpZRlJxWjRZbnMwN1BScTUyaDFuaUhWdkgxS0RxSUpJbWVnTjBWQjNEV2dLTURQXzA0WDQ3N3hBeVhNMlVSd0h0M3BBXzNmNVJLcWhyclZlSmxqQXpVeTVvN1FWejRUZw?oc=5",
-          "source": "games.gg",
-          "pubDate": "Sat, 05 Dec 2026 17:49:11 GMT"
-        },
-        {
-          "title": "GTA 6: Zombie-Minispiel-Map erinnert an Liberty City - games.gg",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObHprb0ZPQlV1UHBWdU9NZm5GUnlBQnpnYUNVd0EycmxRN2ZkU3BCZHgwQVhvcFdHMDN3TDNwOGJVX015TXVPU3FVSWtXXzJFM1BvMVp6eUctRVZVZ2dFVFlWMGFBemZmUlVTMFUycVlrUjRjSVV3TXE1bXh2cHlfNWJjRQ?oc=5",
-          "source": "games.gg",
-          "pubDate": "Sat, 05 Dec 2026 16:57:12 GMT"
+          "pubDate": "Sun, 06 Dec 2026 03:06:38 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-06T23:41:24.381Z",
+      "updated": "2026-12-07T17:40:48.667Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -595,7 +603,7 @@
         },
         {
           "date": "2026-12-01",
-          "count": 11
+          "count": 13
         },
         {
           "date": "2026-12-02",
@@ -603,18 +611,22 @@
         },
         {
           "date": "2026-12-03",
-          "count": 9
+          "count": 10
         },
         {
           "date": "2026-12-04",
-          "count": 5
-        },
-        {
-          "date": "2026-12-05",
           "count": 7
         },
         {
+          "date": "2026-12-05",
+          "count": 8
+        },
+        {
           "date": "2026-12-06",
+          "count": 3
+        },
+        {
+          "date": "2026-12-07",
           "count": 1
         }
       ]
@@ -624,68 +636,68 @@
       "label": "Release & Download",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (preload OR download OR launch OR edition OR Speicherplatz OR Veröffentlichung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28preload+OR+download+OR+launch+OR+edition+OR+Speicherplatz+OR+Ver%C3%B6ffentlichung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 61,
-      "count24h": 2,
-      "publisherCount": 33,
+      "count7d": 50,
+      "count24h": 3,
+      "publisherCount": 29,
       "capped": false,
       "series": [
-        {
-          "date": "2026-11-30",
-          "count": 10
-        },
         {
           "date": "2026-12-01",
           "count": 8
         },
         {
           "date": "2026-12-02",
-          "count": 15
+          "count": 12
         },
         {
           "date": "2026-12-03",
-          "count": 14
+          "count": 13
         },
         {
           "date": "2026-12-04",
-          "count": 9
+          "count": 8
         },
         {
           "date": "2026-12-05",
-          "count": 3
+          "count": 2
         },
         {
           "date": "2026-12-06",
           "count": 2
+        },
+        {
+          "date": "2026-12-07",
+          "count": 3
         }
       ],
       "items": [
+        {
+          "title": "PS5 günstig kaufen im Dezember 2026: Ticker zu Preis und Verfügbarkeit von Disc/Digital Edition - GamePro",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VdWthR0xEbXFOR2QycnZ5RUZjWkE5OXNOaWdQZ043VEFub0FlMFlFdS0zN0ZESlgtRVFEbFZWM3Bkd2xTcHRfQTZKV090TzhBVUwzZVUyejh3UGNZLU56TUpURnpyZXFpdTQ0S0dlM2k5RTFx?oc=5",
+          "source": "GamePro",
+          "pubDate": "Mon, 07 Dec 2026 14:12:14 GMT"
+        },
+        {
+          "title": "Vor Weihnachten günstig zur PS5: Hier lohnt sich der Blick - PC Games Hardware",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObTN4N21TSHphSU5JNDd6eVZHMEsydFF2UXpEa0ZFMjJISS1rMUI1S25FVENrTmV5XzlfNmFIQ3Y2SXRuYmRQdWUzUnFqTk5vZXc2RjZERGpQNVVjLTZVRWxmYi1vOGl6RkRnczBkdXBWdXFRc016ajRvQWQ5em84SElTbzIwbU9xMGtXa250SW1RZUlPSUo3dXRmTEZtY1hZMHNyT2dESS11eXA1VHE4ZHZ4dVdhZ01McmhNUkNsQWJBSDFldzdYS2dyOTIxVmFMcnRIdEFpbThWTVlPaUJIVFFJN2thUnE2bEdxbVNBZ0ZOeVR4V1dhdzNpTQ?oc=5",
+          "source": "PC Games Hardware",
+          "pubDate": "Mon, 07 Dec 2026 10:45:00 GMT"
+        },
+        {
+          "title": "‘GTA 6’ Sets an Entertainment Launch Record With $3.79 Billion in Day-One Sales, Rockstar Says - IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55NmhSeDQ5VGxuZE8yVzA0TVNyRktubFZZbjFXZUFPU2s0Yk5LZXhHQUtZV05JRWtyOUtBU1B3SEI2MURsdmZDdmI1QVFvSDV6U3c?oc=5",
+          "source": "IMDb",
+          "pubDate": "Mon, 07 Dec 2026 01:41:47 GMT"
+        },
         {
           "title": "Take-Two Interactive: Veröffentlichung des GTA-VI-Trailers im Fokus - Aktienanalyse - AktienCheck.de",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHYzLVJObjc2UDRoc0piZGZPcmNlaGNXQm5hQmhQbnhYTGUwU21DZG1fb0NEbDVHU0FNZGJkakNNdm5zdXp6TThpelZRT3Z0cjRHc19jSFFHem5EZ1NCbnBIWWxqTzVOY3FaZjFmU1ZyNHU0aUQ4MXdIM2NYcHVZVnVId0VvaS0tWDlVeWJ5ampaZUw5d2luV0hZUmxlZWNvWVRaUFU1SEpXQXdVaEk2b2JtZkR5dFBQdWtKbWZSNzA?oc=5",
           "source": "AktienCheck.de",
           "pubDate": "Sun, 06 Dec 2026 13:39:55 GMT"
-        },
-        {
-          "title": "GTA 6 PC-Port: FitGirl, ElAmigos und der Wettlauf gegen Rockstar - TARNKAPPE.INFO",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYmpXYkhVU1lkVmdPZVNydnBFR3Z1Tm45SnFnd0lLYTRQMFV3OUFGOHFuVFo3M01MNFM4Nmp4R0J0OWQ3TWhtdGpMMlBWNXN4akRjUG5zNk1JN040Q3FtdmJqNEE5Z09DUEVyU1ZTZTVlb0dDbGE4LTdhbnlFdVVBZGE2SHdUT0EzNFBSMG9lQVBLWEk?oc=5",
-          "source": "TARNKAPPE.INFO",
-          "pubDate": "Sun, 06 Dec 2026 11:59:18 GMT"
-        },
-        {
-          "title": "PS5 günstig kaufen im Dezember 2026: Ticker zu Preis und Verfügbarkeit von Disc/Digital Edition - GamePro",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VdWthR0xEbXFOR2QycnZ5RUZjWkE5OXNOaWdQZ043VEFub0FlMFlFdS0zN0ZESlgtRVFEbFZWM3Bkd2xTcHRfQTZKV090TzhBVUwzZVUyejh3UGNZLU56TUpURnpyZXFpdTQ0S0dlM2k5RTFx?oc=5",
-          "source": "GamePro",
-          "pubDate": "Sat, 05 Dec 2026 11:23:50 GMT"
-        },
-        {
-          "title": "GTA VI vereinnahmte in seiner Veröffentlichungswoche über 40 Prozent der Spielzeit - Foro3D",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMFBvalhPeXVERWQyUzRYVTNJV0h3QkNENUxCcFI5S0hOUGxaS19odHZETFNRbVE4ZWpxRmJ4RHhEM1VGRHh1MVZiTWpFY1VuT3BHN0lxZEdRNXE0azlpd3VjMjlRTUl1VXdnTFdyOFJXTFlPaTNrZFNUM2twa0h3dUtUc01NNFk2UkJvMENfY0NCX3UzbnduanJHSHJ2M1RRWTFsMW9ZZDUtY1hCSEhxYQ?oc=5",
-          "source": "Foro3D",
-          "pubDate": "Sat, 05 Dec 2026 11:15:23 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-06T23:41:24.381Z",
+      "updated": "2026-12-07T17:40:48.667Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -822,6 +834,10 @@
         {
           "date": "2026-12-06",
           "count": 2
+        },
+        {
+          "date": "2026-12-07",
+          "count": 3
         }
       ]
     }
@@ -1517,6 +1533,13 @@
       "at": "2026-12-06T23:41:24.377Z",
       "version": "hype-v1",
       "score": 57,
+      "coverage": 2,
+      "signature": "news+reddit"
+    },
+    {
+      "at": "2026-12-07T17:40:48.663Z",
+      "version": "hype-v1",
+      "score": 60,
       "coverage": 2,
       "signature": "news+reddit"
     }
