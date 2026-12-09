@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T02:57:20.315Z",
+  "updated": "2026-12-09T19:30:31.131Z",
   "description": "Hourly append-only snapshots of all point-in-time GTA VI signals (null = source unavailable in that run).",
   "snapshots": [
     {
@@ -18876,6 +18876,182 @@
           "release": {
             "count24h": 9,
             "count7d": 46
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-12-09T19:30:31.131Z",
+      "stocks": {
+        "7974": {
+          "price": 8906,
+          "changePct": 6.01,
+          "volume": 13934000
+        },
+        "TTWO": {
+          "price": 240.99,
+          "changePct": 1.58,
+          "volume": 1553975
+        },
+        "RBLX": {
+          "price": 68.51,
+          "changePct": 0.12,
+          "volume": 5103649
+        },
+        "CDR": {
+          "price": 287.2,
+          "changePct": 0.53,
+          "volume": 352178
+        },
+        "UBI": {
+          "price": 3.02,
+          "changePct": 0.07,
+          "volume": 760840
+        },
+        "SONY": {
+          "price": 25.84,
+          "changePct": -0.23,
+          "volume": 2214290
+        },
+        "MSFT": {
+          "price": 454.355,
+          "changePct": -4.72,
+          "volume": 14507380
+        },
+        "NVDA": {
+          "price": 130.51,
+          "changePct": 0.5,
+          "volume": 159115307
+        },
+        "UBER": {
+          "price": 61.005,
+          "changePct": -2.2,
+          "volume": 19575095
+        },
+        "DASH": {
+          "price": 169.365,
+          "changePct": -2.69,
+          "volume": 1735938
+        },
+        "DHER": {
+          "price": 37.83,
+          "changePct": 0.99,
+          "volume": 153752
+        },
+        "GME": {
+          "price": 25.43,
+          "changePct": 0.08,
+          "volume": 7695129
+        },
+        "AMZN": {
+          "price": 255.005,
+          "changePct": -1.71,
+          "volume": 14316640
+        }
+      },
+      "wikipedia": null,
+      "news": {
+        "gta_en": {
+          "count24h": 28,
+          "count7d": 100
+        },
+        "gta_de": {
+          "count24h": 35,
+          "count7d": 100
+        },
+        "lore": {
+          "count24h": 15,
+          "count7d": 100
+        },
+        "sick_de": {
+          "count24h": 1,
+          "count7d": 22
+        },
+        "rockstar": {
+          "count24h": 33,
+          "count7d": 100
+        }
+      },
+      "reddit": {
+        "subscribers": 1857461,
+        "posts24h": 100,
+        "postsPerHour": 100,
+        "topScore": 1
+      },
+      "redditGta": {
+        "subscribers": 3637689,
+        "posts24h": 100,
+        "postsPerHour": 44.4,
+        "topScore": 1
+      },
+      "steam": {
+        "gta5": 63826
+      },
+      "trends": {
+        "de": 0,
+        "us": 0
+      },
+      "rockstar": {
+        "ok": true,
+        "status": 200,
+        "latencyMs": 622
+      },
+      "playstation": {
+        "ok": true,
+        "preloadMention": true
+      },
+      "decix": {
+        "allTimePeak": 22399512831474,
+        "current": 22399512831474,
+        "graphAverage": 15980437031548,
+        "graphPeak": 22399512831474,
+        "allTimePeakDate": "2026-10-14",
+        "monthPeak": 22399512831474,
+        "monthPeakAt": 1796843400000
+      },
+      "decixSites": {
+        "NYC": {
+          "current": 2130439057407,
+          "allTimePeak": 2439179990312
+        },
+        "MAD": {
+          "current": 1146264921738,
+          "allTimePeak": 1557194566672
+        },
+        "DXB": {
+          "current": 927203415594,
+          "allTimePeak": 1302891556403
+        }
+      },
+      "ixpSites": {
+        "AMS": {
+          "current": 13942475000000,
+          "peak12m": 15822283000000
+        },
+        "LON": {
+          "current": 2612345284680,
+          "peak12m": 3434354559488
+        }
+      },
+      "hype": {
+        "score": 93,
+        "coverage": 2,
+        "topics": {
+          "retail": {
+            "count24h": 6,
+            "count7d": 21
+          },
+          "hardware": {
+            "count24h": 32,
+            "count7d": 100
+          },
+          "creators": {
+            "count24h": 8,
+            "count7d": 51
+          },
+          "release": {
+            "count24h": 10,
+            "count7d": 45
           }
         }
       }
