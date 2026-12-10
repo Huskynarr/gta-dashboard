@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:30:44.116Z",
+  "updated": "2026-12-10T21:30:13.612Z",
   "decix": {
     "fetchedAt": "2026-12-09T19:30:44.635Z",
     "meta": {
@@ -2293,11 +2293,11 @@
   "rockstar": {
     "status": 200,
     "ok": true,
-    "latencyMs": 622,
+    "latencyMs": 200,
     "bytes": 1468440,
     "title": "Grand Theft Auto VI – Rockstar Games",
     "preloadMention": true,
-    "checkedAt": "2026-12-09T19:30:31.300Z"
+    "checkedAt": "2026-12-10T21:29:56.514Z"
   },
   "preload": {
     "preorder": "2026-06-25T00:00:00+02:00",
@@ -2312,10 +2312,12 @@
     "note": "PS5: 10.11.2026, 00:00 lokal · Xbox: 10.11.2026, 00:00 GMT (01:00 CET) · Physical Code-in-Box: 12.11.2026 · Release: 19.11.2026, 00:00 lokal"
   },
   "sources": {
-    "decix": "ok",
+    "decix": "degraded",
     "decixHistory": "ok",
-    "decixSites": "ok",
+    "decixSites": "degraded",
     "rockstar": "ok",
     "preload": "ok"
-  }
+  },
+  "decixError": "HTTP 503 Service Unavailable — https://www.de-cix.net/api/traffic/FRA/2days",
+  "decixSitesError": "NYC: HTTP 503 Service Unavailable — https://www.de-cix.net/api/traffic/NYC/2days; MAD: HTTP 503 Service Unavailable — https://www.de-cix.net/api/traffic/MAD/2days; DXB: HTTP 403 Forbidden — https://www.de-cix.net/api/traffic/DXB/2days"
 }
