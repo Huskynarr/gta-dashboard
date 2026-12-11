@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:30:13.612Z",
+  "updated": "2026-12-11T22:32:12.169Z",
   "decix": {
     "fetchedAt": "2026-12-09T19:30:44.635Z",
     "meta": {
@@ -2293,11 +2293,11 @@
   "rockstar": {
     "status": 200,
     "ok": true,
-    "latencyMs": 200,
-    "bytes": 1468440,
+    "latencyMs": 201,
+    "bytes": 1469247,
     "title": "Grand Theft Auto VI – Rockstar Games",
     "preloadMention": true,
-    "checkedAt": "2026-12-10T21:29:56.514Z"
+    "checkedAt": "2026-12-11T22:31:51.594Z"
   },
   "preload": {
     "preorder": "2026-06-25T00:00:00+02:00",
@@ -2319,5 +2319,5 @@
     "preload": "ok"
   },
   "decixError": "HTTP 503 Service Unavailable — https://www.de-cix.net/api/traffic/FRA/2days",
-  "decixSitesError": "NYC: HTTP 503 Service Unavailable — https://www.de-cix.net/api/traffic/NYC/2days; MAD: HTTP 503 Service Unavailable — https://www.de-cix.net/api/traffic/MAD/2days; DXB: HTTP 403 Forbidden — https://www.de-cix.net/api/traffic/DXB/2days"
+  "decixSitesError": "NYC: HTTP 503 Service Unavailable — https://www.de-cix.net/api/traffic/NYC/2days; MAD: HTTP 503 Service Unavailable — https://www.de-cix.net/api/traffic/MAD/2days; DXB: HTTP 503 Service Unavailable — https://www.de-cix.net/api/traffic/DXB/2days"
 }

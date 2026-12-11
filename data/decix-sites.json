@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:30:19.856Z",
+  "updated": "2026-12-11T22:32:19.816Z",
   "source": "DE-CIX traffic API",
   "start": "2026-11-01T00:00:00.000Z",
   "sites": {
@@ -9,7 +9,7 @@
       "timeZone": "America/New_York",
       "status": "degraded",
       "error": "HTTP 503 Service Unavailable — https://www.de-cix.net/api/traffic/NYC/2days",
-      "fetchedAt": "2026-12-10T21:30:16.970Z",
+      "fetchedAt": "2026-12-11T22:32:15.682Z",
       "meta": {
         "current": 1518671401046,
         "allTimePeak": 2439179990312
@@ -45075,7 +45075,7 @@
       "timeZone": "Europe/Madrid",
       "status": "degraded",
       "error": "HTTP 503 Service Unavailable — https://www.de-cix.net/api/traffic/MAD/2days",
-      "fetchedAt": "2026-12-10T21:30:19.052Z",
+      "fetchedAt": "2026-12-11T22:32:17.608Z",
       "meta": {
         "current": 732382730999,
         "allTimePeak": 1557194566672
@@ -89756,7 +89756,7 @@
       "label": "Dubai",
       "timeZone": "Asia/Dubai",
       "status": "degraded",
-      "error": "HTTP 403 Forbidden — https://www.de-cix.net/api/traffic/DXB/2days",
+      "error": "HTTP 503 Service Unavailable — https://www.de-cix.net/api/traffic/DXB/2days",
       "fetchedAt": "2026-12-10T21:30:19.588Z",
       "meta": {
         "current": 838494848280,
