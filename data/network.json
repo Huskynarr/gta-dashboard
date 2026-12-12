@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:32:12.169Z",
+  "updated": "2026-12-12T21:08:47.982Z",
   "decix": {
     "fetchedAt": "2026-12-09T19:30:44.635Z",
     "meta": {
@@ -2293,11 +2293,11 @@
   "rockstar": {
     "status": 200,
     "ok": true,
-    "latencyMs": 201,
+    "latencyMs": 172,
     "bytes": 1469247,
     "title": "Grand Theft Auto VI – Rockstar Games",
     "preloadMention": true,
-    "checkedAt": "2026-12-11T22:31:51.594Z"
+    "checkedAt": "2026-12-12T21:08:31.723Z"
   },
   "preload": {
     "preorder": "2026-06-25T00:00:00+02:00",
