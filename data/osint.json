@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:29:04.935Z",
+  "updated": "2026-12-14T23:40:14.649Z",
   "wikipedia": {
     "gta_en": {
       "key": "gta_en",
@@ -3396,27 +3396,23 @@
       "label": "GTA VI · EN",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\")",
       "count7d": 100,
-      "count24h": 9,
+      "count24h": 16,
       "series": [
         {
-          "date": "2026-12-07",
-          "count": 7
-        },
-        {
           "date": "2026-12-08",
-          "count": 15
+          "count": 24
         },
         {
           "date": "2026-12-09",
-          "count": 15
+          "count": 10
         },
         {
           "date": "2026-12-10",
-          "count": 16
+          "count": 11
         },
         {
           "date": "2026-12-11",
-          "count": 32
+          "count": 28
         },
         {
           "date": "2026-12-12",
@@ -3424,45 +3420,49 @@
         },
         {
           "date": "2026-12-13",
-          "count": 7
+          "count": 3
+        },
+        {
+          "date": "2026-12-14",
+          "count": 16
         }
       ],
       "items": [
         {
-          "title": "GTA 6 hides a rare, free car you can completely miss in Chapter 3 - Mashable",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmFlVDZUd1pKeGVnU3N0VlUwYlZaZXpJWXpteWk3VE1PV01aVmR3NDZmal9EMzlUWnlKN05KcFl4Q0hVRm5HdUtjMWh0TWZ3Z3VqbkZEdEVDTXUwanlLNTRNVy11anJ5SmUzeV9FVVdCZi15b3M5THY0OXJHSVpJSWJyVjg2VXpFM1FhdExDWmxTSlFKaGNzaW53?oc=5",
-          "source": "Mashable",
-          "pubDate": "Sun, 13 Dec 2026 16:15:20 GMT"
+          "title": "GTA VI: Chapter 1 Review - The Skyline View",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONS0zRGdpUWw1VlJWY3RtYl9XNU01OWFmc3NNdjhZUTlaOFlSS09CN2tkcTRfOU1YdE1ESmctOWRTNkU5bU1FUTJ4X3VjdVdsRnl2QkNoRkFVMHZNU0pZenZqOE5xNENJTHV5bk1DWG9aZWlsb1d2MU5PYjBnal9FT3EwMTdFdGxRcFU3cHZ3?oc=5",
+          "source": "The Skyline View",
+          "pubDate": "Mon, 14 Dec 2026 21:37:17 GMT"
         },
         {
-          "title": "GTA VI Malware: Two Lures, One Backdoor - Huntress",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JX2trM0NlQ2FPZUVuVFlMY2M2Z19TeV9oVnZnMXBmTlNrbnpqbEI2Wk1ycU84dm1XMEdkNEJnOGZ0elRFbXc1dUZhdXpHRFlNdGhBdzBsY1JEQQ?oc=5",
-          "source": "Huntress",
-          "pubDate": "Sun, 13 Dec 2026 14:41:42 GMT"
+          "title": "GTA 6 Is Just A Cozy Life Sim With Guns - GameSpot",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWSnFyVU1SVFV6Z0pKUE1vbjg4MkwtNUFjUWFnYW9BUnBWWmFNSVR5LU9nMlVnNFQtVndLWWltNUVJYzZyc0czMl9PX0F6UGFyd2JDaXBnUFNqc0FfYlJ5SE9ITHc1NFg2bWoxLXZHbWpQeW5BNTFodXAwT3ZCUlk?oc=5",
+          "source": "GameSpot",
+          "pubDate": "Mon, 14 Dec 2026 20:31:35 GMT"
         },
         {
-          "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader - Huntress",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
-          "source": "Huntress",
-          "pubDate": "Sun, 13 Dec 2026 13:41:29 GMT"
+          "title": "Who’s making nine figures in health care, and the hospital scene in GTA 6 - STAT",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUdMQUxmS3RJemppRUgySkM4ZUlydFdpV1g5WHlWMVpvTlpsa3BDVzVHbVJqeVpkczR3MGc5X3ppOHNrc1Q3eGRvdXJhb3FRRnBCRnRqcDAzTkF5cHBiazctN1NwVVpqclF2MFZTVU83Qy02SDc1UVlGM2N4UHN3VVNZUU44SFV2amtPaWpJQjJ2VkNmRDNjRUQ3RWt5V2NGWlQ1czRGaDMybUJ1aXVibzZaWDcxcW8?oc=5",
+          "source": "STAT",
+          "pubDate": "Mon, 14 Dec 2026 19:39:08 GMT"
         },
         {
-          "title": "GTA 6 Has Players Experiencing Something Bizarre. A Psychologist Weighs In. - Slate",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0Y2l0WWpDcUdjQXRGQUdhakRucUtMTy1za0dEc1hfQkdnMS1PQjVLLUNGaEgyX0JNYkVpTVU5LXRsbFdYb1ZOUGgtbk15VDZYb3JXZVpKRHRlS0prajZSRE9KdWdUM1lOMll3cFlzXzVjMjFOelNZ?oc=5",
-          "source": "Slate",
-          "pubDate": "Sun, 13 Dec 2026 10:45:00 GMT"
+          "title": "GTA 6 Just Got Its First Discount Before Christmas - Lifehacker",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdG1feXo3a2ZQbTFGTWFtV04xNzNwSE9BMmd6cVlzWkw1al9XbWlJNlFNWkVfalQ0MFJwOGljeWgxTUpoZHZwUHEzSzhEeGVVd1JINGMwM0NLTDl5S1l5aE5CMHQtemtqMzlKRmhsaE9zejNjT3hYNHJEcTZIUGlQbV9MaEVDUVBIVEFFVDF4c2s?oc=5",
+          "source": "Lifehacker",
+          "pubDate": "Mon, 14 Dec 2026 19:30:00 GMT"
         },
         {
-          "title": "I spend all my free time playing GTA 6, but I don’t neglect real-life chores thanks to this one hidden feature - Tom's Guide",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSzVHTUNNdVVud1R4cTJPTnAxZzQwX2g1bXd2eFphSU9IMU5hTUdkcnpsVGpwSGtuYmsxd1IzYmRyVXFYSERqUDhubWU1Z216TGlYaUxndmY4bGNQdlVPRHIzOFNtbnlmbW5jb3pIdGFGRWJWRkZNSDdkcUwzb1hLRko3YWZpRUtkWWZtVmZfc2otMTNXYWNZT25UVEpSZU91QkF0Q2hBN2tkclk5Yml5Ny15Z1hSclFzb0JreWpucWwzYUlsYVNsYjlSY01YbGFGWnY3ZHJrQVI?oc=5",
-          "source": "Tom's Guide",
-          "pubDate": "Sun, 13 Dec 2026 07:00:00 GMT"
+          "title": "Injustice 3 Will Cost More Than GTA 6 for the Full Roster, Topping Out at a $300 Collector’s Edition - LevelUp",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNjg2bGVoQXRha0dvNXB3N3Z2dFdYZzhSYlRrZ3BXdGJ5QlhhXzBZOWJUdF9wakRXUGlEdzByYUhYTnNHUlNLeDNfNE9vbHA5UXdvZHVoMGQ2X2hiSFdsMnN1bzF2T1djQzJpMHFQbEIyV3BjV29FQjRUclZEVGhYLWZEU0tFaHc5a0VIdVZxUUlGOUh2WW8zbHF5ajRZU3lMSEZ0VGNrWHN3d29VMEpLOFk5WDBrQnNIR2dqQkdmdE5SaHNRZTJpRS1n?oc=5",
+          "source": "LevelUp",
+          "pubDate": "Mon, 14 Dec 2026 19:03:15 GMT"
         },
         {
-          "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch - infoq.com",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xMmZwU19wQjFMUG9oMEhGZzZ4OWZOT0stcWhRd3dyWU9jbmtDY1M1MnJBS1R2N3VaRVh3aEtnMnhtVGtRSjN3SVVNdy1acS0tMEJYUTR2SzN6Y2RsM2dqaHBCWldvQ2haSkE1WQ?oc=5",
-          "source": "infoq.com",
-          "pubDate": "Sun, 13 Dec 2026 06:32:41 GMT"
+          "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement - Ars Technica",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWEhvU1gyVDRZVC0wTDNZNGtXNzNSYzNlUE1PZ0NLOTczeVo4V21DdGt0cHhyWVJTeVFFU2xMbWVZeVQwR1ZLWjEydC1XVUV0UEJMVlUtTWtsekVoSXVZZHh0ZzBlbEdqT1J2dXR2WXlTR1FEY0FMdDVmYTYxT0ZGZFc3RXhtODZFY1VpdFJKMXlaSjU5dnN4OGpJeVhFb2s3NG53U190VG1QUzZDcHVzZThramZUMGpJb200?oc=5",
+          "source": "Ars Technica",
+          "pubDate": "Mon, 14 Dec 2026 17:55:56 GMT"
         }
       ],
       "history": [
@@ -3633,6 +3633,10 @@
         {
           "date": "2026-12-13",
           "count": 7
+        },
+        {
+          "date": "2026-12-14",
+          "count": 16
         }
       ]
     },
@@ -3641,73 +3645,73 @@
       "label": "GTA VI · DE",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\")",
       "count7d": 100,
-      "count24h": 16,
+      "count24h": 48,
       "series": [
         {
-          "date": "2026-12-07",
-          "count": 1
-        },
-        {
           "date": "2026-12-08",
-          "count": 7
-        },
-        {
-          "date": "2026-12-09",
           "count": 6
         },
         {
+          "date": "2026-12-09",
+          "count": 7
+        },
+        {
           "date": "2026-12-10",
-          "count": 9
+          "count": 8
         },
         {
           "date": "2026-12-11",
-          "count": 45
+          "count": 6
         },
         {
           "date": "2026-12-12",
-          "count": 16
+          "count": 5
         },
         {
           "date": "2026-12-13",
-          "count": 16
+          "count": 20
+        },
+        {
+          "date": "2026-12-14",
+          "count": 48
         }
       ],
       "items": [
         {
-          "title": "GTA 6 - 13 Quality of Life-Verbesserungen, die sich Fans dringend wünschen - GamePro",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRmI1bWxhcmdFNnZ1SXhJWHY4RWtZX0VrTVhLUTB2WFl4UVlra3V5V3M0b29NUi1vTXNzUEhmcXFNNHVXME5MeVlHTVQzcGRnMkF5N1JQV2VBbGJ0eEUxMUg1a3pEaTlzLTl0dUo3LVdtSU1UcTFKYlgtWVRGYWpaeWdjYnB4ZnJqNURwUmRybGFXV1I0Zzdj?oc=5",
+          "title": "GTA 6: Hinweis auf ein GTA-4-Remaster? Oder etwas anderes? Easter Eggs lassen Spieler spekulieren - PLAY3.DE",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaVc0ZWVBVHdVTDNsS0RDRzl6VmxQUFYxM2d0aXJhZTg1dGM5RWpOZTZCYk9nX3dtRXl4dkRpU1h1dG1md3lJNGwyb2dHM0lmVC1Rcm9pSmZhckdySXVVdUUwR1ZPRG96MGF4RW92M3ZBeHJoU0trRFZFYktEcXFCLW9HVHVhazNnYWhVRk1Gci1FV3Rvejh5RUlPSlJvVFQ1RFp4aE5ySUFFSE5EUmxCdE5reDdQczdvendxbGJSTW5wWjdTakE?oc=5",
+          "source": "PLAY3.DE",
+          "pubDate": "Mon, 14 Dec 2026 18:38:00 GMT"
+        },
+        {
+          "title": "82-Jährige Jacqueline zockt GTA 6, um Einsamkeit und Trauer nach dem Verlust ihres Mannes zu überwinden - GamePro",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX2tSUTBKb1Q5UDVjb05YQzJ5a3l5cVhFZ2tDRGdLOERpdnlEY0RwWkR5VHRFY3ozRnJqVDFYaFlxa1kyZURyN1BENHQ2NlRmLTlUVldYdHNjeFVielBaNFgwY0dpVEpKWi1XQTR5bGZWcFplRHFXOUVKUFNjN3QwNDZpTWJJbElPdjZn?oc=5",
           "source": "GamePro",
-          "pubDate": "Sun, 13 Dec 2026 20:11:00 GMT"
+          "pubDate": "Mon, 14 Dec 2026 17:29:00 GMT"
         },
         {
-          "title": "GTA 6 : Selbst der Rockstar-Chef war nach 100 Stunden leicht frustriert - PC Games Hardware",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbmxiZXRyVnFmNFRkNmpuQzRZRHowZmtDb1pBYlhnci1pbjNLcWpFY0ZmUGwxQjV0TldyNHlvSEhjTmlVejg4V2NJNjdRVXdpaExQYmxvTjJLT1psMEtTbUZBY0ZiTjhsUlV5eTUwUXBqMGxnaTNNTlV6Um1sS1BFOER3YnVObmtnTDU5VlZTNS1hcDEtSXI3aWpnSFdHUVgxNndyVVVnOEExZzJNTDBxVlBYMUYwdzBVMUJkY2ZhUTU1d0NpTG5Z?oc=5",
-          "source": "PC Games Hardware",
-          "pubDate": "Sun, 13 Dec 2026 17:30:00 GMT"
+          "title": "GTA VI am PC durchgespielt: Nutzer zockte inoffizielle Portierung an Mittelklasse-Rechner - Hartware.net",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYVM4RTM1ci11WDVqN2VHanFOWkZUWDZJRHVVclhqYnB2TWxWdWFwOVhCYTRUWjA1Z3F3ZW1lZjA0TGlEcUdESzE2NHBic1JVcFU4Z0FTbFNEd09tNUFvaDdva1hVa0VwaGFDZ2UzTjlaekFJUmFGclJ5aHRyc2gyX0l4M1JkZDRSc1YwUnE3Q3EtWldKbTQxa2dsQXlLb0c3Wk1LSW5pY083VU1rRE1jWldpVWFRc19xUmc?oc=5",
+          "source": "Hartware.net",
+          "pubDate": "Mon, 14 Dec 2026 17:24:00 GMT"
         },
         {
-          "title": "GTA 6-Fan findet Lucias Outfit vom 2022er Leak im Spiel – so findet ihr es - GamePro",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZaklMUzJvUF84UkkwTk5NalM3cGxEWVlUcktablZPX0NnNU44YXBxRmMyNGVWZFIwTV9TamtHbnMweHpxTnl4Q2Z2eWQ4MldOM0FkV1AyYlJ0dy1ISnVuSDdOUHh4dkMyVVVIR0IxUGY5dUFVTFNpUTFQTm56UQ?oc=5",
-          "source": "GamePro",
-          "pubDate": "Sun, 13 Dec 2026 17:05:00 GMT"
+          "title": "iOS direkt in GTA 6: Modder verwandelt das In-Game-Handy in ein funktionierendes iPhone - Giga",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORlVUdUx2RnBPNXJWdFpqZGxqV3NsTm5mM1VaMTVtUUp3ZTJQa215MGJDMGpvWEFrM3lUaExGTDBUcmRaRTJwWS1IQno1TzF2dGNVdEdGb2NwUDY2X1FqYktfcTNBQnNjOFJzZzFoaEVhVDhGS3hhaTFWcWp6WHFOSGdROU5McFJBaExlODdlSkNldFlCRUpHVC1qN3ZJVlpjMXpYWWZjd3VoNVZrWm5KNEZmMFVlX1B0SU1MQS1uSFhpSUFOdzM1c2lWd3FtOVU5X0d4T1dn?oc=5",
+          "source": "Giga",
+          "pubDate": "Mon, 14 Dec 2026 17:18:00 GMT"
         },
         {
-          "title": "GTA VI verliert seinen historischen Metacritic-Rekord und ein Nintendo-Klassiker profitiert - jpgames.de",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYnZOVFNjM3RfRUJtUnEyOE03YUZXRGQ1cWtwVjA1N19IRGlPWG1SeUhDTXFXVFlORmZVYmhHSDhtd0pRM05UaHZpTW96ZWNrLVY3N0xsM3FzZUxxcW9FVUxNYjhfeGRGSS1RZGNaMVllSFVnTG1kMElXcVN1N0QzNUUzTkpvVVFsenY1ZUxwS1EyUHROZ1JwV28yLWY1RDM3bzYxQ040ZXNEV1dlVTFKaF9PemFUeGtzeUE0?oc=5",
-          "source": "jpgames.de",
-          "pubDate": "Sun, 13 Dec 2026 15:59:16 GMT"
+          "title": "The Witcher 4: CD Projekt über den Einfluss von GTA 6 und die betagte Konsolen-Hardware - - PLAY3.DE",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHdQNTc1UUtueHY3a3Q2TXlhR3dzVDJLSWdnVUJnbUtwdjZkQjQwOG9qOTk3VzdVYlBMcE9UY3pPOGhJejZGWmpJUHo1dHlHWlhSVkxCeUdUeUk5MEwwTU84RC10a2VtMXh4VkpHYkE2QWVUTzRvU183T0lpdGJtSUJNby1ZeGhxaXo5RjhJUW15VmM4NTVvcHJRbkhIcmw2MFdqXzNLazB6N19hYkZSX0ZvZUdVNzRXeEQyTQ?oc=5",
+          "source": "PLAY3.DE",
+          "pubDate": "Mon, 14 Dec 2026 17:07:00 GMT"
         },
         {
-          "title": "Grand Theft Auto VI wurde auf dem iPhone über den Madeira PC-Emulator veröffentlicht. - GameGPU",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcWtlU2lqb05jUmIwMURfM2V3R21OWk1ENnVwcEVzY3VhdVdPREg5MVN0UGZEQjhpVDV5cnRFTnZoZ1MxQnhMalpQb3Fxc0tac2d5aE4tRE9RTzZiU3c0Wk54Rk01RVFmTl9zaklmTUF1QnI5SmRDQjJYZnNzLW4wWmVDYVkyemNROUFiSU1IaXNQYXN5RV9tWXVUUlFud3NrSnc?oc=5",
-          "source": "GameGPU",
-          "pubDate": "Sun, 13 Dec 2026 15:16:46 GMT"
-        },
-        {
-          "title": "Warum GTA 6 Online wohl lange auf sich warten lässt - PC Games Hardware",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdlpuUlZyWEdJM085ZUU5VG12Vk9GQUNZNzVWZG9zSS1GcU9oUW5tcG1PZmZ2eDNkYUxxbm1IQ05Gd0RseTJSSmhQbVNGZWtMSS10eHdnRzFJX21fWlNYVV8tNzlVakd6cUxJb3ZsT01WeUs0bnBMVFA2OUJCM3FDNFJ5RWs0S1EzUlIzNEJrU055TXRHVGZORURUOW0?oc=5",
-          "source": "PC Games Hardware",
-          "pubDate": "Sun, 13 Dec 2026 14:45:00 GMT"
+          "title": "\"GTA 6\" gewinnt Spiel des Jahres bei Game Awards - Deutschlandfunk Kultur",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSE1GSWNSN2V0RW1wLUF1aGRNXzVJUU5ZSHlRamg2d05rY0FhSnFGVGZ5YVVQdXpOSTJia0lvQV9FYmttX2ZWUDBOOEdtcHc5TnJZRk9HLWIzN25zUnBjV011SEk5RXFHaWJjMEZLcFl6a01ITlE1NDgwaVk1bDc4Q2NNalBGXzk2ZkRoUjhoN2tCV1dDM0E0?oc=5",
+          "source": "Deutschlandfunk Kultur",
+          "pubDate": "Mon, 14 Dec 2026 15:54:47 GMT"
         }
       ],
       "history": [
@@ -3877,7 +3881,11 @@
         },
         {
           "date": "2026-12-13",
-          "count": 16
+          "count": 20
+        },
+        {
+          "date": "2026-12-14",
+          "count": 48
         }
       ]
     },
@@ -3886,23 +3894,19 @@
       "label": "Leonida & Vice City",
       "query": "(Leonida OR \"Vice City\") (GTA OR \"Grand Theft Auto\")",
       "count7d": 100,
-      "count24h": 8,
+      "count24h": 30,
       "series": [
-        {
-          "date": "2026-12-07",
-          "count": 11
-        },
         {
           "date": "2026-12-08",
           "count": 10
         },
         {
           "date": "2026-12-09",
-          "count": 14
+          "count": 6
         },
         {
           "date": "2026-12-10",
-          "count": 17
+          "count": 7
         },
         {
           "date": "2026-12-11",
@@ -3910,49 +3914,53 @@
         },
         {
           "date": "2026-12-12",
-          "count": 21
+          "count": 18
         },
         {
           "date": "2026-12-13",
-          "count": 7
+          "count": 10
+        },
+        {
+          "date": "2026-12-14",
+          "count": 29
         }
       ],
       "items": [
         {
-          "title": "GTA 6 Mini-Games Ranked: The Best Side Activities - destroy all fanboys!",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzlJZHk1eDFKczFvU1VxRE5Db3RLVk1zVUZuU3hUT2ZtdU9YZ3VkcW9KOUR4cWx2QnZXSm4yaTl6MW1CZ2NmM2xtMEFIajJBS3hvallYNUh5MlM1QVpkcWVkeHBfMGs5c1VNRTZ2YTVzNy1pN3VVUDBfUVcxOVhiMF9YS0VFR1U2R0hQVkd3?oc=5",
-          "source": "destroy all fanboys!",
-          "pubDate": "Sun, 13 Dec 2026 17:52:15 GMT"
+          "title": "'just so you remember, she's a woman': Does GTA 6 Really Treat Lucia Worse Than Jason, or Is It Just Vice City? - www.mcgoo.com.au",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNalFPNDVNU0x0Y2FnRDhRWUswNXZ1RFJXcEJyejNJU2YzNml4STlVeUVBZGR3dXJHdFhNSjhHOEV4UHBmc3pkUUFlUHNuaG9DS2R6Q3FpTzh2TVJXYWp2a3V4SGlZOFV1Sm9IU0R6Yk11WjJYa0xVVXF0dHVGOWktNlQtaXo3cmM4UVZQX2w5eXVpUDlwVDlCT0hTWUJ3WElYeTM1SFJVX2dOUVhaYWpfNU0taHVEUmQ1dFpvVTNhY2swUUZvbEdiX3RB?oc=5",
+          "source": "www.mcgoo.com.au",
+          "pubDate": "Mon, 14 Dec 2026 22:34:17 GMT"
         },
         {
-          "title": "Grand Theft Auto VI Review: Vice City Was Worth the Wait - INFLUX Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN1d0eHpzTXdlT3hHckx3STBBSzFJdWlOY2otdXVvV3F3am12QWVSTUs0d1JFU2ZkcTRvNHFjeFI1Ym1Yb0ZIdHVhcndDSHpLdEt2XzBOQW9DSnZhaEFkNTRUdXExMlpUR0trclhkZmpFYzhoOHBRelA1OTZIWFM5ZUxBSHBZcDdiSm5B?oc=5",
-          "source": "INFLUX Magazine",
-          "pubDate": "Sun, 13 Dec 2026 15:58:08 GMT"
+          "title": "Modders Now Have Vice City Stories Running Inside GTA 6 - OpenCritic",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVVhanp2cTZVQjFoNU50UENiLTJMZUFwZGJISGZFQ0NaNUZMa2dNcnFJYXp0YUI1TEZsRHBqY3gtRDFjamRmVTQ4T2c3Ti1kZmxkTHRBbHhSbU5IblNCRGJRYmFlZ1lpcnlVeDB6bWEtbVpZb0c2OHN4QjJzRlUtNm5lSDhzdGV6NkNpU3VCdDJhZW8?oc=5",
+          "source": "OpenCritic",
+          "pubDate": "Mon, 14 Dec 2026 19:39:11 GMT"
         },
         {
-          "title": "6 of the Creepiest GTA 6 Easter Eggs We’ve Found So Far - VICE",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hajY2UFgzQUQxQzJseFMzMEc2TVYyNGg2V29xbHNvVWdaVGlISFlNc2cyQVR5N3l2RW9YMVEzRlhhMEZxMmR2WmlFUUpFeG5UQnEzdmI3RTVtWFlWamhlSkcyaFFkQkhXQ1RoRg?oc=5",
-          "source": "VICE",
-          "pubDate": "Sun, 13 Dec 2026 13:58:53 GMT"
+          "title": "Modders Now Have Vice City Stories Running Inside GTA 6 - GameRant",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DbWN5SnJfWWlhYkQ2YXRuRWJYT1pCa0hFYXNRMEZHT0daeVFRYWtEUHhUTUhTZ0NwSUx0T2ZYeS0xZFlzT2JjbjNhVU9lRTdZemtTLW5fNS1mVUVUajBpdnR3M2NQc21GNWh2MVpB?oc=5",
+          "source": "GameRant",
+          "pubDate": "Mon, 14 Dec 2026 19:33:11 GMT"
         },
         {
-          "title": "Electrician inspects 'GTA 6' buildings for codes violations - Mashable",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVk1QTNQSVZseUU4dFBvMlVXSjRJampZcTQ2TUUwQTVJWTBZcU4td3BjVUp5TDBjVlpDMnFEb2RReUZadmRGYmduNHJMeUJDN2RBNkwwbGUycEhaQmhtSk9lbTR3TFVPM1l1aE82Z0JWVUlRQW9JSC1uWGZOVXc1TWJmNzRpZDVTcWZQVFBR?oc=5",
-          "source": "Mashable",
-          "pubDate": "Sun, 13 Dec 2026 11:32:51 GMT"
+          "title": "GTA 6 Modder Builds Working PS2 Emulator That Lets You Play Classic Games on Jason's TV - Gadget Review",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORVJkc3hPQVBlOGVueUNlNWRIR2R3VkV1eEU5WTA0ZXVTSUhnU3ZzY0YyYzktY1BuU1pRbTZXS2ZENDBzbk5rT3lJM1k1MnFPYURZSEhJbnQ0S2J6YVBWQnRvYkNBR2pmX3RWMXA5WnZLcHF2THplc2VnVENRRnVyVElQSHRVRXcyZEY4T2tRVkxXSFBRMlQ0aVVFT3NHeGNMRGZIWXlsRUl2YnlRSWxTYU8zY3NWUQ?oc=5",
+          "source": "Gadget Review",
+          "pubDate": "Mon, 14 Dec 2026 18:40:05 GMT"
         },
         {
-          "title": "Modders have made PS2 games playable inside Grand Theft Auto 6 - GameSpew",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmLTFpZTdTOTRVWUxDbGo0ek1OR1dXRTMwZXVnOXJuRS1BU2RHTzFvemRjQy15ZHRFcWRnaXBmcE90Rl9rMHpiUUZOMUUzMVctX0V6cktCYkRoc0JRX1M2V2FINzJucDB1?oc=5",
-          "source": "GameSpew",
-          "pubDate": "Sun, 13 Dec 2026 10:49:34 GMT"
+          "title": "Miami Heat Set NBA Merchandise Record During GTA VI Vice City Theme Night - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xSTRVTGp5QTZxdXU3TTMxcE4yOTRTV0d1Z1hGRExuSnp6cjE2MW52NkFLRHhKZVN6d2lGV2FVVFB1eFNwRlo0OU5qb2dNN1U?oc=5",
+          "source": "懂球帝",
+          "pubDate": "Mon, 14 Dec 2026 18:32:00 GMT"
         },
         {
-          "title": "Best Lucia Caminos Hairstyles in GTA 6, Ranked - destroy all fanboys!",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0tQWnZ2YVZnb2FhM2ZjLV9jYWlmWU9zZjdkR2FFRndJZU5GLXVPNjRpUWlqYW51Uk5VWGRzTXEzYVhPaUtWVXRVVmF2ZldyaTlfQWFCRzF2MF9tdzRvTFhjUHA2X2MzNHUtcUY4Qno0bGtYS2swQlBxUjdLZkp1Qg?oc=5",
-          "source": "destroy all fanboys!",
-          "pubDate": "Sun, 13 Dec 2026 03:04:14 GMT"
+          "title": "Sword runs GTA: Vice City Stories on a PS2 emulator inside GTA 6 - A 90s Kid",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRUtxaUxxVG5rMUp2b3ZGUzJ1ZTBVUlpYdkJ1cG1jVnpqZTl4eWs4eFFIYlRvMkd3d1ZfNTlrWVFBSHFXSFpTWi0taEFEYWQ4VFFGa0dPRjM0Wm5Sc1BERTYtRV85UzJMTXp4U2lhTm91Z2dVSGVsMFVRNGlhWkxhWTZ4dXVIcVF6TkZKNGt1d3gydw?oc=5",
+          "source": "A 90s Kid",
+          "pubDate": "Mon, 14 Dec 2026 18:05:28 GMT"
         }
       ],
       "history": [
@@ -4078,7 +4086,11 @@
         },
         {
           "date": "2026-12-13",
-          "count": 7
+          "count": 10
+        },
+        {
+          "date": "2026-12-14",
+          "count": 29
         }
       ]
     },
@@ -4086,20 +4098,16 @@
       "key": "sick_de",
       "label": "Krankenstand · DE",
       "query": "(Krankmeldung OR Krankenstand OR Krankheitstage OR Arbeitsunfähigkeit)",
-      "count7d": 27,
+      "count7d": 24,
       "count24h": 2,
       "series": [
         {
-          "date": "2026-12-07",
-          "count": 4
-        },
-        {
           "date": "2026-12-08",
-          "count": 5
+          "count": 3
         },
         {
           "date": "2026-12-09",
-          "count": 2
+          "count": 1
         },
         {
           "date": "2026-12-10",
@@ -4107,7 +4115,7 @@
         },
         {
           "date": "2026-12-11",
-          "count": 7
+          "count": 9
         },
         {
           "date": "2026-12-12",
@@ -4116,9 +4124,25 @@
         {
           "date": "2026-12-13",
           "count": 2
+        },
+        {
+          "date": "2026-12-14",
+          "count": 2
         }
       ],
       "items": [
+        {
+          "title": "Krankmeldung wegen GTA 6: AOK schaut bei jungen Männern ganz genau hin - Giga",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN0c4WElaaU1tcUFJTjN2VU1SazRkSmFUUHFOeWZlNWd4ZC16TzgzRkU0OWYyNmhJeUlXV0twUENSQ2lmNXZYWmpKMVllVjJWRFUwSG55QUIxOHJSZGpJQmI3amEtWkhTTEhmWHo2a2o3LVVWc293cVlvdGN4RGw0VUE3ZUx1WnZsMmNsMjQ4QVBSek1BckFJWlU4MTVmUUU0OFh4cjU2N0VzWTczSFVDeUtwd1NhYTRhMWlLRDNHckg?oc=5",
+          "source": "Giga",
+          "pubDate": "Mon, 14 Dec 2026 14:30:00 GMT"
+        },
+        {
+          "title": "Krankgeschrieben in Frankreich: Warum die Sozialpartner mehr Zeit für eine Reform brauchen - Nachrichten.fr",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWwyTGlkcFR4YXdhcHNLenBZbzVqS29VRHRHZnlKLU5XUWt3YkNWcVFsVzdXVk9pdGJTWGh4VkN3NXJrU1J4RnNGNlpld3pWZERSajRIUDl3RElvcjEtYmlHeG8xTW1zeEZBa2ozaXJyR0RJYXBxY291c1Bfa05zNzVrUmtHSmhFdW9RYkIyTGNHZFJOdXNabmY1RzcwU25YWFMtSUxabVF6SzlncjBLUFlDZW4?oc=5",
+          "source": "Nachrichten.fr",
+          "pubDate": "Mon, 14 Dec 2026 10:17:02 GMT"
+        },
         {
           "title": "Krankengeld über Weihnachten 2026: Reicht der Arzttermin am 28. Dezember? - Anwalt.de",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONnpqdXYydzRlREJXMWRnWlNWX0N0X3lSeElNV0RTZ25XbW5YYW9vcE5ydnAzUWZMWVR0TlJGMTkwd1lvWDZubE1TQ2N6azE1eHlOY2Rja3htU1hBaVR4UUo2aEh0S1c1YmJkQUFMbmV0Snk3ZkZGeU5kX2JENnRNdDVjTXBETERzVktYbHZ4ejNIbG9TSndMV3Y0ZlVwa0pQSnNoOHJuTUlsbUZkdzdNWkVFZjdNY0FE?oc=5",
@@ -4138,22 +4162,10 @@
           "pubDate": "Sat, 12 Dec 2026 14:57:20 GMT"
         },
         {
-          "title": "Zu viel auf einmal: Frauen in NRW sind deutlich häufiger krank als Männer - Neue Westfälische",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWnI4OFBYcWRVd3hQOFZuUGU2bEt6ekN4QWRIaUI1blB5QzJEZ0VPU0JZY291aUsxZGoyanIybndXcnZKTTdaU3BBRjh5MExUM1VhUlBjRlgybmpxU1I4MF9oMjRwbFBrMGJxY2h3anY5VXBjNnVvMDFoSXFqbE9Sbks5dWlrUEd2OWtZMjJHZ2g2QXBubmo2VXliaDF5ZGRRR2g4bGtaS2E5dFJlZjdycnl3Zno5aXc0SGs0a0F4T3ozbjFCT1FkNXNQX3c2WmhLWm1hU2l2NU00M0E?oc=5",
-          "source": "Neue Westfälische",
-          "pubDate": "Sat, 12 Dec 2026 13:12:36 GMT"
-        },
-        {
           "title": "Krankenstand von 50 Prozent: Schulen schließen bei Grippewelle in Meschede - Rückblick - WP | Westfalenpost",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wTk5iRExvTHpUa1hXTUdzNkh2azdjdkJvRHR5a0lZTFJGVm4tQ0l0YUNGd05TRnF5WHltZ1pGNjdEY0RndWhrS0I3T19ZbUQ1QWNDa0ZOSVROcjRPMDBhVy1qd3lLaG5BdU05UDVSVDgxeVBfbmNr?oc=5",
           "source": "WP | Westfalenpost",
           "pubDate": "Sat, 12 Dec 2026 11:00:00 GMT"
-        },
-        {
-          "title": "Urlaub trotz Krankschreibung: Darf ich verreisen, ohne Gehalt, Krankengeld oder meinen Arbeitsplatz zu riskieren? - Anwalt.de",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTXZtc2VoeGE5LWhvMVpZLV9HRXBNZkRHRkZVSXpsYkJhcjhnRnI5dDRQNDFfUTZDNnVTWGxyWWgyUUI1OWk0TEIxbldCT0dJNU5kN3g1c2V3VmRhTW5RYzBIc3k5bVl6bEpSMEJrVzJnZEs0RjVGZ2stZk11dE1IQnFrR2tqMHFfaHFKdTNVdTdrNUVQUW5zd1doaGdYdVBtRmJhWjJ6S3J3eDF1VThxdmJZekRCel9kTlVaVERzRkdibTU2eGVYMGI4T0NXYVp6V3FsZnJWM09xQW9Eck1hUHNPUGlJMExIQkdv?oc=5",
-          "source": "Anwalt.de",
-          "pubDate": "Sat, 12 Dec 2026 08:26:37 GMT"
         }
       ],
       "history": [
@@ -4315,7 +4327,7 @@
         },
         {
           "date": "2026-12-11",
-          "count": 7
+          "count": 9
         },
         {
           "date": "2026-12-12",
@@ -4323,6 +4335,10 @@
         },
         {
           "date": "2026-12-13",
+          "count": 2
+        },
+        {
+          "date": "2026-12-14",
           "count": 2
         }
       ]
@@ -4332,73 +4348,73 @@
       "label": "Rockstar Newswire",
       "query": "site:rockstargames.com",
       "count7d": 100,
-      "count24h": 24,
+      "count24h": 37,
       "series": [
         {
-          "date": "2026-12-07",
-          "count": 3
-        },
-        {
           "date": "2026-12-08",
-          "count": 5
+          "count": 4
         },
         {
           "date": "2026-12-09",
-          "count": 14
+          "count": 7
         },
         {
           "date": "2026-12-10",
-          "count": 20
+          "count": 17
         },
         {
           "date": "2026-12-11",
-          "count": 22
+          "count": 14
         },
         {
           "date": "2026-12-12",
-          "count": 12
+          "count": 8
         },
         {
           "date": "2026-12-13",
-          "count": 23
+          "count": 12
+        },
+        {
+          "date": "2026-12-14",
+          "count": 37
         }
       ],
       "items": [
         {
           "title": "- Rockstar Games",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43S09oNFFFSm9uOXlicUR0VDFyTTdYekFkTFVaRU8wWWJ2NFV1NUgwMW1GU1FQWUFtYjFSaUtjQ1BIRy0tXy14MHBVckxGMjZPYUFHZ0lkQjVIS28?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VcEtsYWlGT0pGSlRpdUVHUlpKTzVpLTdJOU5SaEZnVTBPM2ZFbk1NdEduTWpPS1VvVjY4dll0dXBoRkFENlZHeGwxM0FIbHhUcm9yUFZqZnBHYWdhcTdPTjZDTUswMzczajhFTDgyTUt6RS1DUVRJQ0ZRNHNwdw?oc=5",
           "source": "Rockstar Games",
-          "pubDate": "Sun, 13 Dec 2026 19:35:34 GMT"
+          "pubDate": "Mon, 14 Dec 2026 22:22:02 GMT"
+        },
+        {
+          "title": "Rockstar Games - Rockstar Games",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzeUZKRXlubkdYdmxUOEFXNHlXX24yNVlNVGlhYkN4WUc5UEZucGZRQ09VZnJUZktDeEI1ekh6ZFVDbTJoaHpOMjFrQkhjM2tZVU1kamF4bGJZN1Bya2h2WlFYMUdhdlB6dHVzXzVIX3F2SHJmR1pSdndtOA?oc=5",
+          "source": "Rockstar Games",
+          "pubDate": "Mon, 14 Dec 2026 22:09:55 GMT"
+        },
+        {
+          "title": "Todos los juegos - Rockstar Games",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObkd5ZW5DMFdZc0RYTE5fVTh6UjFkQ0ZybWkwYWg1b3JPaF9kaV9sR015MHB5UHlrLUdkTkk1bjhpb2w4cng3NFZLVmdCckNybnZpQzQwUWVFNUUtV01MbFRwdnVmMjdXNlAzdnVNTGI0UTI4RlRMQUNaMWt1bGw5cVlya3JCUWpURlV2MUhPZXZWT2VEV1k4QW9ZUTd1NUlqcjhMUDFtNDNmTEY2dk1N?oc=5",
+          "source": "Rockstar Games",
+          "pubDate": "Mon, 14 Dec 2026 21:58:29 GMT"
         },
         {
           "title": "- Rockstar Games",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TYVV0RUx3N3pHcTVvQ0JVd2hMQTY4Y3dZZ3BPVkxGWVByeG0tSlhzX1RYM3dBQ3FCcWc1MWdSRmVMMWItVVlBZ0JEX2xKM20y?oc=5",
           "source": "Rockstar Games",
-          "pubDate": "Sun, 13 Dec 2026 18:43:20 GMT"
+          "pubDate": "Mon, 14 Dec 2026 21:53:50 GMT"
         },
         {
-          "title": "ビデオ - Rockstar Games",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSkpuMUdmVlNEMmJLT05rUGJIU0c0cnZETmFqRGlLNUptT0V3MmJTSnB3ekZURUN1WHczbFctUWl3SjdTSW9YaDJYenFLQzFLZmtXcXhDdWlzRmpJQ3BQbE1tWnkwVmVSbkF0RWUzMkw0dXdoZkJZcHRBMWJHNnJ2d0ZGUmRHRTFh?oc=5",
+          "title": "- Rockstar Games",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUVFYU1pLRENqcjVlQ2xCSXJERGV3eVVSMUxTSGg1Q2xxMkx4T1c1MDBXY1dGYUhyMGV1VWIwWXk5elhJOGVacExyQ2JmQnB4Y0FONmNJUGphNTlSQUNwS2FSRWlkVkhVQWZVQXA0dDczcXpFU0pFTi03Zi1Vb29EbVRn?oc=5",
           "source": "Rockstar Games",
-          "pubDate": "Sun, 13 Dec 2026 18:13:31 GMT"
-        },
-        {
-          "title": "Videos - Rockstar Games",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVDFkblA4U05LbGxYVHc2NnZjLTl1czRsLWRGVVozOUs0OTdnOFhidDhZNTBYTE5wdExCWjFlSWY3QnRxUTA5VVluYm9NclhiRnBNQ01IbkFEeGp4Vy1haDEzRGQ0ejZ3a3NBMkpUbm0yamw0dm1QU1YtU3hCSS1wYkR0RjkwOGdQ?oc=5",
-          "source": "Rockstar Games",
-          "pubDate": "Sun, 13 Dec 2026 18:13:31 GMT"
+          "pubDate": "Mon, 14 Dec 2026 21:21:43 GMT"
         },
         {
           "title": "- Rockstar Games",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ubk9rWWhZcXU0cmhTNjVfX3pNR2tIaUVtYVM2WlZYQTNsT0hFNEUxOVM5OF81blpzLXp5QW5CRC1BSkNteVJVTFMtSEloRzdua19IZFlIUHJtQzhtWEJ5bUd3WDdYc0ZTVnBjZ2ZnS2txY1k?oc=5",
           "source": "Rockstar Games",
-          "pubDate": "Sun, 13 Dec 2026 18:03:15 GMT"
-        },
-        {
-          "title": "- Rockstar Games",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMWFsUGxtV0NFMDZoSFRzQ3g1OWdfVzgwdzRmRHBKN3dsQ3lHbjVJZnZGTE1WakxQaDBvY3dxdldVME00czVOTU1ZMlNkeGpnZktsQ1VyZGZ1Z29FaEhabHpYWHlwQW1hQmpFYzZmTFhFRlY5VVNHU3BvcktQTTRZaEVR?oc=5",
-          "source": "Rockstar Games",
-          "pubDate": "Sun, 13 Dec 2026 17:31:07 GMT"
+          "pubDate": "Mon, 14 Dec 2026 21:11:42 GMT"
         }
       ],
       "history": [
@@ -4569,6 +4585,10 @@
         {
           "date": "2026-12-13",
           "count": 23
+        },
+        {
+          "date": "2026-12-14",
+          "count": 37
         }
       ]
     }
@@ -4589,195 +4609,195 @@
     "postsPerHour": 100,
     "topPosts": [
       {
-        "id": "1yk4fpb",
-        "title": "uber stole my 12k bruh 😭",
+        "id": "1yl1mtn",
+        "title": "Second play-through, going for irredeemable, chapter 1, spent all of my money on this monstrosity...",
         "score": 1,
-        "comments": 0,
-        "createdUtc": 1797193702,
-        "link": "https://www.reddit.com/r/GTA6/comments/1yk4fpb"
+        "comments": 1,
+        "createdUtc": 1797291583,
+        "link": "https://www.reddit.com/r/GTA6/comments/1yl1mtn"
       },
       {
-        "id": "1yk4evs",
-        "title": "PSA: In chapter 4, in the hotel, you don't have to walk all the way from the suite to the street",
+        "id": "1yl1mfd",
+        "title": "Came up on my YouTube suggestions, these are almost like the adventures of young Brian",
         "score": 1,
-        "comments": 0,
-        "createdUtc": 1797193637,
-        "link": "https://www.reddit.com/r/GTA6/comments/1yk4evs"
+        "comments": 1,
+        "createdUtc": 1797291552,
+        "link": "https://www.reddit.com/r/GTA6/comments/1yl1mfd"
       },
       {
-        "id": "1yk4e9w",
-        "title": "Ignoring all the debates about wether it’s a good or bad game- We can all agree that the graphics are top tier",
+        "id": "1yl1lx4",
+        "title": "I built a GTA 6 community website — come check it out! 🎮",
         "score": 1,
-        "comments": 0,
-        "createdUtc": 1797193590,
-        "link": "https://www.reddit.com/r/GTA6/comments/1yk4e9w"
+        "comments": 1,
+        "createdUtc": 1797291510,
+        "link": "https://www.reddit.com/r/GTA6/comments/1yl1lx4"
       },
       {
-        "id": "1yk4dr6",
-        "title": "Chapter 3 Plotline Question - Spoiler",
+        "id": "1yl1l26",
+        "title": "Shirley's house, from the first chapter, is on my Tesla map in the Keys. Zoom in to see.",
         "score": 1,
         "comments": 0,
-        "createdUtc": 1797193549,
-        "link": "https://www.reddit.com/r/GTA6/comments/1yk4dr6"
+        "createdUtc": 1797291445,
+        "link": "https://www.reddit.com/r/GTA6/comments/1yl1l26"
       },
       {
-        "id": "1yk4dki",
-        "title": "Rockstar really dropped the ball on one thing in this game about the radio stations.",
+        "id": "1yl1kwd",
+        "title": "Loved the game, but what now…",
         "score": 1,
         "comments": 0,
-        "createdUtc": 1797193536,
-        "link": "https://www.reddit.com/r/GTA6/comments/1yk4dki"
+        "createdUtc": 1797291435,
+        "link": "https://www.reddit.com/r/GTA6/comments/1yl1kwd"
       }
     ],
-    "fetchedAt": "2026-12-13T20:29:00.380Z"
+    "fetchedAt": "2026-12-14T23:39:58.913Z"
   },
   "redditGta": {
     "subreddit": "GTA",
     "peakPost": {
-      "score": 68,
-      "title": "Is it true that after Ch.4 the weather becomes more dynamic?",
-      "link": "https://www.reddit.com/r/GTA/comments/1yf5fkj",
-      "createdUtc": 1796655900
+      "score": 2558,
+      "title": "Straight to irredeemable",
+      "link": "https://www.reddit.com/r/GTA/comments/1ykxgi3",
+      "createdUtc": 1797280552
     },
     "subscribers": 3637689,
     "posts24h": 100,
     "posts7d": null,
     "sampleSize": 100,
-    "sampleHours": 3,
-    "postsPerHour": 33.4,
+    "sampleHours": 3.4,
+    "postsPerHour": 29.2,
     "topPosts": [
       {
-        "id": "1yk0nfg",
-        "title": "The right-wing radio station is the funniest damn thing ever.",
-        "score": 16,
-        "comments": 10,
-        "createdUtc": 1797183899,
-        "link": "https://www.reddit.com/r/GTA/comments/1yk0nfg"
+        "id": "1ykxgi3",
+        "title": "Straight to irredeemable",
+        "score": 2558,
+        "comments": 143,
+        "createdUtc": 1797280552,
+        "link": "https://www.reddit.com/r/GTA/comments/1ykxgi3"
       },
       {
-        "id": "1yk22h8",
-        "title": "Is anyone else really unnerved when exploring the open water in gta 6?",
-        "score": 12,
-        "comments": 14,
-        "createdUtc": 1797187530,
-        "link": "https://www.reddit.com/r/GTA/comments/1yk22h8"
+        "id": "1ykwuo2",
+        "title": "who's the best gtav protagonist",
+        "score": 20,
+        "comments": 61,
+        "createdUtc": 1797279059,
+        "link": "https://www.reddit.com/r/GTA/comments/1ykwuo2"
       },
       {
-        "id": "1yk0x2t",
-        "title": "The forced hate surrounding this game is wild",
-        "score": 7,
-        "comments": 59,
-        "createdUtc": 1797184594,
-        "link": "https://www.reddit.com/r/GTA/comments/1yk0x2t"
+        "id": "1ykxvw8",
+        "title": "You can toggle suppressors on and off plus a bunch of other details regarding weapons that i see many people be confused about",
+        "score": 14,
+        "comments": 2,
+        "createdUtc": 1797281633,
+        "link": "https://www.reddit.com/r/GTA/comments/1ykxvw8"
       },
       {
-        "id": "1yk2kzb",
-        "title": "This is not Mandy and Cal",
-        "score": 4,
-        "comments": 1,
-        "createdUtc": 1797188852,
-        "link": "https://www.reddit.com/r/GTA/comments/1yk2kzb"
+        "id": "1ykx7u8",
+        "title": "My pitch for a Brian prequel story DLC",
+        "score": 11,
+        "comments": 13,
+        "createdUtc": 1797279953,
+        "link": "https://www.reddit.com/r/GTA/comments/1ykx7u8"
       },
       {
-        "id": "1yk2a37",
-        "title": "What is your criminal profile in GTA6 🔥",
-        "score": 4,
-        "comments": 15,
-        "createdUtc": 1797188082,
-        "link": "https://www.reddit.com/r/GTA/comments/1yk2a37"
+        "id": "1ykx9j3",
+        "title": "Coupla close calls 😅",
+        "score": 8,
+        "comments": 4,
+        "createdUtc": 1797280070,
+        "link": "https://www.reddit.com/r/GTA/comments/1ykx9j3"
       }
     ],
-    "fetchedAt": "2026-12-13T20:29:04.448Z"
+    "fetchedAt": "2026-12-14T23:40:14.649Z"
   },
   "steam": {
-    "gta5": 58253,
+    "gta5": 33518,
     "appid": 271590,
     "label": "GTA V · Steam",
-    "fetchedAt": "2026-12-13T20:28:52.408Z"
+    "fetchedAt": "2026-12-14T23:39:49.339Z"
   },
   "trends": {
     "de": {
       "geo": "DE",
       "items": [
         {
-          "title": "fc porto – amadora",
+          "title": "jennifer lawrence",
           "traffic": "200+",
-          "pubDate": "Sun, 13 Dec 2026 12:10:00 -0800",
-          "newsTitle": "Farioli mexe após Liverpool: o onze do FC Porto frente ao E. Amadora",
-          "newsUrl": "https://www.abola.pt/noticias/farioli-mexe-apos-liverpool-o-onze-do-fc-porto-frente-ao-e-amadora-2026121316313828493",
-          "newsSource": "A Bola"
+          "pubDate": "Mon, 14 Dec 2026 14:50:00 -0800",
+          "newsTitle": "Nathan Fielder: Entertainer of the Year 2026",
+          "newsUrl": "https://time.com/article/2026/12/07/entertainer-of-the-year-2026-nathan-fielder/",
+          "newsSource": "Time Magazine"
         },
         {
-          "title": "inga lindström heute zdf",
-          "traffic": "200+",
-          "pubDate": "Sun, 13 Dec 2026 12:10:00 -0800",
-          "newsTitle": "Inga Lindström – Die Süße des Lebens: So turbulent wird das ZDF-„Herzkino“",
-          "newsUrl": "https://www.swp.de/unterhaltung/tv/inga-lindstroem-die-suesse-des-lebens-so-turbulent-wird-das-zdf-herzkino-79806654.html",
-          "newsSource": "swp.de"
-        },
-        {
-          "title": "ron perlman",
-          "traffic": "200+",
-          "pubDate": "Sun, 13 Dec 2026 12:00:00 -0800",
-          "newsTitle": "Ron Perlman Thinks Modern Male Lead Actors Are Too \"Ephemeral\": \"Now I'm Losing Parts to Timothée Chalamet\"",
-          "newsUrl": "https://consequence.net/2026/12/ron-perlman-male-lead-actors-timothee-chalamet/",
-          "newsSource": "Consequence of Sound"
-        },
-        {
-          "title": "tatort dortmund rosa herzog",
-          "traffic": "200+",
-          "pubDate": "Sun, 13 Dec 2026 12:00:00 -0800",
-          "newsTitle": "„Tatort“ Dortmund: Junge Ermittlerin bringt frischen Wind ins Team",
-          "newsUrl": "https://www.bild.de/unterhaltung/tv-fernsehformate/tatort-dortmund-junge-ermittlerin-bringt-frischen-wind-ins-team-628c9ec9277f7042b71a75c1",
-          "newsSource": "BILD"
-        },
-        {
-          "title": "welche krankenkassen senken beiträge",
-          "traffic": "200+",
-          "pubDate": "Sun, 13 Dec 2026 12:00:00 -0800",
-          "newsTitle": "Krankenkassen 2027: Diese 11 Kassen senken Beiträge",
-          "newsUrl": "https://www.bild.de/politik/inland/krankenkassen-2027-diese-11-kassen-senken-beitraege-6b1aeae0d2b3fb4def1845f5",
-          "newsSource": "BILD"
-        },
-        {
-          "title": "tom pokel",
+          "title": "paolo guerrero",
           "traffic": "100+",
-          "pubDate": "Sun, 13 Dec 2026 12:00:00 -0800",
-          "newsTitle": "Löwen Frankfurt trennen sich von Tom Pokel",
-          "newsUrl": "https://www.loewen-frankfurt.de/saison/aktuelles/details/loewen-frankfurt-trennen-sich-von-tom-pokel",
-          "newsSource": "Löwen Frankfurt"
+          "pubDate": "Mon, 14 Dec 2026 14:30:00 -0800",
+          "newsTitle": "Ehemaliger Star aus der Bundesliga wird Meister im Alter von 42 Jahren",
+          "newsUrl": "https://sportbild.bild.de/fussball/internationaler-fussball/ehemaliger-star-aus-der-bundesliga-wird-meister-im-alter-von-42-jahren-6b205359f68742fe093ef49c",
+          "newsSource": "Sport Bild"
         },
         {
-          "title": "погода завтра",
+          "title": "ezb zinsentscheid prognose",
           "traffic": "5000+",
-          "pubDate": "Sun, 13 Dec 2026 11:50:00 -0800",
-          "newsTitle": "Какой будет погода в понедельник?",
-          "newsUrl": "https://ru.axar.az/news/socium/1157916.html",
-          "newsSource": "Axar.Az"
+          "pubDate": "Mon, 14 Dec 2026 14:20:00 -0800",
+          "newsTitle": "Teure Energie treibt Notenbanken an: EZB, BoE und BoJ drehen wohl an der Zinsschraube – Ifo stagniert nahezu",
+          "newsUrl": "https://www.finanzen.net/nachricht/aktien/geldpolitik-geballte-zinswoche-im-schatten-hoher-energiepreise-ezb-boe-und-boj-duerften-erneut-straffen-ifo-index-vor-stagnation-16115840",
+          "newsSource": "Finanzen.net"
         },
         {
-          "title": "vremea de mâine",
-          "traffic": "2000+",
-          "pubDate": "Sun, 13 Dec 2026 11:50:00 -0800",
-          "newsTitle": "",
-          "newsUrl": "",
-          "newsSource": ""
+          "title": "lorenz meyer",
+          "traffic": "100+",
+          "pubDate": "Mon, 14 Dec 2026 14:10:00 -0800",
+          "newsTitle": "Kindheit mit schwierigem Vater: \"Es hätte auch stimmen können\" ist das NDR Buch des Monats",
+          "newsUrl": "https://www.ndr.de/kultur/buch/buchdesmonats/ndr-buch-des-monats-es-haette-auch-stimmen-koennen-von-lorenz-meyer,meyer-202.html",
+          "newsSource": "NDR.de"
         },
         {
-          "title": "الطقس غدًا",
-          "traffic": "2000+",
-          "pubDate": "Sun, 13 Dec 2026 11:50:00 -0800",
-          "newsTitle": "«شبورة كثيفة وبرودة شديدة وأمطار».. حالة الطقس في الإسكندرية ومحافظات الجمهورية غدًا الاثنين 14 ديسمبر",
-          "newsUrl": "https://twaslnews1.twaslnews.com/9480710/",
-          "newsSource": "شبكة تواصل الإخبارية"
+          "title": "lugatti",
+          "traffic": "100+",
+          "pubDate": "Mon, 14 Dec 2026 14:00:00 -0800",
+          "newsTitle": "„Ekel vor mir selber“: Kölner Rapper Lugatti spricht über Fehlverhalten gegenüber Frauen",
+          "newsUrl": "https://www.ksta.de/koeln/koelner-rapper-lugatti-raeumt-fehlverhalten-gegenueber-frauen-ein-1439890",
+          "newsSource": "Kölner Stadt-Anzeiger"
         },
         {
-          "title": "nets – celtics",
+          "title": "weihnachtstal",
           "traffic": "200+",
-          "pubDate": "Sun, 13 Dec 2026 11:50:00 -0800",
-          "newsTitle": "Celtics visit Nets with Paul George, Neemias Queta questionable for rest",
-          "newsUrl": "https://m.dongqiudi.com/en/news/416951",
-          "newsSource": "懂球帝"
+          "pubDate": "Mon, 14 Dec 2026 14:00:00 -0800",
+          "newsTitle": "Saale-Holzland: Tausende Besucher, leuchtende Traktoren und schräge Weihnachtsfiguren (mit Video)",
+          "newsUrl": "https://www.otz.de/lokales/saale-holzland-kreis/article413934831/saale-holzland-tausende-besucher-leuchtende-traktoren-und-schraege-weihnachtsfiguren-mit-video.html",
+          "newsSource": "Ostthüringer Zeitung"
+        },
+        {
+          "title": "fc bayern münchen fußball",
+          "traffic": "20000+",
+          "pubDate": "Mon, 14 Dec 2026 13:40:00 -0800",
+          "newsTitle": "Bayern so schlecht wie zuletzt unter Kovac und Flick – Kompany genießt trotz Krise Rückhalt",
+          "newsUrl": "https://www.transfermarkt.de/bayern-so-schlecht-wie-zuletzt-unter-kovac-und-flick-kompany-geniesst-trotz-krise-ruckhalt/view/news/492324",
+          "newsSource": "Transfermarkt"
+        },
+        {
+          "title": "jake gyllenhaal",
+          "traffic": "200+",
+          "pubDate": "Mon, 14 Dec 2026 13:30:00 -0800",
+          "newsTitle": "Jake Gyllenhaal Gets Wet, Wild, and Wrapped in Nothing But a Towel",
+          "newsUrl": "https://instinctmagazine.com/jake-gyllenhaal-road-house-2-abs/",
+          "newsSource": "Instinct Magazine"
+        },
+        {
+          "title": "köln godorf",
+          "traffic": "200+",
+          "pubDate": "Mon, 14 Dec 2026 13:20:00 -0800",
+          "newsTitle": "Entwarnung Köln - Godorf heute: Mögliche Gefahrenlage unter Kontrolle - Das meldet die Leitstelle",
+          "newsUrl": "https://www.aol.de/articles/m%C3%B6gliche-gefahrenlage-k%C3%B6ln-godorf-heute-210602000.html",
+          "newsSource": "AOL.de"
+        },
+        {
+          "title": "alti üstü istanbul",
+          "traffic": "100+",
+          "pubDate": "Mon, 14 Dec 2026 13:20:00 -0800",
+          "newsTitle": "Altı Üstü İstanbul 25. Bölüm",
+          "newsUrl": "https://www.atv.com.tr/alti-ustu-istanbul/25-bolum/izle",
+          "newsSource": "ATV"
         }
       ],
       "gta": [],
@@ -4787,84 +4807,84 @@
       "geo": "US",
       "items": [
         {
-          "title": "cyrus allen",
+          "title": "top netflix movies mid december",
+          "traffic": "200+",
+          "pubDate": "Mon, 14 Dec 2026 15:20:00 -0800",
+          "newsTitle": "Netflix Viewers Watched More Than 6 Billion Hours of Holiday Titles in 3 Years, and Not Just at Christmastime",
+          "newsUrl": "https://www.yahoo.com/entertainment/movies/articles/netflix-viewers-watched-more-6-183000899.html",
+          "newsSource": "Yahoo"
+        },
+        {
+          "title": "kick",
           "traffic": "2000+",
-          "pubDate": "Sun, 13 Dec 2026 12:10:00 -0800",
-          "newsTitle": "Dynasty Rookie Film Review: Zachariah Branch, Cyrus Allen and Max Klare",
-          "newsUrl": "https://dynastyleaguefootball.com/2026/12/13/dynasty-rookie-film-review-zachariah-branch-cyrus-allen-and-max-klare/",
-          "newsSource": "Dynasty League Football"
+          "pubDate": "Mon, 14 Dec 2026 15:10:00 -0800",
+          "newsTitle": "Mikhail Popovich's BigBoy Kick Channel Reportedly Goes Offline After Viral Bottle Incident Involving Woman in Thailand",
+          "newsUrl": "https://www.ibtimes.co.uk/mikhail-popovich-kick-channel-thailand-livestream-incident-1838688",
+          "newsSource": "International Business Times UK"
         },
         {
-          "title": "ravens score",
+          "title": "scarlett johansson thriller leaving theaters",
           "traffic": "1000+",
-          "pubDate": "Sun, 13 Dec 2026 12:10:00 -0800",
-          "newsTitle": "50 Words or Less: Ravens Look to Finish the Right Way",
-          "newsUrl": "https://www.baltimoreravens.com/news/ravens-want-strong-finish-mike-green-ethan-burke-blossom-mike-green-sack-title-possibility-50-words-buccaneers",
-          "newsSource": "Baltimore Ravens"
+          "pubDate": "Mon, 14 Dec 2026 15:10:00 -0800",
+          "newsTitle": "Scarlett Johansson’s New R-Rated Thriller Officially Removed from 700+ Theaters",
+          "newsUrl": "https://collider.com/paper-tiger-removed-700-theaters/",
+          "newsSource": "Collider"
         },
         {
-          "title": "coppin state vs west virginia",
-          "traffic": "500+",
-          "pubDate": "Sun, 13 Dec 2026 12:10:00 -0800",
-          "newsTitle": "WVU-Coppin State: TV, radio, stream, Vegas odds and more",
-          "newsUrl": "https://247sports.com/college/west-virginia/article/wvu-coppin-state-tv-radio-stream-vegas-odds-and-more-294336692/",
-          "newsSource": "247Sports"
+          "title": "prediction",
+          "traffic": "200+",
+          "pubDate": "Mon, 14 Dec 2026 15:10:00 -0800",
+          "newsTitle": "12 Republican states join Trump critics to sue administration over prediction markets",
+          "newsUrl": "https://www.cnn.com/2026/12/14/politics/trump-prediction-markets-republicans",
+          "newsSource": "CNN"
         },
         {
-          "title": "commanders score",
-          "traffic": "500+",
-          "pubDate": "Sun, 13 Dec 2026 12:10:00 -0800",
-          "newsTitle": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
-          "newsUrl": "https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
+          "title": "the voice finale",
+          "traffic": "200+",
+          "pubDate": "Mon, 14 Dec 2026 15:10:00 -0800",
+          "newsTitle": "Who’s in The Voice Season 30 Finale? The Full Finalist Lineup Has Been Revealed",
+          "newsUrl": "https://www.nbc.com/nbc-insider/whos-in-the-voice-season-30-finale",
+          "newsSource": "NBC TV"
+        },
+        {
+          "title": "76ers vs magic",
+          "traffic": "10000+",
+          "pubDate": "Mon, 14 Dec 2026 15:00:00 -0800",
+          "newsTitle": "Sources: Magic's Franz Wagner out at least 7-10 days with ankle sprain",
+          "newsUrl": "https://www.espn.com/nba/story/_/id/50773253/sourcesmagic-wagner-7-10-days-due-ankle-sprain",
           "newsSource": "ESPN"
         },
         {
-          "title": "mark andrews",
-          "traffic": "500+",
-          "pubDate": "Sun, 13 Dec 2026 12:10:00 -0800",
-          "newsTitle": "Can the Ravens Afford to Move On From Mark Andrews?",
-          "newsUrl": "https://www.audacy.com/1057thefan/video/can-the-ravens-afford-to-move-on-from-mark-andrews-xc3xwhy",
-          "newsSource": "Audacy"
+          "title": "raptors vs hornets",
+          "traffic": "5000+",
+          "pubDate": "Mon, 14 Dec 2026 15:00:00 -0800",
+          "newsTitle": "Raptors 117-111 Hornets (Dec 7, 2026) Final Score",
+          "newsUrl": "https://www.espn.com/nba/game/_/gameId/401937104/hornets-raptors",
+          "newsSource": "ESPN"
         },
         {
-          "title": "attack on titan",
-          "traffic": "500+",
-          "pubDate": "Sun, 13 Dec 2026 12:10:00 -0800",
-          "newsTitle": "Review: Attack On Titan 3 (Switch 2) - Uniquely Engaging, But This Version Needs Some Serious Work",
-          "newsUrl": "https://www.nintendolife.com/reviews/nintendo-switch-2/attack-on-titan-3",
-          "newsSource": "Nintendo Life"
+          "title": "nets vs pistons",
+          "traffic": "5000+",
+          "pubDate": "Mon, 14 Dec 2026 15:00:00 -0800",
+          "newsTitle": "Jalen Duren upgraded to 'doubtful' ahead of Detroit Pistons game",
+          "newsUrl": "https://www.freep.com/story/sports/nba/pistons/2026/12/14/jalen-duren-injury-updates-brooklyn-nets/93233653007/",
+          "newsSource": "Detroit Free Press"
         },
         {
-          "title": "porto vs estrela amadora",
+          "title": "panthers vs flyers",
           "traffic": "2000+",
-          "pubDate": "Sun, 13 Dec 2026 12:00:00 -0800",
-          "newsTitle": "Farioli mexe só no ataque? O onze provável do FC Porto para o Estrela da Amadora",
-          "newsUrl": "https://www.abola.pt/noticias/farioli-mexe-so-no-ataque-o-onze-provavel-do-fc-porto-para-o-estrela-da-amadora-2026121216222774494",
-          "newsSource": "A Bola"
+          "pubDate": "Mon, 14 Dec 2026 15:00:00 -0800",
+          "newsTitle": "RAV4 Things: Flyers vs. Panthers",
+          "newsUrl": "https://www.nhl.com/flyers/news/rav4-things-flyers-vs-panthers-x5772",
+          "newsSource": "NHL.com"
         },
         {
-          "title": "kc concepcion",
-          "traffic": "1000+",
-          "pubDate": "Sun, 13 Dec 2026 12:00:00 -0800",
-          "newsTitle": "Browns injury update: Is KC Concepcion playing in Week 14?",
-          "newsUrl": "https://sports.yahoo.com/nfl/articles/browns-injury-kc-concepcion-playing-175507423.html",
-          "newsSource": "Yahoo Sports"
-        },
-        {
-          "title": "caleb douglas",
-          "traffic": "1000+",
-          "pubDate": "Sun, 13 Dec 2026 12:00:00 -0800",
-          "newsTitle": "Carl Granderson passes Chase Young for Saints’ sack lead",
-          "newsUrl": "https://saintswire.usatoday.com/story/sports/nfl/saints/2026/12/07/carl-granderson-passes-chase-young-for-saints-sack-lead/93123521007/",
-          "newsSource": "Saints Wire"
-        },
-        {
-          "title": "usa vs jamaica",
+          "title": "jacksonville jaguars",
           "traffic": "10000+",
-          "pubDate": "Sun, 13 Dec 2026 11:50:00 -0800",
-          "newsTitle": "Starting XI & Lineup Notes: USMNT vs. Jamaica",
-          "newsUrl": "https://www.ussoccer.com/stories/2026/12/usmnt/starting-xi-lineup-notes-vs-jamaica-fort-lauderdale-florida",
-          "newsSource": "US Soccer"
+          "pubDate": "Mon, 14 Dec 2026 15:00:00 -0800",
+          "newsTitle": "Is MNF matchup vs. Jaguars a make-or-break game for Steelers?",
+          "newsUrl": "https://www.espn.com/video/clip/_/id/50781705/is-mnf-matchup-vs-jaguars-make-break-game-steelers",
+          "newsSource": "ESPN"
         }
       ],
       "gta": [],
@@ -4874,18 +4894,18 @@
   "rockstar": {
     "status": 200,
     "ok": true,
-    "latencyMs": 382,
+    "latencyMs": 167,
     "bytes": 1469247,
     "title": "Grand Theft Auto VI – Rockstar Games",
     "preloadMention": true,
-    "checkedAt": "2026-12-13T20:28:52.136Z"
+    "checkedAt": "2026-12-14T23:39:49.172Z"
   },
   "playstation": {
     "ok": true,
     "preloadMention": true,
     "releaseMention": true,
     "storageMention": false,
-    "checkedAt": "2026-12-13T20:28:52.596Z"
+    "checkedAt": "2026-12-14T23:39:49.802Z"
   },
   "preload": {
     "preorder": "2026-06-25T00:00:00+02:00",
@@ -4910,13 +4930,13 @@
     "playstation": "ok"
   },
   "errors": [
-    "wiki:gta_en: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Grand_Theft_Auto_VI/daily/20260914/20261213",
-    "wiki:gta_de: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/de.wikipedia/all-access/user/Grand_Theft_Auto_VI/daily/20260914/20261213",
-    "wiki:gta_fr: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia/all-access/user/Grand_Theft_Auto_VI/daily/20260914/20261213",
-    "wiki:gta_series: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Grand_Theft_Auto/daily/20260914/20261213",
-    "wiki:gta5_en: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Grand_Theft_Auto_V/daily/20260914/20261213",
-    "wiki:rockstar_en: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Rockstar_Games/daily/20260914/20261213",
-    "wiki:sick_stand: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/de.wikipedia/all-access/user/Krankenstand/daily/20260914/20261213",
-    "wiki:sick_ability: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/de.wikipedia/all-access/user/Arbeitsunf%C3%A4higkeit/daily/20260914/20261213"
+    "wiki:gta_en: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Grand_Theft_Auto_VI/daily/20260915/20261214",
+    "wiki:gta_de: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/de.wikipedia/all-access/user/Grand_Theft_Auto_VI/daily/20260915/20261214",
+    "wiki:gta_fr: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia/all-access/user/Grand_Theft_Auto_VI/daily/20260915/20261214",
+    "wiki:gta_series: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Grand_Theft_Auto/daily/20260915/20261214",
+    "wiki:gta5_en: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Grand_Theft_Auto_V/daily/20260915/20261214",
+    "wiki:rockstar_en: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Rockstar_Games/daily/20260915/20261214",
+    "wiki:sick_stand: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/de.wikipedia/all-access/user/Krankenstand/daily/20260915/20261214",
+    "wiki:sick_ability: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/de.wikipedia/all-access/user/Arbeitsunf%C3%A4higkeit/daily/20260915/20261214"
   ]
 }
