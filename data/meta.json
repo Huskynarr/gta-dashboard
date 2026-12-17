@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-17T11:58:42.768Z",
-  "startedAt": "2026-12-17T11:58:27.122Z",
-  "durationMs": 15646,
-  "runSlot": "morning",
+  "lastRun": "2026-12-17T21:34:03.620Z",
+  "startedAt": "2026-12-17T21:33:47.658Z",
+  "durationMs": 15962,
+  "runSlot": "evening",
   "release": {
     "preorder": "2026-06-25T00:00:00+02:00",
     "ps5Preload": "2026-11-10T00:00:00+01:00",
@@ -32,20 +32,20 @@
   },
   "counts": {
     "stocks": 13,
-    "stockHistory": 3620,
-    "snapshots": 112,
+    "stockHistory": 3629,
+    "snapshots": 113,
     "wikiSeries": 8,
     "newsQueries": 5,
-    "decixPoints": 573,
-    "decixHistoryPoints": 13267,
+    "decixPoints": 572,
+    "decixHistoryPoints": 13382,
     "decixDailyPeaks": 47,
-    "decixSitePoints": 39809,
-    "ixpSitePoints": 19366,
+    "decixSitePoints": 40154,
+    "ixpSitePoints": 19600,
     "filings": 11,
     "pressReleases": 7,
-    "hypeSnapshots": 113,
-    "timelineSnapshots": 113,
-    "archivedNews": 7587
+    "hypeSnapshots": 114,
+    "timelineSnapshots": 114,
+    "archivedNews": 7657
   },
   "errors": [
     "wiki:gta_en: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Grand_Theft_Auto_VI/daily/20260918/20261217",
