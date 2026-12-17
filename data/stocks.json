@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:36:53.873Z",
+  "updated": "2026-12-17T11:58:27.246Z",
   "source": "Yahoo Finance chart API",
   "series": {
     "7974": {
@@ -11,15 +11,15 @@
       "color": "#ff4d4d",
       "currency": "JPY",
       "exchange": "Tokyo",
-      "price": 8328,
-      "previousClose": 11350,
-      "changePct": -0.5,
-      "marketTime": "2026-12-16T06:30:00.000Z",
-      "dayHigh": 8338,
-      "dayLow": 8108,
-      "fiftyTwoWeekHigh": 11440,
+      "price": 8559,
+      "previousClose": 11180,
+      "changePct": 2.77,
+      "marketTime": "2026-12-17T06:30:00.000Z",
+      "dayHigh": 8566,
+      "dayLow": 8302,
+      "fiftyTwoWeekHigh": 11030,
       "fiftyTwoWeekLow": 6544,
-      "volume": 8611100,
+      "volume": 8286000,
       "history": [
         {
           "date": "2025-11-06",
@@ -2180,6 +2180,14 @@
           "low": 8108,
           "close": 8328,
           "volume": 8611100
+        },
+        {
+          "date": "2026-12-17",
+          "open": 8379,
+          "high": 8566,
+          "low": 8302,
+          "close": 8559,
+          "volume": 8286000
         }
       ]
     },
@@ -4420,11 +4428,11 @@
         },
         {
           "date": "2026-12-16",
-          "open": 205.335,
-          "high": 205.75,
+          "open": 205.34,
+          "high": 205.77,
           "low": 197.54,
           "close": 201.58,
-          "volume": 4005684
+          "volume": 4008200
         }
       ]
     },
@@ -6669,7 +6677,7 @@
           "high": 71.07,
           "low": 68.335,
           "close": 69.46,
-          "volume": 10098423
+          "volume": 10098700
         }
       ]
     },
@@ -6682,15 +6690,15 @@
       "color": "#ffc857",
       "currency": "PLN",
       "exchange": "Warsaw",
-      "price": 293.2,
-      "previousClose": 244.6,
-      "changePct": -2.91,
-      "marketTime": "2026-12-16T16:00:54.000Z",
-      "dayHigh": 303.2,
-      "dayLow": 290.7,
+      "price": 299,
+      "previousClose": 240.3,
+      "changePct": 1.98,
+      "marketTime": "2026-12-17T11:43:26.000Z",
+      "dayHigh": 300.3,
+      "dayLow": 295.1,
       "fiftyTwoWeekHigh": 304,
       "fiftyTwoWeekLow": 211.3,
-      "volume": 608654,
+      "volume": 73804,
       "history": [
         {
           "date": "2025-11-06",
@@ -8915,6 +8923,14 @@
           "low": 290.7,
           "close": 293.2,
           "volume": 608654
+        },
+        {
+          "date": "2026-12-17",
+          "open": 296,
+          "high": 300.3,
+          "low": 295.1,
+          "close": 299,
+          "volume": 73804
         }
       ]
     },
@@ -8927,15 +8943,15 @@
       "color": "#9b5cff",
       "currency": "EUR",
       "exchange": "Paris",
-      "price": 4.018,
-      "previousClose": 6.096,
-      "changePct": -4.45,
-      "marketTime": "2026-12-16T16:35:24.000Z",
-      "dayHigh": 4.29,
-      "dayLow": 3.971,
+      "price": 3.959,
+      "previousClose": 5.856,
+      "changePct": -1.47,
+      "marketTime": "2026-12-17T11:40:26.000Z",
+      "dayHigh": 4.213,
+      "dayLow": 3.921,
       "fiftyTwoWeekHigh": 7.122,
       "fiftyTwoWeekLow": 2.889,
-      "volume": 1581329,
+      "volume": 375077,
       "history": [
         {
           "date": "2025-11-06",
@@ -11205,9 +11221,17 @@
           "date": "2026-12-16",
           "open": 4.266,
           "high": 4.29,
-          "low": 3.971,
-          "close": 3.991,
-          "volume": 1124713
+          "low": 3.97,
+          "close": 4.018,
+          "volume": 1581329
+        },
+        {
+          "date": "2026-12-17",
+          "open": 4.213,
+          "high": 4.213,
+          "low": 3.921,
+          "close": 3.959,
+          "volume": 375077
         }
       ]
     },
@@ -13448,11 +13472,11 @@
         },
         {
           "date": "2026-12-16",
-          "open": 24.765,
-          "high": 24.845,
+          "open": 24.77,
+          "high": 24.85,
           "low": 24.55,
           "close": 24.64,
-          "volume": 4427784
+          "volume": 4428100
         }
       ]
     },
@@ -15693,11 +15717,11 @@
         },
         {
           "date": "2026-12-16",
-          "open": 422.916,
+          "open": 423.4,
           "high": 426.3,
-          "low": 418.6701,
+          "low": 418.67,
           "close": 422.29,
-          "volume": 30847529
+          "volume": 31083600
         }
       ]
     },
@@ -17938,11 +17962,11 @@
         },
         {
           "date": "2026-12-16",
-          "open": 121.53,
+          "open": 121.57,
           "high": 124.44,
           "low": 118.25,
           "close": 123.28,
-          "volume": 304905155
+          "volume": 309337100
         }
       ]
     },
@@ -20187,7 +20211,7 @@
           "high": 58.76,
           "low": 56.13,
           "close": 58.3,
-          "volume": 40339301
+          "volume": 40374400
         }
       ]
     },
@@ -22432,7 +22456,7 @@
           "high": 169.31,
           "low": 165.38,
           "close": 166.06,
-          "volume": 5538429
+          "volume": 5538900
         }
       ]
     },
@@ -22445,15 +22469,15 @@
       "color": "#ff2e88",
       "currency": "EUR",
       "exchange": "XETRA",
-      "price": 37.9,
-      "previousClose": 21.69,
-      "changePct": 2.13,
-      "marketTime": "2026-12-16T16:38:41.000Z",
-      "dayHigh": 37.9,
-      "dayLow": 37.1,
+      "price": 38.04,
+      "previousClose": 21.66,
+      "changePct": 0.37,
+      "marketTime": "2026-12-17T11:41:49.000Z",
+      "dayHigh": 38.04,
+      "dayLow": 37.84,
       "fiftyTwoWeekHigh": 39.83,
       "fiftyTwoWeekLow": 14.8,
-      "volume": 198976,
+      "volume": 19151,
       "history": [
         {
           "date": "2025-11-06",
@@ -24706,10 +24730,18 @@
         {
           "date": "2026-12-16",
           "open": 37.1,
-          "high": 37.45,
+          "high": 37.9,
           "low": 37.1,
-          "close": 37.41,
-          "volume": 23342
+          "close": 37.9,
+          "volume": 199826
+        },
+        {
+          "date": "2026-12-17",
+          "open": 37.97,
+          "high": 38.04,
+          "low": 37.84,
+          "close": 38.04,
+          "volume": 19151
         }
       ]
     },
@@ -26952,9 +26984,9 @@
           "date": "2026-12-16",
           "open": 20.69,
           "high": 21.27,
-          "low": 20.705,
+          "low": 20.69,
           "close": 20.85,
-          "volume": 8961951
+          "volume": 8963800
         }
       ]
     },
@@ -29195,11 +29227,11 @@
         },
         {
           "date": "2026-12-16",
-          "open": 249.715,
-          "high": 251.02,
+          "open": 249.81,
+          "high": 251.8,
           "low": 245.56,
           "close": 250.29,
-          "volume": 49478511
+          "volume": 49557400
         }
       ]
     }
@@ -35753,8 +35785,67 @@
           "changePct": -0.23
         }
       }
+    },
+    {
+      "ts": "2026-12-17T11:58:31.489Z",
+      "date": "2026-12-17",
+      "slot": "morning",
+      "prices": {
+        "7974": {
+          "price": 8559,
+          "changePct": 2.77
+        },
+        "TTWO": {
+          "price": 201.58,
+          "changePct": -2.94
+        },
+        "RBLX": {
+          "price": 69.46,
+          "changePct": -3.06
+        },
+        "CDR": {
+          "price": 299,
+          "changePct": 1.98
+        },
+        "UBI": {
+          "price": 3.959,
+          "changePct": -1.47
+        },
+        "SONY": {
+          "price": 24.64,
+          "changePct": -2.07
+        },
+        "MSFT": {
+          "price": 422.29,
+          "changePct": 0
+        },
+        "NVDA": {
+          "price": 123.28,
+          "changePct": 3.41
+        },
+        "UBER": {
+          "price": 58.3,
+          "changePct": 1.2
+        },
+        "DASH": {
+          "price": 166.06,
+          "changePct": -1.08
+        },
+        "DHER": {
+          "price": 38.04,
+          "changePct": 0.37
+        },
+        "GME": {
+          "price": 20.85,
+          "changePct": 1.02
+        },
+        "AMZN": {
+          "price": 250.29,
+          "changePct": -0.23
+        }
+      }
     }
   ],
-  "slot": "evening",
+  "slot": "morning",
   "errors": []
 }
