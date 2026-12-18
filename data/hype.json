@@ -1,23 +1,19 @@
 {
-  "updated": "2026-12-17T21:34:00.661Z",
+  "updated": "2026-12-18T11:41:05.819Z",
   "topics": [
     {
       "key": "retail",
       "label": "Handel & Marken",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (Netto OR Edeka OR supermarket OR retailer OR merchandise OR Kooperation OR Vorbestellung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28Netto+OR+Edeka+OR+supermarket+OR+retailer+OR+merchandise+OR+Kooperation+OR+Vorbestellung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 23,
-      "count24h": 3,
-      "publisherCount": 17,
+      "count7d": 13,
+      "count24h": 2,
+      "publisherCount": 12,
       "capped": false,
       "series": [
         {
-          "date": "2026-12-11",
-          "count": 8
-        },
-        {
           "date": "2026-12-12",
-          "count": 1
+          "count": 0
         },
         {
           "date": "2026-12-13",
@@ -37,15 +33,19 @@
         },
         {
           "date": "2026-12-17",
-          "count": 3
+          "count": 1
+        },
+        {
+          "date": "2026-12-18",
+          "count": 1
         }
       ],
       "items": [
         {
-          "title": "Pläne für den GTA 6-DLC: Was das „Vice City“-Paket tatsächlich bedeutet - EGW.News",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdzl2alZFaVYxdU9mb2JnSHZVTmNJUU9PQm1vM2hGQUItQ3NqaWRwSElRVllXd21LUUwzdDVmaDY3OUxiYjZmYjJOdVNYaTRJWFJWX3ZEZFhzeUNEalRqQUZma0VWNS1rQU5GelpTRnhUbXBHalIwUkt3VVFEbVNtTUxIcWg2SzRwT2RWQ3dIUGtPS0x3eTNQa1hoZkZvZkE?oc=5",
-          "source": "EGW.News",
-          "pubDate": "Thu, 17 Dec 2026 15:21:12 GMT"
+          "title": "Take-Two Aktie: GTA VI schiebt den US-Rekord mit an - Finanztrends",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTklRdTJweVBfV0EyMkFvdUVYUDJ1eWlLNC1wTERhY1UwZ18xNGxjQl8yMzFZVF9mSktneEN5U0lhdlAzUmI1ZGFuSEp3bzFiX081N2RaSnh4VzRNajNYUXBvcGRsalYwTnRVTERSYms4Uk4yazMxVGRTYTZwRDNqRVJHS2F3SU0?oc=5",
+          "source": "Finanztrends",
+          "pubDate": "Fri, 18 Dec 2026 06:02:06 GMT"
         },
         {
           "title": "GTA 6: Randy's Wunschliste – Fundorte & Belohnungen für alle 20 Autos - www.giga.de",
@@ -54,20 +54,20 @@
           "pubDate": "Thu, 17 Dec 2026 12:54:03 GMT"
         },
         {
-          "title": "The “Existential” Threat to Netflix and Disney Is Clawing Viewers Back From GTA VI, per Julia Alexander - TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaVU2U0wxcV9JMkJXYnpnTktpcGVMNng3S0lLelZfaEdURE5UY1k5SDg0ckZlVDI4bHJwamVRMzlZSzU5NEs3d1V1WlRfU2wyUk1EQ0NSd1pvSmd3Q1poZ3JEZFhKcjhpMG5xY1U2MGVMeHc2WnF2VEZkTXhSWXFHbktUTU42NUx4UFJMTnMwbDZEQzRlbER2Z3FraGdiOVpSem9qa3FDN3RidTNJVkVoNGpxR1RuTk5XZzFyOWNMUVlad3RWczJDcg?oc=5",
-          "source": "TIKR.com",
-          "pubDate": "Thu, 17 Dec 2026 11:08:39 GMT"
-        },
-        {
           "title": "Curse of the Crimson Stag: Release-Termin steht, PS5-Vorbestellung gestartet - PlayFront",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNEhKbkZiU0N4STRwNFExS3UxbWY4MUhNa0pRUEp0QkpkdHFQaUljaG1JY0Q1NXJkSjJwWDdfVFVyVC1yZWhnS205R3VZY1BpMXE4Vk5hLVpjcDIxNVFybnRVbnNtNHVlQ3llcFRtX2tNZWY4aENBYW1vWTFoNmxsU0hkUUVmb2xjVFR2QUxEUmFTUERPM18wTThSV2Y?oc=5",
           "source": "PlayFront",
           "pubDate": "Wed, 16 Dec 2026 14:59:00 GMT"
+        },
+        {
+          "title": "„Cancelt mich, aber ist mir egal“: Vanessa Mai wettert gegen „GTA 6“ - FOCUS online",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcVVWZWZ1N2RIZUtUZXdsc2liV3FKcXVFWmlQMUFEOW5BT1JHZTRWWkcxSVNGaG5VSjB5ZWJ1dTJtU3FWdGlXYmhVMFFsMUxaZXYzMTlJc0VjTXhKMWJZcTgzWV9FRVIxcVVKcmVYVmpUbmVrZGR2cEYwM2xQd2NKVEROWk82WkhQcnNCS1kwSUdMUUt3VkZJUFctRWZlT1hhTjV6VnRKcGRpTFk4a1BqbkxFZ2NLcnlUT0MzazFlbmJVQWlaQ1BXeTcwR2JXOEJIb1gxMkw0N3pNdw?oc=5",
+          "source": "FOCUS online",
+          "pubDate": "Tue, 15 Dec 2026 18:04:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-17T21:34:00.661Z",
+      "updated": "2026-12-18T11:41:05.819Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -248,6 +248,10 @@
         {
           "date": "2026-12-17",
           "count": 3
+        },
+        {
+          "date": "2026-12-18",
+          "count": 1
         }
       ]
     },
@@ -257,21 +261,17 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (PS5 OR Xbox OR OLED OR SSD OR hardware OR bundle) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28PS5+OR+Xbox+OR+OLED+OR+SSD+OR+hardware+OR+bundle%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 100,
-      "count24h": 12,
-      "publisherCount": 40,
+      "count24h": 11,
+      "publisherCount": 39,
       "capped": true,
       "series": [
         {
-          "date": "2026-12-11",
-          "count": 15
-        },
-        {
           "date": "2026-12-12",
-          "count": 9
+          "count": 8
         },
         {
           "date": "2026-12-13",
-          "count": 8
+          "count": 10
         },
         {
           "date": "2026-12-14",
@@ -279,45 +279,49 @@
         },
         {
           "date": "2026-12-15",
-          "count": 17
+          "count": 23
         },
         {
           "date": "2026-12-16",
-          "count": 10
+          "count": 9
         },
         {
           "date": "2026-12-17",
-          "count": 12
+          "count": 9
+        },
+        {
+          "date": "2026-12-18",
+          "count": 5
         }
       ],
       "items": [
         {
-          "title": "PS5 günstig kaufen im Dezember 2026: Ticker zu Preis und Verfügbarkeit von Disc/Digital Edition - GamePro",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VdWthR0xEbXFOR2QycnZ5RUZjWkE5OXNOaWdQZ043VEFub0FlMFlFdS0zN0ZESlgtRVFEbFZWM3Bkd2xTcHRfQTZKV090TzhBVUwzZVUyejh3UGNZLU56TUpURnpyZXFpdTQ0S0dlM2k5RTFx?oc=5",
-          "source": "GamePro",
-          "pubDate": "Thu, 17 Dec 2026 18:41:14 GMT"
-        },
-        {
-          "title": "US-Charts: GTA 6 und Zelda sorgen für historische Rekorde – die erfolgreichsten Spiele im November - PLAY3.DE",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWlJXMDl3X0xTbGZhTUhkZEJ6a1F1T1dYVGIyekk5RDVObVBQUlNkYVZOemlpS2V5dkpQcUVfM2JSZUQwRDdkblRlR1BwT25XNmc2ZDF5RzhZOG92MmRsQ1ZEdmtTQkxSRU5pMTN6azAwbGYtNXpVV2xPQVVkd25wTWwyUlpIVUlnZHlldkdjVjJjWkJGcVFrVi1XaXFkSjBBaGoyMzNnQkNiQ3VLQ1Vxc21SQ3Q0X3RxcXc0ejBWOEpIOG1YSG4tWA?oc=5",
-          "source": "PLAY3.DE",
-          "pubDate": "Thu, 17 Dec 2026 16:05:00 GMT"
-        },
-        {
-          "title": "GTA 6: Rockstar feiert erfolgreichen Start in den USA und sprengt den nächsten Rekord - - PLAY3.DE",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUkx0SVlyMml6OVNwTl9jTkQtV0VtdDVwVFRTdWlWR21ocy1tUFdHeDlKTHRPSzFueHNmYWdscEhEODMzbnhrTGtHVEdGWDZiUnhISjVxWE1HaGJqS25UTThyVmw1MGdiM0wwcjZuUGxGcUhfNHk3OW9lWmo0VkVoNW5zWWVPX1pZc2hXYlVfWEtLSVdSeEt6OTJ4RnhoeEpjYUZhMmZjOXkxWVF2b2p6bkVwZ05PdGJzQ2c?oc=5",
-          "source": "PLAY3.DE",
-          "pubDate": "Thu, 17 Dec 2026 15:31:00 GMT"
-        },
-        {
-          "title": "Grand Theft Auto VI : Grafikduell mit The Matrix Awakens - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX0NUTHpBczdUc3lMdkNSSDNMTnR1OUtSTnNHdUw1NnFEdDIyYTIwaFlCOVpiQkpwUWdTX254MUNjdU9BaldheWg5WW1KeXE0Ti00bS15SF9iRlllQ0hUdDNMQTY2Q096aFg5dERUTDZLelBZSEN0NWRXYlNuakk5a052UVhIbEFXc2lmWnZQU2hDdElFOG5weTk3UWNwWWFPbTVEaw?oc=5",
+          "title": "Grand Theft Auto VI : China sperrt Streams – Spieler umgehen die Sperre - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcHN0b0daRENrMzdONGN6enZYMnY4QTltb3lpb1RiblppM3dmR2dwYU0yZmo0N0JHcHBmem9WVXZDcFlJY0Vodlg2Y0pmN3lPbVJ5eXB4WjFWaE1pUFY3YkZ6LTFOVHMxa2sxd1FvX2ZiZGhlVUR0bXlwMmNGSE83bndoaFpYQjVacDRjcmUwQ2hGRVN6c3hHRFd5M01ac1pqaFE?oc=5",
           "source": "XboxDynasty",
-          "pubDate": "Thu, 17 Dec 2026 15:00:00 GMT"
+          "pubDate": "Fri, 18 Dec 2026 10:45:00 GMT"
+        },
+        {
+          "title": "Samsung bringt „Grand Theft Auto VI“ auf Smart TVs ohne Spielekonsole - samsung.com",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjlHellpYnM0ODBoZFRCeFItSndmb0w5R0M4NjdPanpNUUJkSzgyTkxTTVVqOWZXVTNLbS1CSUJld1JZdHlXQzM1U0Z6U0VuMGpVVERhSkE0bUNqbzBHXzJybHR6WFo1MVo3SDIxcFlqQjM4bnpubFhsTWZfd0MycmJfRWxfSS1VY3lIOXA1a01jTllyVXBtX3JjMA?oc=5",
+          "source": "samsung.com",
+          "pubDate": "Fri, 18 Dec 2026 09:31:35 GMT"
+        },
+        {
+          "title": "Grand Theft Auto VI : Größter US-Gaming-Launch aller Zeiten - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYk9TNEFQcVRaSElidWNrbFdzaDdnblowc1NwX3FQaXNjeVhHSUViVXUxVmlqbGFrdlBMZVpKWVBaQ0tqcmVQNjR6VnppZDlzMlBIZ1NtRVlFOGk2aDNkM0VjVjZxOTNrS1RSWktOdlREckZnMUtQQllXam9ZVS0xYW10clJRbVYwQU45Z2JxWWFHOXN3NHNF?oc=5",
+          "source": "XboxDynasty",
+          "pubDate": "Fri, 18 Dec 2026 08:50:00 GMT"
+        },
+        {
+          "title": "Thrax Fundort in GTA 6 - Hier findet ihr das schnellste Auto - GamePro",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYZlhXSmhlT0haUzRZNk9WNFI0QkFjRzlkYUJzWDRmZnZiTV80b2REcS1sZzJIdEE2VE1GbkJGd0MyU0JkVXI0b2p6VC1QdTRvY0d3aFBIOGI0cURMeTRrRGlCRTN6Mm4xNlRXY3NPQkJnLXY2?oc=5",
+          "source": "GamePro",
+          "pubDate": "Fri, 18 Dec 2026 07:16:14 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-17T21:34:00.661Z",
+      "updated": "2026-12-18T11:41:05.819Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -481,7 +485,7 @@
         },
         {
           "date": "2026-12-13",
-          "count": 9
+          "count": 10
         },
         {
           "date": "2026-12-14",
@@ -489,7 +493,7 @@
         },
         {
           "date": "2026-12-15",
-          "count": 19
+          "count": 23
         },
         {
           "date": "2026-12-16",
@@ -498,6 +502,10 @@
         {
           "date": "2026-12-17",
           "count": 12
+        },
+        {
+          "date": "2026-12-18",
+          "count": 5
         }
       ]
     },
@@ -506,18 +514,14 @@
       "label": "Creator & Social",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (YouTube OR Twitch OR TikTok OR streamer OR creator OR viral) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 52,
-      "count24h": 7,
-      "publisherCount": 34,
+      "count7d": 49,
+      "count24h": 6,
+      "publisherCount": 31,
       "capped": false,
       "series": [
         {
-          "date": "2026-12-11",
-          "count": 18
-        },
-        {
           "date": "2026-12-12",
-          "count": 3
+          "count": 4
         },
         {
           "date": "2026-12-13",
@@ -525,22 +529,38 @@
         },
         {
           "date": "2026-12-14",
-          "count": 7
+          "count": 8
         },
         {
           "date": "2026-12-15",
-          "count": 7
+          "count": 8
         },
         {
           "date": "2026-12-16",
-          "count": 7
+          "count": 8
         },
         {
           "date": "2026-12-17",
           "count": 7
+        },
+        {
+          "date": "2026-12-18",
+          "count": 2
         }
       ],
       "items": [
+        {
+          "title": "Grand Theft Auto VI : China sperrt Streams – Spieler umgehen die Sperre - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcHN0b0daRENrMzdONGN6enZYMnY4QTltb3lpb1RiblppM3dmR2dwYU0yZmo0N0JHcHBmem9WVXZDcFlJY0Vodlg2Y0pmN3lPbVJ5eXB4WjFWaE1pUFY3YkZ6LTFOVHMxa2sxd1FvX2ZiZGhlVUR0bXlwMmNGSE83bndoaFpYQjVacDRjcmUwQ2hGRVN6c3hHRFd5M01ac1pqaFE?oc=5",
+          "source": "XboxDynasty",
+          "pubDate": "Fri, 18 Dec 2026 10:45:00 GMT"
+        },
+        {
+          "title": "GTA 6 begeistert hunderttausende Fans mit einem simplen Grafik-Detail, das unheimlich gut umgesetzt ist - GamePro",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHNPR0luV2pPeEptbHE0WEl1dWFHeU9UcnN3RXZqOE1lalM1cjZKSC1scTN2cnVGLTBQYWwtTFNONjhnZEUwZjh1ZUY4Y2VIWVk2aWFIZ3JVcTI2UC1tcEEwYzdEWmhxcC0zdm5VQ0JDTWpCSGpLVHMzdktGYWVaX0kydHI4MEZoRjloMkoxQ01kcW1ocTRvNFZweUxubnpG?oc=5",
+          "source": "GamePro",
+          "pubDate": "Fri, 18 Dec 2026 09:41:00 GMT"
+        },
         {
           "title": "GTA 6 in unter 22 Stunden: Speedrunner English_Ben stellt neuen Rekord auf - TestingBuddies",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNmhneU1ESTI4NGhFaXE1dHcxZXoyVTZRUWpiQjRHWTZGZ3JPRGlmRC1OTFRBdllZcFUyQUFKNlFMWnBzaUdyczZWelBuZ1laa0VwaVN6bEFWZl9KczZfTDFSeDhwcWR4RURXRE9fN2dhS0xma3JweUpaZUVSN2l3Q0hwQXRMSGc1S0Z4SWNYQkJNWjYtRkMxWkhoWkJEeUNK?oc=5",
@@ -552,22 +572,10 @@
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQmRXaTVuZm13ZE9hWTlzV1ZMZGh1VklyQm4ta3AtQU1fajY5YnlhS2lMcXptczJ3QUpNLTNHN2EtOEhnTHNvTW1RMXZEUVNiZUhtYVFTckFia0RsS2xBbDlCWWRQTzBMR0U4bG9BekZRd0Q3SVA5c1ZNeU1ZZVV1bFh4MnJVYmdSSHhNcllvMUZzS0t4cm5qQmttMEcxQllfT2ptd3hFbVlGOUc4VnhMY0RZNzFuNk1ManYxSWd3?oc=5",
           "source": "BILD",
           "pubDate": "Thu, 17 Dec 2026 13:05:35 GMT"
-        },
-        {
-          "title": "Wie Mafia III GTA VI herausforderte - TestingBuddies",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lZUJrdU15QS1YejRpN0ZncXY3TEVlUWozYzh6YUo5cGo0MFYyNFF1TktGSnZfMTRtZWo5Z2RBcURheW1tNG8zMGJNRk01dkhuVEdPMXRySzFqN0FpWEF3SnJXR0xORi1pZkFOOWFR?oc=5",
-          "source": "TestingBuddies",
-          "pubDate": "Thu, 17 Dec 2026 12:24:42 GMT"
-        },
-        {
-          "title": "GTA 6: Speedrunner knackt Story in weniger als 22 Stunden - neuer Rekord - - PLAY3.DE",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ3JJejQxXzFVNVkyZ0p1Rmx0YU5PRkt4VmZ1eVhxaDM1aGZpYzdqWFBOcGthVzUwb0JQX3NRblFVSVpiREV0eE5aa0RvZmI1SG1kNm40cEpZS1dwRi13NlVTTThaVTQ1LUZzZGpVQVpPX0ZsTGkwTDZXLTVCWWlkMEJZeFA5UjNWZ3lObjRUYlZ0bDFSTzBLdS00N2Z6bUVNNTJveA?oc=5",
-          "source": "PLAY3.DE",
-          "pubDate": "Thu, 17 Dec 2026 12:14:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-17T21:34:00.661Z",
+      "updated": "2026-12-18T11:41:05.819Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -727,7 +735,7 @@
         },
         {
           "date": "2026-12-12",
-          "count": 3
+          "count": 4
         },
         {
           "date": "2026-12-13",
@@ -739,15 +747,19 @@
         },
         {
           "date": "2026-12-15",
-          "count": 7
+          "count": 8
         },
         {
           "date": "2026-12-16",
-          "count": 7
+          "count": 8
         },
         {
           "date": "2026-12-17",
           "count": 7
+        },
+        {
+          "date": "2026-12-18",
+          "count": 2
         }
       ]
     },
@@ -756,15 +768,11 @@
       "label": "Release & Download",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (preload OR download OR launch OR edition OR Speicherplatz OR Veröffentlichung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28preload+OR+download+OR+launch+OR+edition+OR+Speicherplatz+OR+Ver%C3%B6ffentlichung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 45,
-      "count24h": 6,
+      "count7d": 43,
+      "count24h": 10,
       "publisherCount": 30,
       "capped": false,
       "series": [
-        {
-          "date": "2026-12-11",
-          "count": 13
-        },
         {
           "date": "2026-12-12",
           "count": 4
@@ -775,7 +783,7 @@
         },
         {
           "date": "2026-12-14",
-          "count": 10
+          "count": 8
         },
         {
           "date": "2026-12-15",
@@ -787,37 +795,41 @@
         },
         {
           "date": "2026-12-17",
-          "count": 6
+          "count": 5
+        },
+        {
+          "date": "2026-12-18",
+          "count": 7
         }
       ],
       "items": [
         {
+          "title": "GTA 6 läuft bereits auf dem PC mit bis zu 50 FPS - Allround-PC",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZjJ6S0dBNzczNl9MNzM5U2R6bEZ2V0J1aldFbE4yaGUzc2cxUnI2SW9uT0ZaZDczYy1QeEFWRldGVGpZMDRuQ29iYlJURVJTeS1MWXNIM1llakhuLUEtNmcxVl84UkRjdUxuUXZJbnlXcnRqSW1TUlZ4N3k3Zy1KNldlZFJwU0lPWU9z?oc=5",
+          "source": "Allround-PC",
+          "pubDate": "Fri, 18 Dec 2026 11:00:24 GMT"
+        },
+        {
+          "title": "Garagen in GTA 6 kaufen: So schaltet ihr sichere Stellplätze für eure Fahrzeuge frei - Eurogamer.de",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40d1RiNlhWZF9YSFgyRmtTWEw5VDh6Y05XcXJMNDE3cmpqSVJweTVfVUpZcWVvdUJFREV3QnhkRXBLWGh6LWJuVVdUU1VGdklKX3FUN0wzcTFpUU1iNTlnbHRjOW5lYWtwYmc?oc=5",
+          "source": "Eurogamer.de",
+          "pubDate": "Fri, 18 Dec 2026 10:19:50 GMT"
+        },
+        {
           "title": "PS5 günstig kaufen im Dezember 2026: Ticker zu Preis und Verfügbarkeit von Disc/Digital Edition - GamePro",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VdWthR0xEbXFOR2QycnZ5RUZjWkE5OXNOaWdQZ043VEFub0FlMFlFdS0zN0ZESlgtRVFEbFZWM3Bkd2xTcHRfQTZKV090TzhBVUwzZVUyejh3UGNZLU56TUpURnpyZXFpdTQ0S0dlM2k5RTFx?oc=5",
           "source": "GamePro",
-          "pubDate": "Thu, 17 Dec 2026 18:41:14 GMT"
+          "pubDate": "Fri, 18 Dec 2026 09:37:43 GMT"
         },
         {
-          "title": "GTA 6 größter US-Launch aller Zeiten, 7,14 Mrd. im November - Meteora Web",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORXN0MkRjOVZWTzd0ZVVEOWQ0b0lZbmRoQnpndWk5U1VxZmJKQjVCYm9VekJJRXBXLVBTQVkzeWxrWG1tU1dBVGctZWdjM0Nkb1B1Y3lWNzEzZkRwVUVqSGM0ZjNEQkh6blViYndSUmhPMFR1d3BvWjJsamMwRm1oeHc0SnZoZk1xYlU5ZE1pMTFwaFBXWmtjSlJaQV9CMjA0a25WaFFEY2VyQkZieU4wc01zRkVTM2xsWVJubjVn?oc=5",
-          "source": "Meteora Web",
-          "pubDate": "Thu, 17 Dec 2026 15:06:09 GMT"
-        },
-        {
-          "title": "GTA 6 ist der größte Videospielstart in den USA und hat damit der gesamten Branche geholfen - Eurogamer.de",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVl9CTW9rajk2VnRJVUdDd21OLTZaUWUzMnBxWWVPRzhkWnJTRkRBTXV3M1ZoTC0wcTFYSzhZZnNObVA4QVNONFg3ZTlHUTdiZ3pCWTZUQXdmaXJraDB3ZE5xcTBjbUwtSUZwdklRNnpTM1BFU2hhSHRfZ2VORFFqalkxOTIwM05BTk13SGk1RndZaEFBOV9EZmlYR3Q?oc=5",
-          "source": "Eurogamer.de",
-          "pubDate": "Thu, 17 Dec 2026 14:40:30 GMT"
-        },
-        {
-          "title": "GTA 6 auf dem PC spielen, bevor Rockstar die offizielle Version veröffentlicht? Nexus Mods rät davon ab - Eurogamer.de",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY1BwbFEzRXFUWTVTNTZweXo0dWI5UThzRFVDSzR4XzJ2VGRlajRpN1haOF9YSmloWUNLa2NiOFM4UW5xLUdLYVFhU0l0OURiQjFJSGQ3U3plMmhHcC0xSWhYQVRPNTE0MTNLeVBqenZwWElJTmJZOUNtcmRpSG1VNS1XMWllUDVQ?oc=5",
-          "source": "Eurogamer.de",
-          "pubDate": "Thu, 17 Dec 2026 14:23:30 GMT"
+          "title": "GTA 6 Leaks: Echte Vorfälle und Download-Risiken - NeoTeo",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1dzMzU4VUdZNkFRV2ZOMGU3cVlzdVlIZVFiV1VaeDR6WFZ6QzV3VzAxY1FSUUJPaEM0bXZxZHFPYkczYUZFQ283VDNLWlE0MDZaM1dnOXZheEp2ZFctX1NOQjRNTTNuT3ZWbFdkQlhfTzRCZFp6UXVtSHhIVFlvVjNtR2I4QXc?oc=5",
+          "source": "NeoTeo",
+          "pubDate": "Fri, 18 Dec 2026 09:03:42 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-17T21:34:00.661Z",
+      "updated": "2026-12-18T11:41:05.819Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -998,6 +1010,10 @@
         {
           "date": "2026-12-17",
           "count": 6
+        },
+        {
+          "date": "2026-12-18",
+          "count": 7
         }
       ]
     }
@@ -1798,6 +1814,13 @@
       "at": "2026-12-17T21:34:00.653Z",
       "version": "hype-v1",
       "score": 91,
+      "coverage": 2,
+      "signature": "news+reddit"
+    },
+    {
+      "at": "2026-12-18T11:41:05.814Z",
+      "version": "hype-v1",
+      "score": 93,
       "coverage": 2,
       "signature": "news+reddit"
     }
