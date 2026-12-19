@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-19T11:07:15.099Z",
+  "updated": "2026-12-19T20:38:55.934Z",
   "topics": [
     {
       "key": "retail",
       "label": "Handel & Marken",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (Netto OR Edeka OR supermarket OR retailer OR merchandise OR Kooperation OR Vorbestellung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28Netto+OR+Edeka+OR+supermarket+OR+retailer+OR+merchandise+OR+Kooperation+OR+Vorbestellung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 24,
-      "count24h": 5,
+      "count7d": 23,
+      "count24h": 3,
       "publisherCount": 16,
       "capped": false,
       "series": [
         {
           "date": "2026-12-13",
-          "count": 1
+          "count": 0
         },
         {
           "date": "2026-12-14",
-          "count": 6
+          "count": 7
         },
         {
           "date": "2026-12-15",
-          "count": 5
+          "count": 4
         },
         {
           "date": "2026-12-16",
-          "count": 1
+          "count": 0
         },
         {
           "date": "2026-12-17",
@@ -37,15 +37,21 @@
         },
         {
           "date": "2026-12-19",
-          "count": 2
+          "count": 3
         }
       ],
       "items": [
         {
+          "title": "Take-Two nach dem GTA-VI-Rekordstart: Aktie 21 Prozent unter dem Hoch – was die Wall Street von der Gaming-Branche 2027 erwartet - AktienCheck.de",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNUFWMnZXYXgybHRBem01T0xOSXN6NElUSmkyM0plbTJxUWprSXAtZS0tc2tuT2hKdTdLSUNXSkxMNDRPWVZ0cVpNOEgtVXhPblhSRzRscjNwQkhYOTROajNwRzBRT3ZIOVZfUDBTdVBGcU9wNmREeUZJNHZPLS0teFFDemFlek9JSE80dHBPNFNVeXFERERqYzlNeVdEMzNzM0NFYlpjQk1yRFE?oc=5",
+          "source": "AktienCheck.de",
+          "pubDate": "Sat, 19 Dec 2026 13:18:25 GMT"
+        },
+        {
           "title": "US-Verkaufscharts November 2026: GTA 6 bricht Rekorde, Switch 2 führt – Xbox-Umsatz steigt um 207 Prozent - DVD-Forum.at",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYUlzaHJtdlRuTzl0V3MwdkdMQXVPSkd2Mks3cGtFYkVXRVhEWVVqWlN2akE5TGk2cWtNQUxtSXUxNjEtWU51Y1UyamFPWHdQSjBqVXZWSU1ZSWZHU3FHUVFzdG5IRHNSS19QU0F5MlUzMGlQRGxGTWVoSEh3WTU3d0lR?oc=5",
           "source": "DVD-Forum.at",
-          "pubDate": "Sat, 19 Dec 2026 09:34:19 GMT"
+          "pubDate": "Sat, 19 Dec 2026 09:38:47 GMT"
         },
         {
           "title": "Grand Theft Auto VI : Rockstar kündigt offizielle Sammlerfiguren an - XboxDynasty",
@@ -58,16 +64,10 @@
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORy1yM1c0UHhYdXA0ZmtsVVZWZGlZSmRHMlJUckJqM1RicnljcXMybDBoV2FUV2hpeElSWGVZMEFRazMtMnJoRDJmWFBSSEFYc1p3VEhsWkNZY1JSYXNuOWY4ZkEzb0hEUXhWTVUyVmhnN2VTSVh3cElvWGNyUzNzdG5vbGZ2WHRNTUswcl9SemlQb1JoNHR3NzRUSFVUalRSRC02MUlTS3Jjb3M?oc=5",
           "source": "PC Games.de",
           "pubDate": "Fri, 18 Dec 2026 16:45:00 GMT"
-        },
-        {
-          "title": "Panini bringt heute (sehr teure!) GTA 6-Sammelkarten heraus - mit originalen Motiven aus dem Spiel - GamePro",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fUENQTXlyY3RSNm9TaHJGYkJnbEZGNU9ncklLRHZPYm9SaHZmY19RNU5DLUdBZzVFU0s1ZFdvei1WOVFOZVhXeFFGTWF5dmdlR180QXRMNkJ1cWhYOC1Xc2o0b05RV0U?oc=5",
-          "source": "GamePro",
-          "pubDate": "Fri, 18 Dec 2026 12:50:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-19T11:07:15.099Z",
+      "updated": "2026-12-19T20:38:55.934Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -235,7 +235,7 @@
         },
         {
           "date": "2026-12-14",
-          "count": 6
+          "count": 7
         },
         {
           "date": "2026-12-15",
@@ -255,7 +255,7 @@
         },
         {
           "date": "2026-12-19",
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -265,8 +265,8 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (PS5 OR Xbox OR OLED OR SSD OR hardware OR bundle) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28PS5+OR+Xbox+OR+OLED+OR+SSD+OR+hardware+OR+bundle%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 100,
-      "count24h": 10,
-      "publisherCount": 40,
+      "count24h": 11,
+      "publisherCount": 39,
       "capped": true,
       "series": [
         {
@@ -275,15 +275,15 @@
         },
         {
           "date": "2026-12-14",
-          "count": 27
+          "count": 26
         },
         {
           "date": "2026-12-15",
-          "count": 22
+          "count": 21
         },
         {
           "date": "2026-12-16",
-          "count": 11
+          "count": 9
         },
         {
           "date": "2026-12-17",
@@ -291,41 +291,41 @@
         },
         {
           "date": "2026-12-18",
-          "count": 11
+          "count": 14
         },
         {
           "date": "2026-12-19",
-          "count": 4
+          "count": 10
         }
       ],
       "items": [
         {
-          "title": "US-Verkaufscharts November 2026: GTA 6 bricht Rekorde, Switch 2 führt – Xbox-Umsatz steigt um 207 Prozent - DVD-Forum.at",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYUlzaHJtdlRuTzl0V3MwdkdMQXVPSkd2Mks3cGtFYkVXRVhEWVVqWlN2akE5TGk2cWtNQUxtSXUxNjEtWU51Y1UyamFPWHdQSjBqVXZWSU1ZSWZHU3FHUVFzdG5IRHNSS19QU0F5MlUzMGlQRGxGTWVoSEh3WTU3d0lR?oc=5",
-          "source": "DVD-Forum.at",
-          "pubDate": "Sat, 19 Dec 2026 09:34:19 GMT"
-        },
-        {
-          "title": "Thrax Fundort in GTA 6 - Hier findet ihr das schnellste Auto - GamePro",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYZlhXSmhlT0haUzRZNk9WNFI0QkFjRzlkYUJzWDRmZnZiTV80b2REcS1sZzJIdEE2VE1GbkJGd0MyU0JkVXI0b2p6VC1QdTRvY0d3aFBIOGI0cURMeTRrRGlCRTN6Mm4xNlRXY3NPQkJnLXY2?oc=5",
+          "title": "Alle Rockstar Games-Spiele im Metacritic-Ranking - Platz 2 hat mich dabei komplett überrascht - GamePro",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQXNNQzZIcjQ3US1UdDNhVDBKeWZiNlVhY2FsWFVCT2NEVTJoM0FvTHZOcFZxMHVsTnJPNmdER3E1d2VnSDRSZXgtUzRwRHpheWJPUWVqc1VETjkteXR1ZVkwbFlUUVMzM0pnTms2ajBiWlA3M3p5XzkwRUl3c3ZvMEpVZWxDRWZwVi1QSDNadlJpaXF1V2c?oc=5",
           "source": "GamePro",
-          "pubDate": "Sat, 19 Dec 2026 08:47:45 GMT"
+          "pubDate": "Sat, 19 Dec 2026 17:03:00 GMT"
         },
         {
-          "title": "Grand Theft Auto VI : Rockstar kündigt offizielle Sammlerfiguren an - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdkJDM3BIMXhTMk5UM3RnZGtWOWRveEkzenc4dFRUMmRxemZnQUVOM1RhZGN4MEVPWjhyc0puWmVmRmhUQURub1JnRGlPYWlLaFI2U2N2YjlpX2NNelJ1WlVudFF6dTl2aWVNb1lfSFBnaDRlcjh6emxXN2Z6MUFMNDJkeTh6aGx0bUtRMGFEd2tkeXhXVEZ1cWtHWU95R0wx?oc=5",
-          "source": "XboxDynasty",
-          "pubDate": "Sat, 19 Dec 2026 06:30:00 GMT"
+          "title": "Das VCRR-Update v0.4.0 verbessert die Bildwiederholrate von GTA VI auf der RTX 4060. Laptop auf 12% - GameGPU",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNktUbkg4bGFnUlU4aG1KSXA0XzhzUEZjY21RRFZuWm9UZWx1YWowWjFlMmFrVzNnREFiQzhGWkxfdGlMT1JOZUt2Unl6bGJDdE9ybkRSc0Y1Q29MNEdMN3huc2RCR0xkV2dMZzNMd1hBUDVwTmhuaEtaOXRJYVhtSUZUNVFJeUdTZUdvTTZRSEE5S0UyQi1oUzlORWtDc3dxaVRVUVI4RUJaQVBZLTJXU0pR?oc=5",
+          "source": "GameGPU",
+          "pubDate": "Sat, 19 Dec 2026 17:02:56 GMT"
         },
         {
-          "title": "GTA 6 gewinnt Best PS5 Game: neun Platin-Trophäen - destroy all fanboys!",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSzA0bjd4Nlk4QWltVkJvRjlhazRkNmhFZURzV0ttSVpNam1xdVVPZGVQOTlxZkUwYllsUzk3aXRXdDZWR045NUpnMFU1SkMtSXpkRXJpWnhsZlEwZkpkdV9ZaldpeDA2VjFkNzJDaHdSUGw4RzF3WnllT0FDRThDdHk2WmMxV2FTck95VG9kNl9ybDQ?oc=5",
-          "source": "destroy all fanboys!",
-          "pubDate": "Sat, 19 Dec 2026 06:06:58 GMT"
+          "title": "Der Entwickler Austin hat die GTA VI SXE 1.0.5-Portierung in einer Auflösung von 3440x1440 demonstriert. - GameGPU",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ2lZcDA1R3A2Z3RFYnlkTHNGN2VlNVhFTVUtZmZyMzk3VHVLTXdWaDRTTFNkTnF1TFJJa19ka3c2NlBWeVF2MmlvaHdhaXItZzdxZ3d3NW8wNkVTa2I3OFJqNDVFNFkzRC1qSTNmY2plNDNhSVhuVzhXcFNSSVNpX2h0U0tUaUhoR2JKMTMyQlJncFN6QldnWWtRTFZUSUk1U1NJdFdGUDJVaTRZYndBbXg3V3lNa0hwcDVZU19HQWpZUQ?oc=5",
+          "source": "GameGPU",
+          "pubDate": "Sat, 19 Dec 2026 16:55:34 GMT"
+        },
+        {
+          "title": "Xbox One S startet GTA 6 über Xbox Cloud Gaming mit einem 50-Stunden-Paket für 11.99 US-Dollar. - GameGPU",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlpjQ1ByeGdrdGNjZ25qQ0h0anI0NVB1RmZRVm1yNXRuWjdvV3RUcm5YTnRRZUItaXZGT3laV3lPTjYwZ2ZxZWJoUUlNME1jODZxMFA0czNmVngxZm92d0xuWU5HZXhFSDJMWnVjTjhqSlJjYUppR1NRSlJKRWtmWWNRZ3Q5NUhxcFdnbC1kQjFnZ2lvdU5OYmJNQ2pCbG9xWnNITUhEdnhBcFl3bzhqeXJ1ZFY2Nnc?oc=5",
+          "source": "GameGPU",
+          "pubDate": "Sat, 19 Dec 2026 16:34:41 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-19T11:07:15.099Z",
+      "updated": "2026-12-19T20:38:55.934Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -509,11 +509,11 @@
         },
         {
           "date": "2026-12-18",
-          "count": 12
+          "count": 14
         },
         {
           "date": "2026-12-19",
-          "count": 4
+          "count": 10
         }
       ]
     },
@@ -522,9 +522,9 @@
       "label": "Creator & Social",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (YouTube OR Twitch OR TikTok OR streamer OR creator OR viral) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 48,
-      "count24h": 10,
-      "publisherCount": 28,
+      "count7d": 45,
+      "count24h": 6,
+      "publisherCount": 31,
       "capped": false,
       "series": [
         {
@@ -533,7 +533,7 @@
         },
         {
           "date": "2026-12-14",
-          "count": 8
+          "count": 5
         },
         {
           "date": "2026-12-15",
@@ -545,45 +545,45 @@
         },
         {
           "date": "2026-12-17",
-          "count": 7
+          "count": 8
         },
         {
           "date": "2026-12-18",
-          "count": 12
+          "count": 10
         },
         {
           "date": "2026-12-19",
-          "count": 3
+          "count": 6
         }
       ],
       "items": [
+        {
+          "title": "Irrfahrt in Stuttgart geht viral: Witze im Netz über Auto auf Stadtbahngleisen: „GTA 6 auf Wish bestellt“ - Schwarzwälder Bote",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVFFnbWp3LXVZRjZOd1FYdThQMGE4bFUwSFRvaDlKeVhhS210SlN1VC1tU0dRaGhWc3NxMGUtVFJaTWhIS3N1Z1JCcmFRcm8zODBGTFdMM20yNjA2dGEwazlMR2JEdGRlXzZqTTFZUDQwNjZfeC0tYW9wR0p1NVQ3a2V4RV9ITU9VRjM1aDdTYTVwRXFmWjVoUnlVTllmZzh4c1A5Tlc4ZnlHMmU5S3o2NmIyWXJ2Wnh0RUFjZVJZVEZaVkE2aWQ3cFVsY09MWGZOUU9JY1Q2LWtzS01qMjRpcHI3aDhVdWxPbW1UbVMyWHZkX2o5SWZSb2VZWURZdXBucThaa2ln?oc=5",
+          "source": "Schwarzwälder Bote",
+          "pubDate": "Sat, 19 Dec 2026 15:08:04 GMT"
+        },
+        {
+          "title": "Grand Theft Auto VI : Bessere Story als GTA V laut Michael-Synchronsprecher - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSkctbXVLMlFuNExvSktyQU9aZEltZ1hVSER4TlFJenZHN05SU0syV184ZXhNcnBxSmF3bWp1ZFAtMnRfalFLOGI2VDc0clkxZEtLVWEtR2dNbGpRaktzV3ZLbXdTOVRDYVpncFZvcDk4Z3pOTnNmeWhSUWRIZ3BVeE5MTmFhNFM5VmxnUTZXd0oxOGZLMXpzNV93RXNWRHA1MlM4Z2hwN200dw?oc=5",
+          "source": "XboxDynasty",
+          "pubDate": "Sat, 19 Dec 2026 12:30:00 GMT"
+        },
+        {
+          "title": "Stuttgart: Irrfahrt von Auto in Stadtbahntunnel geht viral - Aachener Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaVlNM2E5NXVlQWY3Qm16RkhDd2dwWXRGeEE5NXYwUEoxTUhoTnZVWlhSOEd6a0J0VWtvQzBsSlVNQnp0YVIyYTEzWG5UaDZUb3lVMjhFX0NXeWUzMmR5LV9GdUIzNDcyM2pZNHN1NWp0X1hWdnZWbUpzcXRrZHd0WExONVM1RjFsSk9wT3lsem0tUGVBcHZvVEFqSkhGUHZFN25YZlp2YXRTNDY1SlQtNXU2TQ?oc=5",
+          "source": "Aachener Zeitung",
+          "pubDate": "Sat, 19 Dec 2026 12:12:42 GMT"
+        },
         {
           "title": "GTA 6: Niko Bellic kehrt nach 18 Jahren zurück - BILD",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQlJFRi1Mekl2MTRuQVJJVTJKLVRUZ3hvdW5aNjNadWJMbGMyZ1BZZDBlZUlPcGc0c0FYUDJ6cVVnekJzNHREbmczV1ZwWFFfOTMyREdHWGNJcHdsa1o1Q01Ya1FzbDh1OFpOOXVjd0gwMWZsYXJrbHBwYU5zY0dyd2RXOEJOUUZHZ1NGRGNycjZmaFFNSlJkeUxzZEdTRVdWNmtOei1YS0djUFF3M0FZaw?oc=5",
           "source": "BILD",
           "pubDate": "Sat, 19 Dec 2026 09:51:06 GMT"
-        },
-        {
-          "title": "Mögliche Schauplätze für künftige DLCs zu GTA 6 bekannt - EGW.News",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaFZoa0ttZXVWcHJ2S25SZE5YUTBwb2ZsSDR6X1p1ajFZUnY1QlBNaW1WSGg0anN4TXRVZHFMZFJvRkRFRmJjWkVubjZvU3BGNXplRjhpTGZmb2E0OHdRcTJXdVR6SFFwZVRIdVktaUpkRDY1Q1NqRkJ2N2ZQNUpwWXhvWXpzYkVta01FTjdWd3pSdTJtUkhSNmVtY0Z0MDQ?oc=5",
-          "source": "EGW.News",
-          "pubDate": "Sat, 19 Dec 2026 07:07:51 GMT"
-        },
-        {
-          "title": "GTA 6 trifft Pokémon Go: Mit der inoffiziellen „WAiNK“-App sammelt ihr jetzt echte Autos - PC Games.de",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ESHhIa1JpUVY4Qk1BOXFxMnhBa1hNZzlQVXRieVRNU05FdzJraWptZGhZVnZMRGFEREJoTGoycUctYkllWm5HRXo5Sm84aG5pZHVOX2NIRXNrOUZrTS1jZWVvaXZ6d2lfWUFDRWt1U1RuN1N5LUlKdkhR?oc=5",
-          "source": "PC Games.de",
-          "pubDate": "Sat, 19 Dec 2026 07:00:00 GMT"
-        },
-        {
-          "title": "GTA 6 zum Anfassen: Eine Kooperation verspricht edle Sammlerfiguren - PC Games.de",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORy1yM1c0UHhYdXA0ZmtsVVZWZGlZSmRHMlJUckJqM1RicnljcXMybDBoV2FUV2hpeElSWGVZMEFRazMtMnJoRDJmWFBSSEFYc1p3VEhsWkNZY1JSYXNuOWY4ZkEzb0hEUXhWTVUyVmhnN2VTSVh3cElvWGNyUzNzdG5vbGZ2WHRNTUswcl9SemlQb1JoNHR3NzRUSFVUalRSRC02MUlTS3Jjb3M?oc=5",
-          "source": "PC Games.de",
-          "pubDate": "Fri, 18 Dec 2026 16:45:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-19T11:07:15.099Z",
+      "updated": "2026-12-19T20:38:55.934Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -763,7 +763,7 @@
         },
         {
           "date": "2026-12-17",
-          "count": 7
+          "count": 8
         },
         {
           "date": "2026-12-18",
@@ -771,7 +771,7 @@
         },
         {
           "date": "2026-12-19",
-          "count": 3
+          "count": 6
         }
       ]
     },
@@ -780,9 +780,9 @@
       "label": "Release & Download",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (preload OR download OR launch OR edition OR Speicherplatz OR Veröffentlichung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28preload+OR+download+OR+launch+OR+edition+OR+Speicherplatz+OR+Ver%C3%B6ffentlichung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 40,
-      "count24h": 6,
-      "publisherCount": 29,
+      "count7d": 38,
+      "count24h": 2,
+      "publisherCount": 28,
       "capped": false,
       "series": [
         {
@@ -795,7 +795,7 @@
         },
         {
           "date": "2026-12-15",
-          "count": 8
+          "count": 9
         },
         {
           "date": "2026-12-16",
@@ -816,16 +816,16 @@
       ],
       "items": [
         {
-          "title": "US-Verkaufscharts November 2026: GTA 6 bricht Rekorde, Switch 2 führt – Xbox-Umsatz steigt um 207 Prozent - DVD-Forum.at",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYUlzaHJtdlRuTzl0V3MwdkdMQXVPSkd2Mks3cGtFYkVXRVhEWVVqWlN2akE5TGk2cWtNQUxtSXUxNjEtWU51Y1UyamFPWHdQSjBqVXZWSU1ZSWZHU3FHUVFzdG5IRHNSS19QU0F5MlUzMGlQRGxGTWVoSEh3WTU3d0lR?oc=5",
-          "source": "DVD-Forum.at",
-          "pubDate": "Sat, 19 Dec 2026 09:34:19 GMT"
-        },
-        {
           "title": "GTA 6 läuft bereits auf dem PC mit bis zu 50 FPS - Allround-PC",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZjJ6S0dBNzczNl9MNzM5U2R6bEZ2V0J1aldFbE4yaGUzc2cxUnI2SW9uT0ZaZDczYy1QeEFWRldGVGpZMDRuQ29iYlJURVJTeS1MWXNIM1llakhuLUEtNmcxVl84UkRjdUxuUXZJbnlXcnRqSW1TUlZ4N3k3Zy1KNldlZFJwU0lPWU9z?oc=5",
           "source": "Allround-PC",
-          "pubDate": "Sat, 19 Dec 2026 08:02:28 GMT"
+          "pubDate": "Sat, 19 Dec 2026 10:33:29 GMT"
+        },
+        {
+          "title": "US-Verkaufscharts November 2026: GTA 6 bricht Rekorde, Switch 2 führt – Xbox-Umsatz steigt um 207 Prozent - DVD-Forum.at",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYUlzaHJtdlRuTzl0V3MwdkdMQXVPSkd2Mks3cGtFYkVXRVhEWVVqWlN2akE5TGk2cWtNQUxtSXUxNjEtWU51Y1UyamFPWHdQSjBqVXZWSU1ZSWZHU3FHUVFzdG5IRHNSS19QU0F5MlUzMGlQRGxGTWVoSEh3WTU3d0lR?oc=5",
+          "source": "DVD-Forum.at",
+          "pubDate": "Sat, 19 Dec 2026 09:38:47 GMT"
         },
         {
           "title": "GTA 6: Dieses Auto gibt es nur in der teuren Ultimate Edition – ein Glitch ändert das - GamePro",
@@ -841,7 +841,7 @@
         }
       ],
       "status": "ok",
-      "updated": "2026-12-19T11:07:15.099Z",
+      "updated": "2026-12-19T20:38:55.934Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -1851,6 +1851,13 @@
       "at": "2026-12-19T11:07:15.095Z",
       "version": "hype-v1",
       "score": 86,
+      "coverage": 2,
+      "signature": "news+reddit"
+    },
+    {
+      "at": "2026-12-19T20:38:55.924Z",
+      "version": "hype-v1",
+      "score": 68,
       "coverage": 2,
       "signature": "news+reddit"
     }
