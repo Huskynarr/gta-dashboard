@@ -1,23 +1,19 @@
 {
-  "updated": "2026-12-20T20:49:53.494Z",
+  "updated": "2026-12-21T13:39:08.829Z",
   "topics": [
     {
       "key": "retail",
       "label": "Handel & Marken",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (Netto OR Edeka OR supermarket OR retailer OR merchandise OR Kooperation OR Vorbestellung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28Netto+OR+Edeka+OR+supermarket+OR+retailer+OR+merchandise+OR+Kooperation+OR+Vorbestellung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 21,
-      "count24h": 2,
-      "publisherCount": 16,
+      "count7d": 17,
+      "count24h": 0,
+      "publisherCount": 12,
       "capped": false,
       "series": [
         {
-          "date": "2026-12-14",
-          "count": 6
-        },
-        {
           "date": "2026-12-15",
-          "count": 3
+          "count": 4
         },
         {
           "date": "2026-12-16",
@@ -25,7 +21,7 @@
         },
         {
           "date": "2026-12-17",
-          "count": 3
+          "count": 2
         },
         {
           "date": "2026-12-18",
@@ -38,6 +34,10 @@
         {
           "date": "2026-12-20",
           "count": 1
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0
         }
       ],
       "items": [
@@ -45,7 +45,7 @@
           "title": "GameSir G7 Pro Sondereditionen zu GTA 6, Phantom Blade Zero & mehr - China-Gadgets",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WM1F0RmJBQ2RkTVFiMGR4U05mMGV5VlJzN1NlazFoellhWWp0a3kxdlAwNmJBQlJDVVRnek1ickFkWG9ES09rNDJFYkdzUzN6NHdNbTEyTXdPamUtS1NIaUM4eUVCVGdPSVFMWA?oc=5",
           "source": "China-Gadgets",
-          "pubDate": "Sun, 20 Dec 2026 12:08:43 GMT"
+          "pubDate": "Sun, 20 Dec 2026 12:01:29 GMT"
         },
         {
           "title": "Hikaru Shida erscheint in neuem Spiel von RGG Studio - destroy all fanboys!",
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "updated": "2026-12-20T20:49:53.494Z",
+      "updated": "2026-12-21T13:39:08.829Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -260,6 +260,10 @@
         {
           "date": "2026-12-20",
           "count": 1
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0
         }
       ]
     },
@@ -269,17 +273,13 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (PS5 OR Xbox OR OLED OR SSD OR hardware OR bundle) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28PS5+OR+Xbox+OR+OLED+OR+SSD+OR+hardware+OR+bundle%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 100,
-      "count24h": 5,
+      "count24h": 18,
       "publisherCount": 38,
       "capped": true,
       "series": [
         {
-          "date": "2026-12-14",
-          "count": 31
-        },
-        {
           "date": "2026-12-15",
-          "count": 19
+          "count": 21
         },
         {
           "date": "2026-12-16",
@@ -287,49 +287,53 @@
         },
         {
           "date": "2026-12-17",
-          "count": 10
+          "count": 9
         },
         {
           "date": "2026-12-18",
-          "count": 15
+          "count": 14
         },
         {
           "date": "2026-12-19",
-          "count": 11
+          "count": 13
         },
         {
           "date": "2026-12-20",
-          "count": 5
+          "count": 6
+        },
+        {
+          "date": "2026-12-21",
+          "count": 15
         }
       ],
       "items": [
         {
-          "title": "Frame Generation für GTA 6: Modder peilen die dreifache Bildrate auf der PS5 Pro an - Hardwareluxx",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWFhSYXdHQk1IY2w2RmlMM2U4TW9zanE2b2cyeWZkd1dBLUdtNmVydzl3T05yMXQ5WVRLT2RYNk1nNFhWc3F0d2RVaEhiTXFTYk1lcDdLQVVpQWlweVFvZDRUWDl6cmt4cVBOOTN3OVdYNWFWNkplbGpSOFhLSEVUMTkxOXNla0RGeDkweUphdi1lT3h1b0xuS3BpcG5BQXdRRVA5Y0J4RjhHeGRxYTJHSjF6U1d3OXBtSkV0SmRVV25SZWJoSTJjTmR6U0Y3VnRzVEVGTEpKcUhkQW1PZ01GTjVQaWdaV1pM?oc=5",
-          "source": "Hardwareluxx",
-          "pubDate": "Sun, 20 Dec 2026 15:35:22 GMT"
+          "title": "GTA 6 Online: Leak deutet auf Crossplay zwischen PS5 und Xbox hin - Netzwelt",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQmxEUEwzR0l6LUJWYU5PZG5FY0ZqcmJZRmd4aG1BMnAtOU9YZ3FLVGV3T01PeGQ1dlh2c0ZzWnphSElLV1hvZTBSWHdUQktocFhGcnFsMnBUdDlqeVNqTjZPb051bW1zOEtuVXA3bFF6bzhRb0taUHJpR1BsMzl4cm5fY0hDOHNUc1NFdmJBbWVoVXlfMWVSTkRoZWVodw?oc=5",
+          "source": "Netzwelt",
+          "pubDate": "Mon, 21 Dec 2026 13:00:00 GMT"
         },
         {
-          "title": "GTA 6 Kapitel 4 Missables: Unikat-Waffen, Easter Eggs und alles vor Sunset - Pressure Magazine",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZYmh0VlRVOTNGV3ZneWNMdC1Ja19heFp1UldUWWFwa2F0ZzFKR3h0SzBUd1dHVDNWc0tiLVRjWVVlQXIxVVJ3eDdPSnBTZTZHbVowaG5vYTFYTkVzREt6LU1xNXNrTDJUVi1MRk5JSEFqYTVISy1waEJMV3IzSDg?oc=5",
-          "source": "Pressure Magazine",
-          "pubDate": "Sun, 20 Dec 2026 10:23:52 GMT"
+          "title": "GTA 6 Online: Dataminer will Hinweise auf Crossplay gefunden haben - WinFuture",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZc1lPbTA5UlE5cmo2M1MzM0otb19TeV9ESFRMbVBuOHFfdkNldWlVQVpqc2oxczVPRkI4RDJzSVVjcGp6MThWbTAtSUx6QQ?oc=5",
+          "source": "WinFuture",
+          "pubDate": "Mon, 21 Dec 2026 12:04:00 GMT"
         },
         {
-          "title": "GTA 6 Kapitel 2 Missables: Was du vor Checking Out im Starlet Motel erledigen musst - Pressure Magazine",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yaFIwNkEzWFQ0R240V0gyLXpOWmFCZ3ljZXNpck93WVRZTGh4bUhfaU1UbDVIeFFZLTFnT2pYYzZELXZEaW1GaGRtSWlaT0FGU1cyaDE5NzRLck5SX2RLeGV5RVR6YXBZbERhMmlaSndnbHQ5QmZyMmhiWkJvLW8?oc=5",
-          "source": "Pressure Magazine",
-          "pubDate": "Sun, 20 Dec 2026 10:23:39 GMT"
+          "title": "Leak zu GTA 6 Online widerlegt: Insider enthüllt, dass Rockstar alles „versteckt“ hat - Mein-MMO",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VQURET2NCeGJvbjg0dE13cnpjZ3lpWUlPMWNzc29tWklqUWhIakkxanBRaDdqY3J4b2pNZE5mTVRNWUY5RWlfaHptSkJOYTdJb0R2d2Y0YnZOTThwYmxJcXBoX0FzT0Y4Zl84ejlXMFVFQQ?oc=5",
+          "source": "Mein-MMO",
+          "pubDate": "Mon, 21 Dec 2026 11:44:08 GMT"
         },
         {
-          "title": "Meistgespielten Spiele 2026: GTA 6 stürmt die Charts, doch für den Thron reicht es nicht - Bericht - PLAY3.DE",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQnZpRkE4SzdadWV2WGpEenY1U2xTdXNmeGdXTkJ3bmRUeGNhbHMtdmpKdGxQWHhxWmRQdGxRZlpqQ2pJalY0SzZSX09qNU9KX3E5OUxIMnlVVmRpdnVLVzIxNGFlM19DTmhISEtNQ2lmeHBuRFdSX2p4TmU1SGZwbi00dlJIcnN2TWtxQlNsUXgwWXRjVVVwMl8zbUtpRUEtZDNpb21xN3RTWlJ3ZXVmU1o1S1BFWGFKS2l2MGpYb2ZVRDluVTVBSQ?oc=5",
-          "source": "PLAY3.DE",
-          "pubDate": "Sun, 20 Dec 2026 08:00:00 GMT"
+          "title": "PS5 günstig kaufen im Dezember 2026: Ticker zu Preis und Verfügbarkeit von Disc/Digital Edition - GamePro",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VdWthR0xEbXFOR2QycnZ5RUZjWkE5OXNOaWdQZ043VEFub0FlMFlFdS0zN0ZESlgtRVFEbFZWM3Bkd2xTcHRfQTZKV090TzhBVUwzZVUyejh3UGNZLU56TUpURnpyZXFpdTQ0S0dlM2k5RTFx?oc=5",
+          "source": "GamePro",
+          "pubDate": "Mon, 21 Dec 2026 11:37:44 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-20T20:49:53.494Z",
+      "updated": "2026-12-21T13:39:08.829Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -517,11 +521,15 @@
         },
         {
           "date": "2026-12-19",
-          "count": 11
+          "count": 13
         },
         {
           "date": "2026-12-20",
-          "count": 5
+          "count": 6
+        },
+        {
+          "date": "2026-12-21",
+          "count": 15
         }
       ]
     },
@@ -590,7 +598,7 @@
           "pubDate": "Sat, 19 Dec 2026 15:08:04 GMT"
         }
       ],
-      "status": "ok",
+      "status": "stale",
       "updated": "2026-12-20T20:49:53.494Z",
       "history": [
         {
@@ -785,75 +793,77 @@
           "date": "2026-12-20",
           "count": 2
         }
-      ]
+      ],
+      "lastAttemptAt": "2026-12-21T13:39:08.829Z",
+      "error": "HTTP 429 Too Many Requests — https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade"
     },
     {
       "key": "release",
       "label": "Release & Download",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (preload OR download OR launch OR edition OR Speicherplatz OR Veröffentlichung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28preload+OR+download+OR+launch+OR+edition+OR+Speicherplatz+OR+Ver%C3%B6ffentlichung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 39,
-      "count24h": 5,
-      "publisherCount": 28,
+      "count7d": 41,
+      "count24h": 3,
+      "publisherCount": 31,
       "capped": false,
       "series": [
         {
-          "date": "2026-12-14",
-          "count": 7
-        },
-        {
           "date": "2026-12-15",
-          "count": 8
+          "count": 9
         },
         {
           "date": "2026-12-16",
-          "count": 0
+          "count": 1
         },
         {
           "date": "2026-12-17",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-12-18",
-          "count": 10
+          "count": 11
         },
         {
           "date": "2026-12-19",
-          "count": 3
+          "count": 2
         },
         {
           "date": "2026-12-20",
-          "count": 5
+          "count": 6
+        },
+        {
+          "date": "2026-12-21",
+          "count": 2
         }
       ],
       "items": [
         {
-          "title": "Iran verbietet Videospiel „GTA VI“ wegen Gewalt und Nacktheit - DiePresse.com",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdzVKdEV3RVpLRERubGt4dk5FZkszcDN4M1NoVE9pdTRzRUtscXlwYXNCTXhsc3pRVlZhNWp1YUhXUmNva1czekEwYVFCQ2FwTTc2MWR6WGQ1N0cyaVh5X0t6SkN1a2lvMkNhYjJLaEx1Z2dhc2RIUkRTVmhodXhaRWdGS21WWWlNSDZucWFUSVlpTVFlTlFiWFVB?oc=5",
-          "source": "DiePresse.com",
-          "pubDate": "Sun, 20 Dec 2026 11:02:05 GMT"
+          "title": "PS5 günstig kaufen im Dezember 2026: Ticker zu Preis und Verfügbarkeit von Disc/Digital Edition - GamePro",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VdWthR0xEbXFOR2QycnZ5RUZjWkE5OXNOaWdQZ043VEFub0FlMFlFdS0zN0ZESlgtRVFEbFZWM3Bkd2xTcHRfQTZKV090TzhBVUwzZVUyejh3UGNZLU56TUpURnpyZXFpdTQ0S0dlM2k5RTFx?oc=5",
+          "source": "GamePro",
+          "pubDate": "Mon, 21 Dec 2026 11:37:44 GMT"
         },
         {
-          "title": "GTA 6, der größte Launch der US-Geschichte nach Umsatz - Foro3D",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaC1zWnF4RUtlUnJNS0hFUTNlQzdaTWYweFA1T0FaUGQwQnJSZlM0YUg3QkszNGZZQWFVRDdvZlY0am9MN21ZYjE0aTFUNU9FTUF0Tm5jdmNQbkFYMm5HTVpuaGxhQ09EN1BuRnVTaXFJeG5VY0gzMndtYnZDbERIdnpGcDhSdnRQSVF1RUlxakdhaFRaQlpkaW5VSzdkUTBUZ1FpYkRxLWg?oc=5",
-          "source": "Foro3D",
-          "pubDate": "Sun, 20 Dec 2026 10:55:16 GMT"
+          "title": "GTA 6 Online: Release, Preis, Crossplay und mehr - Alles, was ihr zum Multiplayer-Modus wissen solltet - Mein-MMO",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xcExkZVFmNndwc09PVUNFbmNuby1Yd21Mb09xUE5fX1M0SVZCNi1Rd09NOVlkcVF1RjBFN3RLMXZRczhiX0ctLXdndTRfdXRQWlc5ZXRoSlF6QlVHUDZN?oc=5",
+          "source": "Mein-MMO",
+          "pubDate": "Mon, 21 Dec 2026 04:22:00 GMT"
         },
         {
-          "title": "GTA 6 markiert den größten Launch der US-Geschichte nach Umsatz - Foro3D",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZkVyLXQ2SUhwT3lzejcwcS1odTBTTzl5d3FQTE1lRng0V0RPX252R2s1cTlyTE1NOEMtTW4zU2Z4eDRWeGFYNTNRdFhuaVZUMklDTUwxU29JMEFHNXo2Rm9TSS11N2ZTcmZXMEcweXJYenRxY3NRS2FZeWFWLVFOX2liRjFBX1d3MEV5NFkwT3JVSTNqYXRlRGJHbDRJY0xFRzExNFRiMXd6bGVUTVFkaA?oc=5",
-          "source": "Foro3D",
-          "pubDate": "Sun, 20 Dec 2026 10:55:16 GMT"
+          "title": "Nach dem Irak wurde auch im Iran der Verkauf und Vertrieb des Spiels GTA VI verboten - Zamin.uz",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTURzYy0teElYVXgtMUVKYkNjdFVlOXh6ZGk0enM0cmFBVFV1ZDRLeDlQX3l0UFJqcU81UjBRYzRMVllPTFlvTW9wbVE3TWtIR290STMwZ0x2NGdWRm5CMnVMaDhvU1dFdG10NFRNTkRjWV9iVmRVa3h4cjEtNVN3dkc2TkRWNVk4Yk5UZ2tnSzhjb0tpZ0ZiaUVaeTdnQjI1ZGNUMEtHWXVwZk82dUQwS1gyMllWeGFWTzJfdG9B?oc=5",
+          "source": "Zamin.uz",
+          "pubDate": "Sun, 20 Dec 2026 19:51:00 GMT"
         },
         {
-          "title": "GTA 6 Kapitel 4 Missables: Unikat-Waffen, Easter Eggs und alles vor Sunset - Pressure Magazine",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZYmh0VlRVOTNGV3ZneWNMdC1Ja19heFp1UldUWWFwa2F0ZzFKR3h0SzBUd1dHVDNWc0tiLVRjWVVlQXIxVVJ3eDdPSnBTZTZHbVowaG5vYTFYTkVzREt6LU1xNXNrTDJUVi1MRk5JSEFqYTVISy1waEJMV3IzSDg?oc=5",
-          "source": "Pressure Magazine",
-          "pubDate": "Sun, 20 Dec 2026 10:23:52 GMT"
+          "title": "GameSir G7 Pro Sondereditionen zu GTA 6, Phantom Blade Zero & mehr - China-Gadgets",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WM1F0RmJBQ2RkTVFiMGR4U05mMGV5VlJzN1NlazFoellhWWp0a3kxdlAwNmJBQlJDVVRnek1ickFkWG9ES09rNDJFYkdzUzN6NHdNbTEyTXdPamUtS1NIaUM4eUVCVGdPSVFMWA?oc=5",
+          "source": "China-Gadgets",
+          "pubDate": "Sun, 20 Dec 2026 12:01:29 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-20T20:49:53.494Z",
+      "updated": "2026-12-21T13:39:08.829Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -1045,7 +1055,11 @@
         },
         {
           "date": "2026-12-20",
-          "count": 5
+          "count": 6
+        },
+        {
+          "date": "2026-12-21",
+          "count": 2
         }
       ]
     }
@@ -1890,10 +1904,19 @@
       "score": 80,
       "coverage": 2,
       "signature": "news+reddit"
+    },
+    {
+      "at": "2026-12-21T13:39:08.826Z",
+      "version": "hype-v1",
+      "score": 62,
+      "coverage": 2,
+      "signature": "news+reddit"
     }
   ],
   "sources": {
-    "topics": "ok"
+    "topics": "degraded"
   },
-  "errors": []
+  "errors": [
+    "hype:creators: HTTP 429 Too Many Requests — https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade"
+  ]
 }
