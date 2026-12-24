@@ -1,31 +1,27 @@
 {
-  "updated": "2026-12-23T22:20:32.940Z",
+  "updated": "2026-12-24T12:52:24.013Z",
   "topics": [
     {
       "key": "retail",
       "label": "Handel & Marken",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (Netto OR Edeka OR supermarket OR retailer OR merchandise OR Kooperation OR Vorbestellung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28Netto+OR+Edeka+OR+supermarket+OR+retailer+OR+merchandise+OR+Kooperation+OR+Vorbestellung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 12,
+      "count7d": 11,
       "count24h": 0,
       "publisherCount": 10,
       "capped": false,
       "series": [
         {
-          "date": "2026-12-17",
-          "count": 0
-        },
-        {
           "date": "2026-12-18",
-          "count": 3
+          "count": 4
         },
         {
           "date": "2026-12-19",
-          "count": 3
+          "count": 2
         },
         {
           "date": "2026-12-20",
-          "count": 1
+          "count": 0
         },
         {
           "date": "2026-12-21",
@@ -37,6 +33,10 @@
         },
         {
           "date": "2026-12-23",
+          "count": 0
+        },
+        {
+          "date": "2026-12-24",
           "count": 0
         }
       ],
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "updated": "2026-12-23T22:20:32.940Z",
+      "updated": "2026-12-24T12:52:24.013Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -272,6 +272,10 @@
         {
           "date": "2026-12-23",
           "count": 0
+        },
+        {
+          "date": "2026-12-24",
+          "count": 0
         }
       ]
     },
@@ -281,17 +285,13 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (PS5 OR Xbox OR OLED OR SSD OR hardware OR bundle) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28PS5+OR+Xbox+OR+OLED+OR+SSD+OR+hardware+OR+bundle%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 100,
-      "count24h": 17,
-      "publisherCount": 33,
+      "count24h": 19,
+      "publisherCount": 35,
       "capped": true,
       "series": [
         {
-          "date": "2026-12-17",
-          "count": 6
-        },
-        {
           "date": "2026-12-18",
-          "count": 12
+          "count": 11
         },
         {
           "date": "2026-12-19",
@@ -299,49 +299,53 @@
         },
         {
           "date": "2026-12-20",
-          "count": 8
+          "count": 6
         },
         {
           "date": "2026-12-21",
-          "count": 29
+          "count": 26
         },
         {
           "date": "2026-12-22",
-          "count": 22
+          "count": 21
         },
         {
           "date": "2026-12-23",
-          "count": 17
+          "count": 14
+        },
+        {
+          "date": "2026-12-24",
+          "count": 11
         }
       ],
       "items": [
         {
-          "title": "Cara Delevingne: 55 Stunden GTA 6 auf der PS5 unterwegs - destroy all fanboys!",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02bFRGNkt0MUd1S2JxeENPc1BLWVJQbUktRXFEczMzZDV6dEJrSjNueFRtbUxnWEdhQmFmYzBOaDZDbHpNeEFTRTlvZkZaVC1MTHRHdDR6NlZsLVRuQWxfaVNFaUVYVVo4Z2JoV29KMEdod2p1Wlg4?oc=5",
-          "source": "destroy all fanboys!",
-          "pubDate": "Wed, 23 Dec 2026 20:53:06 GMT"
-        },
-        {
-          "title": "GTA 6 Update 1.004 ist im Anmarsch: Rollout, Patchnotes und mehr im Liveticker - GamePro",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUWZzenRJRnRzdWMxbFVXZjVwczBFT0xXVU1PU2RvZF9BRjJqTXFpQ29GNXowTThDVWs3WHRrdXdqUXNIY1dTem82VklNeHN5eG5IVzZTajZIRjlYS1lsdjU4WnBfSy1xbENMbl9MM2lJYlhEdllpSUxGOVI0NHo5d2tqMjM?oc=5",
-          "source": "GamePro",
-          "pubDate": "Wed, 23 Dec 2026 20:51:14 GMT"
-        },
-        {
-          "title": "Xbox 2026: Meiste Schlagzeilen trotz kleinster Plattform - destroy all fanboys!",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS3BkMl9SbWRSTWVrdjd1bFlQQkx1WXc5RThQVkF1QjcxSHNsTGM3c0ViUURoNER0cFptQUhwdm16NzJIM0JDLUVyWVZaLVhjN1hJNl8wYnRTZDJLaGY2bHFVRGJkNFNtSkJqQ0tEU3ItZVU3WHRnZFFFc0RiU2t3eWhOQzNBMlpGazEwa0JSdW5qcEJfQ1p3dThn?oc=5",
-          "source": "destroy all fanboys!",
-          "pubDate": "Wed, 23 Dec 2026 18:52:47 GMT"
-        },
-        {
           "title": "PS5 Pro kaufen im Dezember 2026: Ticker zur Verfügbarkeit und Preis der Konsole - GamePro",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbGdOZURNVjJGREtLMGdKbHh5TWRXTEswTl9PTlBFeVQ4NERha002X25ic1lCUjZFbG9NcGp3RmhfTHB4dlVXS1dkWmZYVUd3TVV0X3pZR3gwTGlSdzkzMks4dWxQcmlkZG5vdVhPZ3Buel8zRUJnRlY2NjlYek5GREI1ejJ1SEU?oc=5",
           "source": "GamePro",
-          "pubDate": "Wed, 23 Dec 2026 17:22:25 GMT"
+          "pubDate": "Thu, 24 Dec 2026 10:43:12 GMT"
+        },
+        {
+          "title": "GTA 6: Fast jeder stellt HDR falsch ein - ich zeige euch, wie es richtig geht - GamePro",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TaXlPSE1FZDBmVmhKeVlKaVp1UGJIa1VoRkVpV3JtX3hENWFwZTdHQ0steEtHX2ctQU12cFExUWdFampXSTVieDhkY0NDV0hRSzdwMXBMUVBlTTV5WjBhMEF6YmVBWUplb1NzT3FrM2RvVi10Q204VWFTeVo?oc=5",
+          "source": "GamePro",
+          "pubDate": "Thu, 24 Dec 2026 10:35:35 GMT"
+        },
+        {
+          "title": "YouTuber Morph bringt GTA 6 auf dem Display eines Schwangerschaftstests zum Laufen - news.lavx.hu",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2RqVXZna3U3WkJCMVd0MHJEYjMzWDNOZ000VFc5N2R1MFBsMld2RkhJUE93cFltaVg4SzFCZmpYV19HcE1tcVdSTnAyY2tLd295TTQ0bjlfRGRzTGhqdjBFdE5uUWJsYzMwMVBWYWtSWVFHYlhVUEpPT2lsNGNQTWFlN2pOM24xNVFjcEZjOFI1MzFwUzVNSkdqMWZ4ZnlqUGcwcFFjUnVsUWdRbVJzU1pHSDg?oc=5",
+          "source": "news.lavx.hu",
+          "pubDate": "Thu, 24 Dec 2026 09:32:02 GMT"
+        },
+        {
+          "title": "GTA 6 in Pennsylvania - Mann nach Raub mit Xbox festgenommen - PlayCentral",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51ZnFZVURPOWlwVGpCNGNySjlKOVNnTlBpUXlUWlNiTkJjXzJBcVpOYjFTYmNYVWZWQUg5TWhXUVNBMHdKcUJaTWpqd0lJZVVoclZ6aDNxYUdQVTBzbWp6V2NoNXlvWDVxdHUtS1JYTFh6eWdqOTFz?oc=5",
+          "source": "PlayCentral",
+          "pubDate": "Thu, 24 Dec 2026 09:14:52 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-23T22:20:32.940Z",
+      "updated": "2026-12-24T12:52:24.013Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -546,6 +550,10 @@
         {
           "date": "2026-12-23",
           "count": 17
+        },
+        {
+          "date": "2026-12-24",
+          "count": 11
         }
       ]
     },
@@ -555,17 +563,13 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (YouTube OR Twitch OR TikTok OR streamer OR creator OR viral) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 48,
-      "count24h": 8,
-      "publisherCount": 22,
+      "count24h": 7,
+      "publisherCount": 21,
       "capped": false,
       "series": [
         {
-          "date": "2026-12-17",
-          "count": 7
-        },
-        {
           "date": "2026-12-18",
-          "count": 8
+          "count": 9
         },
         {
           "date": "2026-12-19",
@@ -577,45 +581,49 @@
         },
         {
           "date": "2026-12-21",
-          "count": 8
+          "count": 7
         },
         {
           "date": "2026-12-22",
-          "count": 10
+          "count": 11
         },
         {
           "date": "2026-12-23",
-          "count": 8
+          "count": 7
+        },
+        {
+          "date": "2026-12-24",
+          "count": 3
         }
       ],
       "items": [
+        {
+          "title": "GTA 6: Alligatoren, Waffen, Vice City - Lucia-Darstellerin im neuen Travis-Scott-Video zu Burn This Shit Down - PLAY3.DE",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMXZsMGs2Sk83eHM0SUlKWWdaUGRndlZ5U1hRLWRkdGlQaUR0MjE2X2FUYUpRTTV4eG9xMEhsM3Q2alhfNndIY3IzaVYyNktuOVAyNlRLeFo0RjNfMGVMTUhlUVJXeFpQMjQxT1RKc0wyWDM3LUU1WDJodVlPMjVkT28wakliT1FrZXpqYXJscHhfel9ydkc1SDRNNGM1ZTJaajRKZUNFNXMyRmdrWE82ZU9OcUphZTU5cXRFdWpKWExDNlU5UVBzLVVOSTEzS1VvRktV?oc=5",
+          "source": "PLAY3.DE",
+          "pubDate": "Thu, 24 Dec 2026 09:41:00 GMT"
+        },
+        {
+          "title": "GTA 6 ist ein großartiges Spiel – aber dieses Feature ist eine Zumutung - PC Games.de",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42cUJzSEQ5TC1uXy1lc3ZRQ0xsMGxGRWtGajB4RU1sUGo1eUVCek5qWVhBb2lOV2xHQkVlTzcxd2xHNWZ0bllPd2VURGxsVDFEdlhMZjFEemtWdzNyV3BHdXFsTUk2eF9jd042TXpJbWV0NURSV05N?oc=5",
+          "source": "PC Games.de",
+          "pubDate": "Thu, 24 Dec 2026 09:00:00 GMT"
+        },
+        {
+          "title": "\"Meine Pflanze hält ihn vom GTA 6 zocken ab\": Spieler will nur seine PS5 anschmeißen und merkt dann, dass die Pflanze seiner Freundin sich in seine Konsole frisst - GamePro",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiT0FOQTljanVlQUlDYllMX0t4blVvUUJSVFVEajZ0TVBoTTdCRkdqS0MzS05ESFRxSk5xLVRKMkFHeGJEbUNVdV9lQzJaSjlKMnJNdHhnb1NQUk1SMUZralF3bUZsdE9yZ1VlekxQTjlKUzY5TUZRWW81Q1o?oc=5",
+          "source": "GamePro",
+          "pubDate": "Thu, 24 Dec 2026 07:04:00 GMT"
+        },
         {
           "title": "Travis Scott’s ‘Burn This S— Down’ Lyrics & Meaning Explained as ‘GTA VI’ Music Video Drops - IMDb",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtV3FYZUxKMWF6cUt3dmxhSV9ZeDNqWUlINEhnRnNONFk1QW5iT0Itb3RfUXhvMUFKOVI0QmdIcTAyLWVScEs0U04zYW9PSGdFSnd4WEc2QU5UNGRzRUdURnJsbDhpWXRrdWc?oc=5",
           "source": "IMDb",
           "pubDate": "Wed, 23 Dec 2026 22:15:41 GMT"
-        },
-        {
-          "title": "Beste Grafik 2026: Digital Foundry kürt die schönsten Spiele des Jahres - und setzt GTA 6 auf den Thron - PLAY3.DE",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV2hhVUJiai0wN1F2Y1lNWkZCVTdhOThudlRyYWdxU3ZZVXJuSzNtQkF2NmdaXzdOYjlKSm8wOENReHlscHBZaEJLX2JaMm9RV21Wc3dQREhtMV92QXFERlBzeVVOZHRXQmlUNHA0elkzNTkwYmlISHNOM01pQnkzNTRHd3FkNVlsRVM4dXZLdVhPSlJEcDllN0VmZDBsUzVWOHJyMlZRVThGTnltSjZqUVhINGlWN0ZuaU1QTlJwOENmNW5Sb2Z4RkthT196WG1R?oc=5",
-          "source": "PLAY3.DE",
-          "pubDate": "Wed, 23 Dec 2026 16:17:00 GMT"
-        },
-        {
-          "title": "GTA 6 Singleplayer-DLC: Alle Hinweise & Theorien! - GameStar",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUTVQTDh0WV92a21PR2puTFJBMV9CNk5XSWJraUd3QlRzMDlmZFB6QXRPTVB6RjdzeUpaQWFrbGZwYm8zM2tTMUxPazVSYTdaRm9sbUlJWGZjSVpKVzRldzhFUzlNVmFHeTk3QnVzWmtzVGRGdVQ5QmpOOFdhc1ROQUprX3l2QjRMeTBxTkZrclhGdw?oc=5",
-          "source": "GameStar",
-          "pubDate": "Wed, 23 Dec 2026 16:00:00 GMT"
-        },
-        {
-          "title": "GTA 6: „Wie haben die das bloß hinbekommen?!“ - Branchen-Veteran Peter Molyneux schwärmt - PLAY3.DE",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTU1KTm9oc3hVYTA4WkRzME5CcEpZVnJIRkZTbDJqSUgxQkFMaDJQeTRaREo0VmF5Qll4ZzBpYVYwNFRtekdNRGJkLXkySGRpMmhVVTJiQV9DdEhMN3BERFBiemx2RHE2YkozbjJySk04cXk2WnpvUzhJVWlwLXRsS20xeVBIN20xTWdJMTZ6UGhqalNpR1F2VUVpeTdwTVVGdHFrdU1yc0Z4X21SVk0zQnlQbmYtYTQ?oc=5",
-          "source": "PLAY3.DE",
-          "pubDate": "Wed, 23 Dec 2026 15:26:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-23T22:20:32.940Z",
+      "updated": "2026-12-24T12:52:24.013Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -820,6 +828,10 @@
         {
           "date": "2026-12-23",
           "count": 8
+        },
+        {
+          "date": "2026-12-24",
+          "count": 3
         }
       ]
     },
@@ -828,15 +840,11 @@
       "label": "Release & Download",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (preload OR download OR launch OR edition OR Speicherplatz OR Veröffentlichung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28preload+OR+download+OR+launch+OR+edition+OR+Speicherplatz+OR+Ver%C3%B6ffentlichung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 40,
-      "count24h": 1,
+      "count7d": 39,
+      "count24h": 4,
       "publisherCount": 30,
       "capped": false,
       "series": [
-        {
-          "date": "2026-12-17",
-          "count": 5
-        },
         {
           "date": "2026-12-18",
           "count": 11
@@ -847,19 +855,23 @@
         },
         {
           "date": "2026-12-20",
-          "count": 8
+          "count": 7
         },
         {
           "date": "2026-12-21",
-          "count": 11
+          "count": 9
         },
         {
           "date": "2026-12-22",
-          "count": 3
+          "count": 4
         },
         {
           "date": "2026-12-23",
-          "count": 1
+          "count": 2
+        },
+        {
+          "date": "2026-12-24",
+          "count": 2
         }
       ],
       "items": [
@@ -867,29 +879,29 @@
           "title": "PS5 günstig kaufen im Dezember 2026: Ticker zu Preis und Verfügbarkeit von Disc/Digital Edition - GamePro",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VdWthR0xEbXFOR2QycnZ5RUZjWkE5OXNOaWdQZ043VEFub0FlMFlFdS0zN0ZESlgtRVFEbFZWM3Bkd2xTcHRfQTZKV090TzhBVUwzZVUyejh3UGNZLU56TUpURnpyZXFpdTQ0S0dlM2k5RTFx?oc=5",
           "source": "GamePro",
-          "pubDate": "Wed, 23 Dec 2026 17:12:19 GMT"
+          "pubDate": "Thu, 24 Dec 2026 07:19:15 GMT"
         },
         {
-          "title": "GTA 6 für PC: Release, Systemanforderungen und der aktuelle Stand - 4P.de",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVzByZFIta2RobTIyUzRMOFdYRFRyaFBXNGdQUUpXa3BuRDY5SFJ6QnQySVptdDM1RGFkOHhCV3RPR0RpOV9kZTROZldxLUR0TXFnb1hwd3BHN2QzbHJVWlIzLXcyYzI5NU1oSHVKdngtaTZZOE03d0g0Mnc3V0Y1dTZoS2hYVU9sbE5TTDhDZFREaTEwbmZKU05sOHZ3bEFKRHdaZDNRdnV0QnloWkE?oc=5",
-          "source": "4P.de",
-          "pubDate": "Tue, 22 Dec 2026 19:01:33 GMT"
+          "title": "Volvy's Adventure: Reslimed fordert GTA 6 heraus - destroy all fanboys!",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NdjAzcXFDX3dTYWUwN2NKYmNmajd6V0V0TF9Gdm5waHpYUWFKVDl0bWswREIzem1CREtHd3cxUVBwUW5CUW1YXzR3LTZmNWdiTjBfaEVxc29QRm83Z1JhMGhEMXRpaVE4OUF1d0ZhbHdZQ04wOFVhU2VkTGZjQQ?oc=5",
+          "source": "destroy all fanboys!",
+          "pubDate": "Thu, 24 Dec 2026 04:48:19 GMT"
         },
         {
-          "title": "Festnahmen wegen GTA 6! Gamer verlieren den Verstand - Techbook",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMlFlVTVZS255c05RSHgyRzVmMGlIVms3ZV9NSjRKQTAybUR6T21RaTJSTHhNazhic2hMbVpRUDZmSWpWcFNWYzhkRVo4WEF5ZjBzSGV4UXFqazMxVFdIUE94UTBrQWhPaThxMGFaUkdEdG1FYWlycDktN0V5bDZhaTBWMmxvbmxlaEVwVnBqZDUtaTd6UUNjUlNUNkdMTHFDUVR3RXR6a1VWTzU0UXpNak11alBqdFFnbUgxLTVSZGtKVFRwTjl4Um5JOEpYVkt0?oc=5",
-          "source": "Techbook",
-          "pubDate": "Tue, 22 Dec 2026 13:44:31 GMT"
+          "title": "Travis Scott und GTA-VI-Darstellerin Manni L. Perez im Musikvideo zu \"Burn This Shit Down\" in Miami jetzt - KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUJtZWc2LXFIeWRlREM1WWx5aTMtMndvdnNLZjI3bUdKZXdrdldfSTdCZzd2X0l5VXV4NEF4SF8xR0lMakFhYmtlSFZQek1rZlc4UVNyQUpfMFRmcVFUb1gwUHg2ME9UMjRUVXlDZDlmWTZnbFdZc2s0RU9yOG9FNDVST1B1Y2RIS1FJOWl5NVBGN2NrV25aR2R6aWpSRTJDM3AwcEZxNXdvTjJISjBvXzY2WF9Jbk0?oc=5",
+          "source": "KarloBag.eu",
+          "pubDate": "Wed, 23 Dec 2026 23:24:14 GMT"
         },
         {
-          "title": "Grand Theft Auto VI : 55 Prozent Spielzeit – Call of Duty leidet weiter - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXhVSmo3cmdiMlRRelhhSUg3aHBmRjcxWXpRMWlJX2ExaE1Yc1VtU2VaM2JTeWxCNGhrLTVCSWFjVkZuVmdjYTVIUFdBcEljMDh1WGQ5MF9IdHdhVWliR0FvcnN6blNRay1ocHI3RXRLNHU1eWxXN2poWDRMd0pRaU9WWXdrOUJ4eGlybGthdDFpeUZ0b0lQek1iRmVQa3pGaWc?oc=5",
-          "source": "XboxDynasty",
-          "pubDate": "Tue, 22 Dec 2026 08:00:00 GMT"
+          "title": "„Das ist meine Freundin“ – GTA-6-Spieler bedrohen Schauspieler, weil er im Spiel respektlos mit Lucia umgeht - Eurogamer.de",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MTW9fbnpoNWk0V2dUTkZsTUdEOFlWbW01Nk5lcmRselh4T29ROHVjc25NS3ZBWjktM2twQV8zOTI3T1c4NG5hYjdFazhJM0ZJc185Tk9LeXg0bkk2WElmZXZvYnFCekVDa2poMHFNZ1F0bzRUTm93S3F6cVU?oc=5",
+          "source": "Eurogamer.de",
+          "pubDate": "Wed, 23 Dec 2026 13:24:10 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-23T22:20:32.940Z",
+      "updated": "2026-12-24T12:52:24.013Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -1089,11 +1101,15 @@
         },
         {
           "date": "2026-12-22",
-          "count": 3
+          "count": 4
         },
         {
           "date": "2026-12-23",
-          "count": 1
+          "count": 2
+        },
+        {
+          "date": "2026-12-24",
+          "count": 2
         }
       ]
     }
@@ -1980,6 +1996,13 @@
       "score": 71,
       "coverage": 2,
       "signature": "news+reddit"
+    },
+    {
+      "at": "2026-12-24T12:52:24.003Z",
+      "version": "hype-v1",
+      "score": 58,
+      "coverage": 1,
+      "signature": "news"
     }
   ],
   "sources": {
