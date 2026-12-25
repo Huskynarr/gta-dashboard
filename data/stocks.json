@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:43:16.288Z",
+  "updated": "2026-12-25T22:14:39.963Z",
   "source": "Yahoo Finance chart API",
   "series": {
     "7974": {
@@ -37316,6 +37316,65 @@
     },
     {
       "ts": "2026-12-25T12:43:21.918Z",
+      "date": "2026-12-25",
+      "slot": "evening",
+      "prices": {
+        "7974": {
+          "price": 9452,
+          "changePct": 1.31
+        },
+        "TTWO": {
+          "price": 211.25,
+          "changePct": -0.02
+        },
+        "RBLX": {
+          "price": 77.61,
+          "changePct": 1.12
+        },
+        "CDR": {
+          "price": 308.9,
+          "changePct": 0.82
+        },
+        "UBI": {
+          "price": 4.621,
+          "changePct": 5.77
+        },
+        "SONY": {
+          "price": 26.56,
+          "changePct": 0.68
+        },
+        "MSFT": {
+          "price": 466.63,
+          "changePct": 1.4
+        },
+        "NVDA": {
+          "price": 141.83,
+          "changePct": 0.72
+        },
+        "UBER": {
+          "price": 61.67,
+          "changePct": 0.74
+        },
+        "DASH": {
+          "price": 177.34,
+          "changePct": 1.6
+        },
+        "DHER": {
+          "price": 39.33,
+          "changePct": 1.37
+        },
+        "GME": {
+          "price": 22.22,
+          "changePct": 3.83
+        },
+        "AMZN": {
+          "price": 274.21,
+          "changePct": 0.36
+        }
+      }
+    },
+    {
+      "ts": "2026-12-25T22:14:46.105Z",
       "date": "2026-12-25",
       "slot": "evening",
       "prices": {
