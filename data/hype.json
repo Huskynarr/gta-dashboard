@@ -1,23 +1,19 @@
 {
-  "updated": "2026-12-27T21:37:27.876Z",
+  "updated": "2026-12-28T14:56:18.214Z",
   "topics": [
     {
       "key": "retail",
       "label": "Handel & Marken",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (Netto OR Edeka OR supermarket OR retailer OR merchandise OR Kooperation OR Vorbestellung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28Netto+OR+Edeka+OR+supermarket+OR+retailer+OR+merchandise+OR+Kooperation+OR+Vorbestellung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 11,
+      "count7d": 8,
       "count24h": 0,
-      "publisherCount": 10,
+      "publisherCount": 8,
       "capped": false,
       "series": [
         {
-          "date": "2026-12-21",
-          "count": 3
-        },
-        {
           "date": "2026-12-22",
-          "count": 3
+          "count": 2
         },
         {
           "date": "2026-12-23",
@@ -37,6 +33,10 @@
         },
         {
           "date": "2026-12-27",
+          "count": 0
+        },
+        {
+          "date": "2026-12-28",
           "count": 0
         }
       ],
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "updated": "2026-12-27T21:37:27.876Z",
+      "updated": "2026-12-28T14:56:18.214Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -288,6 +288,10 @@
         {
           "date": "2026-12-27",
           "count": 0
+        },
+        {
+          "date": "2026-12-28",
+          "count": 0
         }
       ]
     },
@@ -296,26 +300,22 @@
       "label": "Hardware & Setup",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (PS5 OR Xbox OR OLED OR SSD OR hardware OR bundle) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28PS5+OR+Xbox+OR+OLED+OR+SSD+OR+hardware+OR+bundle%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 95,
-      "count24h": 7,
-      "publisherCount": 32,
+      "count7d": 80,
+      "count24h": 12,
+      "publisherCount": 30,
       "capped": false,
       "series": [
         {
-          "date": "2026-12-21",
-          "count": 27
-        },
-        {
           "date": "2026-12-22",
-          "count": 16
+          "count": 15
         },
         {
           "date": "2026-12-23",
-          "count": 17
+          "count": 16
         },
         {
           "date": "2026-12-24",
-          "count": 13
+          "count": 12
         },
         {
           "date": "2026-12-25",
@@ -327,37 +327,41 @@
         },
         {
           "date": "2026-12-27",
+          "count": 8
+        },
+        {
+          "date": "2026-12-28",
           "count": 7
         }
       ],
       "items": [
         {
-          "title": "Die GeForce RTX 5070 Ti liefert in GTA VI mit dem neuen Tequila v0.7.2 Renderer bis zu 60 FPS. - GameGPU",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXY5ZTR3MlN4VzJWclVuVzl3NFRIQ1RiNW80WDVoQ3Q1R0RtV0V5RHdXdDNIaFppM0FITTZRR25WLWx3M2w1d1ZSYzZpcGl4SFdldnMwQ3pObFliWnBhbEVFWmZXWUttelBjYWdfVm55ZnBWQjdsRGdDaENleFpfYlBSSVlGYUdaOHhGTlJtWjZxUXR6eGNJemNOb3FTVjEzMkREZldxMmthcUtyX0s1dzhtM1F3NEhSTzlSNlNVNGtEdw?oc=5",
-          "source": "GameGPU",
-          "pubDate": "Sun, 27 Dec 2026 21:13:22 GMT"
+          "title": "Gaming : Xbox Series P schafft eine Stunde GTA VI - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTlI5Znl0cFFfM2dlM3hNdkowbHRjS3JnZFpTSmkySkxfY1gwMWF2VnpncnF1NGhKMEdTUVgxTDZYcjB3a3R6aFQzeEoyX3ZCcXBfNDhnRjhpVnJTOUFFcGlibjd0RURfNzh5M282Nl9OSU82TjhSN1dBeFdnQXNsTkhpQk9VM1E?oc=5",
+          "source": "XboxDynasty",
+          "pubDate": "Mon, 28 Dec 2026 10:45:00 GMT"
+        },
+        {
+          "title": "GTA 6 Verkaufszahlen – Fast 62 Millionen laut Alinea - PlayCentral",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVk1ReUxnT2xsUDZ4QjZOMnpzRi1vc2dlT0VyU0tfUUM4dnlPa1YzWUltTm95ZW9MbXZyMHZndGpfNHpIdFkxMXpDdk1vZHV2cG5RTmhKSmVOMEY0blYyekJPU3RxT3JtX0hlVllTZnM4bUlIR3dnZU9FWTdaWlEtZVJZaw?oc=5",
+          "source": "PlayCentral",
+          "pubDate": "Mon, 28 Dec 2026 10:44:03 GMT"
         },
         {
           "title": "PS5 Pro kaufen im Dezember 2026: Ticker zur Verfügbarkeit und Preis der Konsole - GamePro",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbGdOZURNVjJGREtLMGdKbHh5TWRXTEswTl9PTlBFeVQ4NERha002X25ic1lCUjZFbG9NcGp3RmhfTHB4dlVXS1dkWmZYVUd3TVV0X3pZR3gwTGlSdzkzMks4dWxQcmlkZG5vdVhPZ3Buel8zRUJnRlY2NjlYek5GREI1ejJ1SEU?oc=5",
           "source": "GamePro",
-          "pubDate": "Sun, 27 Dec 2026 20:43:50 GMT"
+          "pubDate": "Mon, 28 Dec 2026 10:08:45 GMT"
         },
         {
-          "title": "Budget Radeon RX Eine 6500 XT mit 4 GB Arbeitsspeicher konnte GTA VI trotz Abstürzen ausführen. - GameGPU",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXpiSEdLcE9PbEdIbERISEppR25qTlZxZGlqcFVuRFVuV0h0R044bE5pRTNVeTlkRVF5bzdaT3FmX29xLTZMbUZKRGVhVHh6MHZWcXEyUDh2eDlERTE4SF9qZTVNWk8zQUhIUkNuTWlwWXllY0N6QTRhbU9DZW5Wc3p4VGl5MlROTUFRbFNuTW90b2tEZlROUElEWHJNMk4yZHN4eUR5R3ViTFc3WWRSQUtyMmZzRGJB?oc=5",
-          "source": "GameGPU",
-          "pubDate": "Sun, 27 Dec 2026 20:09:20 GMT"
-        },
-        {
-          "title": "Modder verkleinert die Xbox Series S zu einem handlichen Gerät für die Manteltasche, auf dem GTA VI läuft - news.lavx.hu",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZmZKNTJhQ3FwdGpVbFZSVHRLTHEwX3JMR3B1N3l5Z0RtT0hTNy1feEo3UHA2SmFHUy05OXRWUVdGLUV5djdodjd2V25QOVQ4RzFENzBSUVlkLXpLLVZUckZrS3lFYklPcFZhNm8zRGJicmxPLVZOYmZPX2FxU1UyMkFlb05UR1lEZTlBSDV3Smx4TFBkNFZwcU1KMV9hQm1vakotdHpwRVFsdzZHOHNHTV8ya1NyZnlSZzU5VEZjUGppTUpzZUp1U0lXZTU5UkhYaVE?oc=5",
-          "source": "news.lavx.hu",
-          "pubDate": "Sun, 27 Dec 2026 17:48:49 GMT"
+          "title": "GTA 6 auf Schwangerschaftstest gespielt: YouTuber zeigt, wie der irre Umbau funktioniert - Netzwelt",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEgySmlqS1ZPaUpNTjVPSEtfUVcwTG9sZ2J0SkY5WUZBNV9TNzVubWpCdVg3d19DSzBrR2kxTzJpY3VkQjdpNEJ4N1RmTGNrZnNreGV5RjdLdWlSc0ZubjRFYTFjVXZZdEpEa1RMMHIyZGNqVU9SVm90RWZ4b0NCdXZUTDZjbFVGa1RrV0xfWnZ3WndKbVhXZUNfbV9Pclo4YkFjSHE1Ym5fcmJNOGRSbmhUX0FSZw?oc=5",
+          "source": "Netzwelt",
+          "pubDate": "Mon, 28 Dec 2026 09:30:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-27T21:37:27.876Z",
+      "updated": "2026-12-28T14:56:18.214Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -577,6 +581,10 @@
         },
         {
           "date": "2026-12-27",
+          "count": 8
+        },
+        {
+          "date": "2026-12-28",
           "count": 7
         }
       ]
@@ -587,67 +595,67 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (YouTube OR Twitch OR TikTok OR streamer OR creator OR viral) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 51,
-      "count24h": 6,
-      "publisherCount": 15,
+      "count24h": 8,
+      "publisherCount": 17,
       "capped": false,
       "series": [
         {
-          "date": "2026-12-21",
-          "count": 13
-        },
-        {
           "date": "2026-12-22",
-          "count": 9
+          "count": 8
         },
         {
           "date": "2026-12-23",
-          "count": 13
+          "count": 14
         },
         {
           "date": "2026-12-24",
-          "count": 6
+          "count": 5
         },
         {
           "date": "2026-12-25",
-          "count": 2
+          "count": 3
         },
         {
           "date": "2026-12-26",
-          "count": 2
+          "count": 3
         },
         {
           "date": "2026-12-27",
-          "count": 6
+          "count": 7
+        },
+        {
+          "date": "2026-12-28",
+          "count": 7
         }
       ],
       "items": [
         {
-          "title": "GTA 6 - Take Two meldet SixM als Marke für Server und Creator Tools an - PlayCentral",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQmJNQk1WWVhOczIzQjhxNnJPQzVpSjFFY195cDlTLWQwdmVYZHc2bHpTV1RFdWVBNlFKSEdONzJ5T0h3MkI1QnlJYjN4SHNDcDh5ZUpoaDBuVkFKcEF5TE1uYlJ0d1Q3bEc1ck15dTJRVXlwTkVkU2k1Z3k3enQ4dg?oc=5",
-          "source": "PlayCentral",
-          "pubDate": "Sun, 27 Dec 2026 17:12:14 GMT"
+          "title": "Ärzte-Aufstand gegen Rockstar: Muss GTA 6 jetzt entschärft werden? - WinFuture",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BbHNtb1pNUmQzNjkxY015T3VUQWxMNVlKdE85RVpBX0hVRjRTdHFIOWNwWGliV3ZldHR2SGs1NF9xMWlMVUE5WTFVNTIwZw?oc=5",
+          "source": "WinFuture",
+          "pubDate": "Mon, 28 Dec 2026 11:32:00 GMT"
         },
         {
-          "title": "GTA 6: Gold bei der Thrillbillys Airtime-Herausforderung zu holen ist leichter als ihr denkt: Es geht nämlich gar nicht um Zeit in der Luft - GameStar",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQUxmdWxtREJ6clp5T2thdXNLV3p6NnZHVWQyMnlKSjFzem5VM1QwaEk0OWxNVWQ4aThIVFhiQkNjOTlpdEJWNkpFUjRyU29QcFNEY20yZGZPNHVVU0l3U0RPVzdWbVNqeGI3OEx0cWxnUGExck1MTGl2MWNpUTZkdnFoZmJtSThCUjNNUDdyeldTcEROM1lrOHpSZ3ZRRi1LN2R5cXM3Q3ZMb0plOW56X2RnaXdMdw?oc=5",
-          "source": "GameStar",
-          "pubDate": "Sun, 27 Dec 2026 14:00:00 GMT"
+          "title": "Gaming : Xbox Series P schafft eine Stunde GTA VI - XboxDynasty",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTlI5Znl0cFFfM2dlM3hNdkowbHRjS3JnZFpTSmkySkxfY1gwMWF2VnpncnF1NGhKMEdTUVgxTDZYcjB3a3R6aFQzeEoyX3ZCcXBfNDhnRjhpVnJTOUFFcGlibjd0RURfNzh5M282Nl9OSU82TjhSN1dBeFdnQXNsTkhpQk9VM1E?oc=5",
+          "source": "XboxDynasty",
+          "pubDate": "Mon, 28 Dec 2026 10:45:00 GMT"
         },
         {
-          "title": "Topliste 2026: Welche Spiele uns außer GTA 6 noch begeistert haben - Steady",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83ZFJhWGt3UjVjbmZnQzhDQXB4dEFUTEpVajZWLTdaTDBOTnlJblBnanBoVzl6azB2eWlwR0lOVDBKdTdCWGVJQjl0OFIyM253ZjFKYnF3bUhMdEROVkZRbENuVnNqOTBBM1RzT2hlY2tqY3NTRUVxU3EwekM?oc=5",
-          "source": "Steady",
-          "pubDate": "Sun, 27 Dec 2026 13:41:46 GMT"
+          "title": "GTA 6: „Das ist kein Spiel“ – Ärzteverband kritisiert Darstellung von Gewalt gegen Klinikpersonal - PLAY3.DE",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbnR4X253ZHFsNFpZT1h5VEt0MXpIa1ppSFE2dmNtQ1RnNUtIY0lJNWQ0N25sWUc4TTRGVFJSZEVqMmRRakR4VkdrdW9BSmtjdVZvU1ZhTGFmVV82eVBfbVdmLVFudXJiNHBhTVlBbGRTUFVHOHNjcVpIdElsWDFuSDFpLUhQNHNNRVVWQVJuVUI1SkM3Z1BTSENDZ3VMemhpZVBEelNiaW50eUNsanFDVjNjY2xTVjIyN3M3SjRTNnl0YWRi?oc=5",
+          "source": "PLAY3.DE",
+          "pubDate": "Mon, 28 Dec 2026 10:42:00 GMT"
         },
         {
-          "title": "Warum Take-Two SixM anmeldet und was das für GTA 6 heißen könnte - PC Games.de",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUEFSSHNLQ1IxQUI5Q3Vad2RSSEpDRnhSSHhYejNlV2JkWHZyME8xMW1GVHg1WHViZVVEeUtYQlpzWGdJdG9rQlAyV05KVENWeTlaWC05LXZZTE9GdUxwSVdjbDZIeDItZ0p2amttYXMzNGs3MVlsV1FRa2REWW1WdklndndOY0NTdVNBeXFiUHJ3UQ?oc=5",
+          "title": "YouTube: Neues Wrapped zeigt euch, wie viele Fake News ihr konsumiert habt - PC Games.de",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZFh1MTRFSlVRRGNLb29qY2o2cnJfN2tHM2ZHNkVwOGtxT01JZW5ldmdjalJoM08zRFVFWXNjS194eW1UUG44TC1maGFPU3F0Y0gyMXlJcjAxUVRUUzVfRFJlaHRDb0lMbFRZTUttWEVHek03WGpiX1pLbDdJQlhLWHdTbw?oc=5",
           "source": "PC Games.de",
-          "pubDate": "Sun, 27 Dec 2026 11:30:00 GMT"
+          "pubDate": "Mon, 28 Dec 2026 10:00:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-27T21:37:27.876Z",
+      "updated": "2026-12-28T14:56:18.214Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -851,7 +859,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 13
+          "count": 14
         },
         {
           "date": "2026-12-24",
@@ -863,11 +871,15 @@
         },
         {
           "date": "2026-12-26",
-          "count": 2
+          "count": 3
         },
         {
           "date": "2026-12-27",
-          "count": 6
+          "count": 7
+        },
+        {
+          "date": "2026-12-28",
+          "count": 7
         }
       ]
     },
@@ -876,26 +888,22 @@
       "label": "Release & Download",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (preload OR download OR launch OR edition OR Speicherplatz OR Veröffentlichung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28preload+OR+download+OR+launch+OR+edition+OR+Speicherplatz+OR+Ver%C3%B6ffentlichung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 40,
-      "count24h": 4,
-      "publisherCount": 27,
+      "count7d": 42,
+      "count24h": 7,
+      "publisherCount": 30,
       "capped": false,
       "series": [
         {
-          "date": "2026-12-21",
-          "count": 12
-        },
-        {
           "date": "2026-12-22",
-          "count": 7
+          "count": 8
         },
         {
           "date": "2026-12-23",
-          "count": 7
+          "count": 9
         },
         {
           "date": "2026-12-24",
-          "count": 5
+          "count": 4
         },
         {
           "date": "2026-12-25",
@@ -907,37 +915,41 @@
         },
         {
           "date": "2026-12-27",
-          "count": 4
+          "count": 7
+        },
+        {
+          "date": "2026-12-28",
+          "count": 3
         }
       ],
       "items": [
         {
-          "title": "Grand Theft Auto 6: Tomás-Baby-Mod und Missionsguide - games.gg",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUzZTOHFCc3pjbGsxd280cnhESG9uUlBKM0F5MGU2MjZ6TTBZWGhBWU85RmpxSy1kd2FaMFllTmZqRHpMT3Fla2Q0ZFBHdDNjYTJsa2pnSy1hcVVoRkVIMUkzWnByLXBXY09iYVVrYjVFVXZzUDZHeFMxeGRQUXlRNklLWDNra0hHUGp3YnZGZjhrbTRSMHdBMmtjdDhGYlllZFNXc2tjcw?oc=5",
-          "source": "games.gg",
-          "pubDate": "Sun, 27 Dec 2026 15:27:13 GMT"
+          "title": "GTA 6 sorgt für Rekordwerte im Netz: Fast zwei Milliarden Gigabyte in 10 Tagen - techrush",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa19IV0R4OUVfc1pGbF9EOUUyRFpQNUk2TmVTdk40Vmd3RlkzWWY0aGVKaHVJdS10Y0lPV19EZlVoQ1FqYVNpT201Z0ZlSjRHOXFWb3FkT0R1SjBVTGc2VkZBODdvSDdYTVBkWXBReV9SSUpnNlMtTHBuN21aOHlYZ1RPRkR3ZFdzaENISmJaTDlrNkVxN1pmNm50WFlYaUQx?oc=5",
+          "source": "techrush",
+          "pubDate": "Mon, 28 Dec 2026 12:03:39 GMT"
         },
         {
-          "title": "Grand Theft Auto 6: SixM-Markenanmeldung und eigene Server - games.gg",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdjRocVhqbGx4SzY5ak1EYmJEQjl2Wm5fV3NRYjZ3TnlVQlNtQUstQ09GYW9fLWVZb0s2RF94d1d1X3dDUGZjVEtYbFBGUmlwWnp5NTBMck5QdVVUdE0wSW85WjZXU0RjbW1QcWpLYW03RVFzVXlONy12ZnlTd1pEc2prUEV4MkJzdVFpN3BJN2duamFtOFBYOHlELUJoWUdlS203eFhyOE4?oc=5",
-          "source": "games.gg",
-          "pubDate": "Sun, 27 Dec 2026 13:57:25 GMT"
-        },
-        {
-          "title": "[Analyse] GTA 6: Der Buggy stiehlt der Cheetah in der Ultimate Edition die Show - jeu.video",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UNUJkdGdRcmlPYTRZUW5BTXhDRmI4T18xUmt6Z0JnczhoRTFlM2JxenlPTTBrX1l5Q1B3aTk2ZHdBalFxbzFOTGlQMUpZTWpkLXNnbmthUTVJM1M4cTZRZkc0aDVDVkM1a1JWQVRjYl93NmpmbXpEWnR0bE5RUQ?oc=5",
-          "source": "jeu.video",
-          "pubDate": "Sun, 27 Dec 2026 12:00:06 GMT"
-        },
-        {
-          "title": "GTA 6: Großer Kritikpunkt bald endlich behoben? Rockstar bereitet offenbar Lösung vor - - PLAY3.DE",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRmJHMEVKTVNLTFMzZlBTY2V4cE9JRFZRdV9CNkthTmprYk1KOTdLQ2E5azRHNVd3YS1XbzFzNGJZZUw3OXhCckZmcDZrX3o2OU5fX21mTFc4SGVXTDhjdTg2SmdON0hTMWtDaEo3eTBIblFySFpTMHl3bFB2dHQ5bjduRHRuVmNzUXhTOENPZXNRNDB0UXRIQzZ6WW9CRHkxQ0g0cmJkeG1fcVRnLW9KOHlfbVJhbTl1Z3c?oc=5",
+          "title": "GTA 6: „Das ist kein Spiel“ – Ärzteverband kritisiert Darstellung von Gewalt gegen Klinikpersonal - PLAY3.DE",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbnR4X253ZHFsNFpZT1h5VEt0MXpIa1ppSFE2dmNtQ1RnNUtIY0lJNWQ0N25sWUc4TTRGVFJSZEVqMmRRakR4VkdrdW9BSmtjdVZvU1ZhTGFmVV82eVBfbVdmLVFudXJiNHBhTVlBbGRTUFVHOHNjcVpIdElsWDFuSDFpLUhQNHNNRVVWQVJuVUI1SkM3Z1BTSENDZ3VMemhpZVBEelNiaW50eUNsanFDVjNjY2xTVjIyN3M3SjRTNnl0YWRi?oc=5",
           "source": "PLAY3.DE",
-          "pubDate": "Sun, 27 Dec 2026 10:31:00 GMT"
+          "pubDate": "Mon, 28 Dec 2026 10:42:00 GMT"
+        },
+        {
+          "title": "Rockstar Games: Start von GTA 6 führt zu fast zwei Exabyte an Downloadverkehr - Golem.de",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTWNDWVN0aEgxbnNGVEVhOWpXV2ZQcmJ0QWY0R0xWS2NKcUQtVDZWcDFUTk50ZUJQNmExYkNHNnhnV01waXRfZzlQMi1fNUh5RFh4Y3I4RGtIWlhPckpleC1OVUZJaXdSR28xNk9NMFdNQjZSTDI0UGZpRUVkbk50RWZkazMzSVFuYTVoUTExY3dJQktxcjlGdGYxcTJyMXZNZ1lnV0F1dTUwREtIeHB0TnFOVTRsbEhkbV9jcg?oc=5",
+          "source": "Golem.de",
+          "pubDate": "Mon, 28 Dec 2026 09:57:02 GMT"
+        },
+        {
+          "title": "Der aktualisierte Suspect 3.0.0 Launcher macht aus der von Fans erstellten GTA VI-Portierung eine vollwertige PC-Version. - GameGPU",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPcTJKaDJDdDJDX3dkeGt4YzF5QXp3MVpMTVl2TkFnX2pxbldoaWRaRElkdDlnb2NOLWlWQmM2TVRIMUViTk03SERaNm81V3NYZ1JXSDJBU3kxVGZId0Fhdnh1dll2MGlFWFhLclBmVVYtN0hmS0xocFBvWFRoVmNOcjRSaFNESkZxcTVHaEN5cjRobE12Rk9RVEhlaU9JN0xBVk1hWFFwYlBldmUyREI0aElDWF9RaEdqNU9pN1g0QlJhaklvYTNHc2s0UEVicHF3NzdQR2FhVmp0NXRuczIxTzFMMV9uLXZBWHZ0dWVOclZXaWNhV0dlQzVCRWxVNll3dHZtQU9PSzdKZVp3LUMydkFkTmUtNi1YazJiY1VvOXcyZw?oc=5",
+          "source": "GameGPU",
+          "pubDate": "Sun, 27 Dec 2026 18:32:20 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-27T21:37:27.876Z",
+      "updated": "2026-12-28T14:56:18.214Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -1141,7 +1153,7 @@
         },
         {
           "date": "2026-12-23",
-          "count": 8
+          "count": 9
         },
         {
           "date": "2026-12-24",
@@ -1157,7 +1169,11 @@
         },
         {
           "date": "2026-12-27",
-          "count": 4
+          "count": 7
+        },
+        {
+          "date": "2026-12-28",
+          "count": 3
         }
       ]
     }
@@ -2098,6 +2114,13 @@
       "at": "2026-12-27T21:37:27.872Z",
       "version": "hype-v1",
       "score": 52,
+      "coverage": 1,
+      "signature": "news"
+    },
+    {
+      "at": "2026-12-28T14:56:18.205Z",
+      "version": "hype-v1",
+      "score": 63,
       "coverage": 1,
       "signature": "news"
     }
