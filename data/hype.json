@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:04:35.294Z",
+  "updated": "2026-12-29T22:53:56.279Z",
   "topics": [
     {
       "key": "retail",
@@ -7,8 +7,8 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (Netto OR Edeka OR supermarket OR retailer OR merchandise OR Kooperation OR Vorbestellung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28Netto+OR+Edeka+OR+supermarket+OR+retailer+OR+merchandise+OR+Kooperation+OR+Vorbestellung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 7,
-      "count24h": 1,
-      "publisherCount": 7,
+      "count24h": 2,
+      "publisherCount": 6,
       "capped": false,
       "series": [
         {
@@ -37,10 +37,16 @@
         },
         {
           "date": "2026-12-29",
-          "count": 1
+          "count": 2
         }
       ],
       "items": [
+        {
+          "title": "PS5-Jahresrückblick 2026: GTA 6 und Sonys Ausblick auf 2027 - DVD-Forum.at",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6MVJZS1NWQWZYR2Y5azlaNk9rQlE5Q2hXMFcyR25udlE3REpYcjdkNWhycTdCc0paY2hlRlR4bUR1bThEQ01qNmljeFdST0xwTldZNEU3YUxfTE1MSzRfQmJhTUh4RTF6QmRlX05WMjJGWGxvZHZMQQ?oc=5",
+          "source": "DVD-Forum.at",
+          "pubDate": "Tue, 29 Dec 2026 15:47:03 GMT"
+        },
         {
           "title": "GTA 6: Seltenen Pegassi Vitello und kostenlose Maske in Capri finden - DVD-Forum.at",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcGtKVHBuSkJTTDlyYzlvS1Y3Ym1tRkVRWHp4T2k0d0otdGJ6Rnl6SEdQenMyVHRjOTNsWEpDbVZleEIwaERMR2t0dXE5Z1FBMEdTVHdBNERXajk5c21UdnROdVpDMHRkS2FBZUF1WDdTWk1lM2s2U0k2b1BIRnliMXpGQQ?oc=5",
@@ -58,16 +64,10 @@
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbGFmTmVWdlN1V1VKS1ZxX0VKcFdWYlNSMU81WFlZY3E4dGVCMHlFNU9FRVZ1NXBIN2hrM21CRE9IZENCVzR5SHpiSVRUMW93UDdlY1F4a2JwcWNodEhxMEE5QTZrWVV4TFZKVWRkQnpXN19WVmFrNzdoQkRyWDZKN3c4SFAtZWFOcHhn?oc=5",
           "source": "destroy all fanboys!",
           "pubDate": "Thu, 24 Dec 2026 11:57:15 GMT"
-        },
-        {
-          "title": "35 Jahre nach Konsolen-Aus: Verschollene Spiele für Nintendo PlayStation aufgetaucht - Faktastisch",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTOXdXM0NJbnJ4MC1PSUdYMTY4X0FyMXR0d3MwdEFTOTlfYlNLb29jM0prZ083c1R5Q0EycHVTZHEzR1JLQWJaY1dLeGdCNVZ5THNrdzBDQjcxSFlVUDljMTVOMzViejJQTVNnS2s1eHczT29BOFE?oc=5",
-          "source": "Faktastisch",
-          "pubDate": "Thu, 24 Dec 2026 11:34:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-29T14:04:35.294Z",
+      "updated": "2026-12-29T22:53:56.279Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -295,7 +295,7 @@
         },
         {
           "date": "2026-12-29",
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -304,14 +304,14 @@
       "label": "Hardware & Setup",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (PS5 OR Xbox OR OLED OR SSD OR hardware OR bundle) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28PS5+OR+Xbox+OR+OLED+OR+SSD+OR+hardware+OR+bundle%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 68,
-      "count24h": 11,
+      "count7d": 67,
+      "count24h": 12,
       "publisherCount": 27,
       "capped": false,
       "series": [
         {
           "date": "2026-12-23",
-          "count": 14
+          "count": 12
         },
         {
           "date": "2026-12-24",
@@ -319,7 +319,7 @@
         },
         {
           "date": "2026-12-25",
-          "count": 7
+          "count": 6
         },
         {
           "date": "2026-12-26",
@@ -335,37 +335,37 @@
         },
         {
           "date": "2026-12-29",
-          "count": 7
+          "count": 12
         }
       ],
       "items": [
         {
-          "title": "PS5 Pro kaufen im Dezember 2026: Ticker zur Verfügbarkeit und Preis der Konsole - GamePro",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbGdOZURNVjJGREtLMGdKbHh5TWRXTEswTl9PTlBFeVQ4NERha002X25ic1lCUjZFbG9NcGp3RmhfTHB4dlVXS1dkWmZYVUd3TVV0X3pZR3gwTGlSdzkzMks4dWxQcmlkZG5vdVhPZ3Buel8zRUJnRlY2NjlYek5GREI1ejJ1SEU?oc=5",
-          "source": "GamePro",
-          "pubDate": "Tue, 29 Dec 2026 11:29:29 GMT"
-        },
-        {
           "title": "GTA 6 Update 1.004 ist im Anmarsch: Rollout, Patchnotes und mehr im Liveticker - GamePro",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUWZzenRJRnRzdWMxbFVXZjVwczBFT0xXVU1PU2RvZF9BRjJqTXFpQ29GNXowTThDVWs3WHRrdXdqUXNIY1dTem82VklNeHN5eG5IVzZTajZIRjlYS1lsdjU4WnBfSy1xbENMbl9MM2lJYlhEdllpSUxGOVI0NHo5d2tqMjM?oc=5",
           "source": "GamePro",
-          "pubDate": "Tue, 29 Dec 2026 10:19:12 GMT"
+          "pubDate": "Tue, 29 Dec 2026 19:21:58 GMT"
         },
         {
-          "title": "Grand Theft Auto VI : Rockstar wollte kein zweites Fegefeuer - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPclJ2c2dqWDgweFBBOWc3Y1kxOTZObWtiaTA0RVl1NU9KeUdSOGI1dUxqY1VKWnFuUWRsdGlTMkZHNjktNUttMWx6cWUybWFwRVNkaEp1WTdyNVJoSzN3RDNPTjg4bTg1TW9kaXVCRVl2RmZEYkdfbXVhdmpjRE0wWVhUZS1Rdm9vNWNVOHZWbG5RaC1uV3c?oc=5",
-          "source": "XboxDynasty",
-          "pubDate": "Tue, 29 Dec 2026 09:00:00 GMT"
+          "title": "PS5 Pro kaufen im Dezember 2026: Ticker zur Verfügbarkeit und Preis der Konsole - GamePro",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbGdOZURNVjJGREtLMGdKbHh5TWRXTEswTl9PTlBFeVQ4NERha002X25ic1lCUjZFbG9NcGp3RmhfTHB4dlVXS1dkWmZYVUd3TVV0X3pZR3gwTGlSdzkzMks4dWxQcmlkZG5vdVhPZ3Buel8zRUJnRlY2NjlYek5GREI1ejJ1SEU?oc=5",
+          "source": "GamePro",
+          "pubDate": "Tue, 29 Dec 2026 17:33:36 GMT"
         },
         {
-          "title": "GTA 6: Seltenen Pegassi Vitello und kostenlose Maske in Capri finden - DVD-Forum.at",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcGtKVHBuSkJTTDlyYzlvS1Y3Ym1tRkVRWHp4T2k0d0otdGJ6Rnl6SEdQenMyVHRjOTNsWEpDbVZleEIwaERMR2t0dXE5Z1FBMEdTVHdBNERXajk5c21UdnROdVpDMHRkS2FBZUF1WDdTWk1lM2s2U0k2b1BIRnliMXpGQQ?oc=5",
-          "source": "DVD-Forum.at",
-          "pubDate": "Tue, 29 Dec 2026 06:04:04 GMT"
+          "title": "QSSR schlägt FSR: So stark schärft Sonys zweite Upscaling-Welle die PS5 – und GTA 6 könnte folgen - PlayFront",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMmJYWWdLbWFkUndTN0hRVXJNWVpzakVJdUN3aUNPVHIzSFJsUDVYMmRBbERkWWQ5ZkF4d1lIWFFGRkhPRWpXamhiU2VKc3pGc2xxOVZ3dVM1MlRxV1o3T0VwMTZWNWpMY20zdENGelltdms5VkdheV9qc2VPd1lDTnlrRWlULTdIcmc1bUtCLWRDYW90U2E5UUlrcmpkc2Qx?oc=5",
+          "source": "PlayFront",
+          "pubDate": "Tue, 29 Dec 2026 17:00:00 GMT"
+        },
+        {
+          "title": "GTA 6, Notfallärzte fordern Rockstar auf, Gewalt in Kliniken zu entfernen - Pasquale Pillitteri",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQblBHMTBWZzNfSU1BSDlHWW9UQVQ1RVA1NENZWTlOX0FKNlZBa2JtLVNpckIzS2NwYXpkLUE1Y2p2amJZZ1RydFJqODE5Vy1qdVp4anY0NTdwRTJYay1CSDFjWW1WZjhZbWhqSFF5NXpVTExkNHJBUFRvdEZtd0U0elFSeGhtRW5ZWGhpUG9xVmF4ZDN6YWtadmxvXzZMaTM2b2ZVVQ?oc=5",
+          "source": "Pasquale Pillitteri",
+          "pubDate": "Tue, 29 Dec 2026 16:37:16 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-29T14:04:35.294Z",
+      "updated": "2026-12-29T22:53:56.279Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -593,7 +593,7 @@
         },
         {
           "date": "2026-12-29",
-          "count": 7
+          "count": 12
         }
       ]
     },
@@ -602,14 +602,14 @@
       "label": "Creator & Social",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (YouTube OR Twitch OR TikTok OR streamer OR creator OR viral) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 49,
-      "count24h": 9,
+      "count7d": 48,
+      "count24h": 8,
       "publisherCount": 16,
       "capped": false,
       "series": [
         {
           "date": "2026-12-23",
-          "count": 10
+          "count": 11
         },
         {
           "date": "2026-12-24",
@@ -629,41 +629,41 @@
         },
         {
           "date": "2026-12-28",
-          "count": 11
+          "count": 10
         },
         {
           "date": "2026-12-29",
-          "count": 5
+          "count": 8
         }
       ],
       "items": [
+        {
+          "title": "Was können die Schweizer GTA-Klone? - Blick",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX1NfR0dpTmxyQTZZd3JNaHM5MjFXRGdWREZ3d0c0dURRM2E0TkZtTWxHVzB3ZlFLZWt4RnRpSTNyVkdJUzBSeFpNUnd6dTJqbGR3Qy1kdXV6UjdKMDc2LXJjTEJTS0k3ZXRjUzBiYjM4VjlTaVB4NDFzWDEzVExlQzRvZldsdGxBYV9PMTBxakZnRC1iRXRzSVNjSG5lY2ExZS0w?oc=5",
+          "source": "Blick",
+          "pubDate": "Tue, 29 Dec 2026 18:06:09 GMT"
+        },
+        {
+          "title": "GTA 6 Cheat Codes: Alle 61 Cheats und wie man sie freischaltet - Smartphones 24",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xSWZTS1M3aTM0bkJaOFBqZHZYZ2lKSzBkaEYwaXpsU2d5ZVdLa1M2c2ZCS2lZUmk1QmUtUWZsTWtaSTdFUGtZTGJsd3oweDU4UzV1Z0JwaWxpOEVOU3d0XzBaZEdYYktsRWNuTnNqUQ?oc=5",
+          "source": "Smartphones 24",
+          "pubDate": "Tue, 29 Dec 2026 15:31:57 GMT"
+        },
+        {
+          "title": "Zelda: Das Remake eines 28 Jahre alten Klassikers hängt das neue Call of Duty ab - PC Games.de",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRFprSHladko0N0J6dnhlZndGekFsX2E4Y3dRVG5KSUhDUzB0SVlkTFFoRnVWMDhUclY0a004clpMZ0RkdHYyME9uNHdfWmtPSGNMNGdHd1dJb25pbFFPQmFvS0E4ZG5iUU9wU2RxY0JRekRzbFRMOXJ6Wm5McXg2aG1iRmlPbUZDaVF6bVJWa05RdDZGTnZad2JtYS14WGFGR3UwYkl0M1hNbEZybktFVGY4MFpyQUNZS0ZLOQ?oc=5",
+          "source": "PC Games.de",
+          "pubDate": "Tue, 29 Dec 2026 14:15:00 GMT"
+        },
         {
           "title": "Mit diesem Trick werden die nervigen Ränder in GTA 6 wohl heller - PC Games.de",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQzZ3Ti02LTZIaWc2QVhvajNHaFV4X0Nta0E5T285YThncnJMQVZjU1pVY3RydXpWeXNFQmV1SzNEWDgwNHpqc21YdkpBQ2w4TllqYjg3MTRNeEJkZUdGUjFQVGFBVkt0RTNadzFuZTZBME5UdDJiWjFLa2dXV19uQ2ozZkJvcmVqdWJIaHVRYjZYYjhTZi1yTzNwbFlFV1dEMDNaMTVrUWo5TlVUYXNR?oc=5",
           "source": "PC Games.de",
           "pubDate": "Tue, 29 Dec 2026 14:00:00 GMT"
-        },
-        {
-          "title": "GTA 6: Schauspieler verklagt Rockstar wegen Boobie Ike - doch etwas passt nicht - - PLAY3.DE",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHRTeXNYTGZhdmRZZ3dTTk9pRGV4RlZyRExYc28xRjNlSF8tSTNoTzJ1Vzg1ZFF6WHlyLXJmUHFkWkYwTjNpbzl0WUdVYXFIRzN1REJ4U0RTSm0xanlkTks3dzZnZVZDNk02c0VTSnEtakcyYkQ2bWFLOElmeVVKYkJKZFMxdW9vcEhabFNrUWFCbFY4Q1ZObUJFUG9YUWFzWFVxTktKRC1jVXdFMVE?oc=5",
-          "source": "PLAY3.DE",
-          "pubDate": "Tue, 29 Dec 2026 13:10:00 GMT"
-        },
-        {
-          "title": "GTA 6: Vergesst Banküberfälle – mit zwei Hotdogs verdient ihr jetzt ein Vermögen - PC Games.de",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVVFa2QxdWpQYVdzOEdCUUtQckZWVk0yTF8tbXNZanp5VGF2NFpEdmVNOVdrdDVxQ3M4MTd1emlOTk9yTmw2cUlKTWoxMnF2YlpzZ1FlRHFSS2l5dUJ6cFlLRkZ6SmhKUno5SE9MVTNpd0hVTUxnZDdreW1XOEVRdVdOekdTTktvOWhsUlJzanF3X0xGNHJKS091VkNnSU1TdkVwVlpwaw?oc=5",
-          "source": "PC Games.de",
-          "pubDate": "Tue, 29 Dec 2026 11:00:00 GMT"
-        },
-        {
-          "title": "Gewaltszenen im Hospital: Krankenhäuser fordern Zensur in GTA 6 - BILD",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMEhmZTdHR3g0UXFEcElaLVN1ZmFIM0x2Z2R3aVBIbjFlZy1xbWRUM1NuQ0xvMGVpUWkyWkJscjFVT1V3N0lCczlPZXJ4NEU2NlhVX2lKMWNvYS1TbEpqWEMyRGhfNlZfOVJrOUthaVZ3SGFBemxRQkdZLVMxT3JfeThFaXZnLVo5ZWdWMGVEOEk5VGdSaUh1QTJSSFA1NWxPSkppQm5lRXNGSkljYWJmemlybzY3QnNmRkNqRGxZWXJGWkp4NWJxaQ?oc=5",
-          "source": "BILD",
-          "pubDate": "Tue, 29 Dec 2026 10:31:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-29T14:04:35.294Z",
+      "updated": "2026-12-29T22:53:56.279Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -891,7 +891,7 @@
         },
         {
           "date": "2026-12-29",
-          "count": 5
+          "count": 8
         }
       ]
     },
@@ -901,13 +901,13 @@
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (preload OR download OR launch OR edition OR Speicherplatz OR Veröffentlichung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28preload+OR+download+OR+launch+OR+edition+OR+Speicherplatz+OR+Ver%C3%B6ffentlichung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
       "count7d": 41,
-      "count24h": 14,
-      "publisherCount": 28,
+      "count24h": 9,
+      "publisherCount": 27,
       "capped": false,
       "series": [
         {
           "date": "2026-12-23",
-          "count": 6
+          "count": 5
         },
         {
           "date": "2026-12-24",
@@ -915,11 +915,11 @@
         },
         {
           "date": "2026-12-25",
-          "count": 1
+          "count": 2
         },
         {
           "date": "2026-12-26",
-          "count": 3
+          "count": 4
         },
         {
           "date": "2026-12-27",
@@ -931,7 +931,7 @@
         },
         {
           "date": "2026-12-29",
-          "count": 8
+          "count": 9
         }
       ],
       "items": [
@@ -939,29 +939,29 @@
           "title": "PS5 günstig kaufen im Dezember 2026: Ticker zu Preis und Verfügbarkeit von Disc/Digital Edition - GamePro",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VdWthR0xEbXFOR2QycnZ5RUZjWkE5OXNOaWdQZ043VEFub0FlMFlFdS0zN0ZESlgtRVFEbFZWM3Bkd2xTcHRfQTZKV090TzhBVUwzZVUyejh3UGNZLU56TUpURnpyZXFpdTQ0S0dlM2k5RTFx?oc=5",
           "source": "GamePro",
-          "pubDate": "Tue, 29 Dec 2026 12:13:42 GMT"
+          "pubDate": "Tue, 29 Dec 2026 18:13:43 GMT"
         },
         {
           "title": "PS5 Pro kaufen im Dezember 2026: Ticker zur Verfügbarkeit und Preis der Konsole - GamePro",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbGdOZURNVjJGREtLMGdKbHh5TWRXTEswTl9PTlBFeVQ4NERha002X25ic1lCUjZFbG9NcGp3RmhfTHB4dlVXS1dkWmZYVUd3TVV0X3pZR3gwTGlSdzkzMks4dWxQcmlkZG5vdVhPZ3Buel8zRUJnRlY2NjlYek5GREI1ejJ1SEU?oc=5",
           "source": "GamePro",
-          "pubDate": "Tue, 29 Dec 2026 11:29:29 GMT"
+          "pubDate": "Tue, 29 Dec 2026 17:33:36 GMT"
+        },
+        {
+          "title": "PS5-Jahresrückblick 2026: GTA 6 und Sonys Ausblick auf 2027 - DVD-Forum.at",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6MVJZS1NWQWZYR2Y5azlaNk9rQlE5Q2hXMFcyR25udlE3REpYcjdkNWhycTdCc0paY2hlRlR4bUR1bThEQ01qNmljeFdST0xwTldZNEU3YUxfTE1MSzRfQmJhTUh4RTF6QmRlX05WMjJGWGxvZHZMQQ?oc=5",
+          "source": "DVD-Forum.at",
+          "pubDate": "Tue, 29 Dec 2026 15:47:03 GMT"
         },
         {
           "title": "GTA 6: Fast zwei Milliarden Gigabytes: In den ersten 10 Tagen führte der Release zu Downloads in einer fast unvorstellbaren Größenordnung - GameStar",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMF80alVCOHBGS2wzeFJYS2lwdzNBUDNSVkt2ZDU3eG00YTZScnhaTk5wUEtIMjBhZTIyUmljWGh6M1Y4MHZfSjY0V0d0RnJJVThJd1FDVmZpWE1pTTlQbGdYQVBrSG55VlNhaWZhZTJFWXBMRFVRb29xUV9sUnJnUnVyVkprQV92X1pManVZTlRBQms?oc=5",
           "source": "GameStar",
           "pubDate": "Tue, 29 Dec 2026 08:53:00 GMT"
-        },
-        {
-          "title": "Take-Two Interactive & GTA VI: Der größte Gaming-Launch ist schon geschafft – was bedeutet 2027 für die Aktie? Jetzt fehlt der Online-Modus - AktienCheck.de",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0MxSVpTMjlwTmhxWEo3Z2lJNUdIa3dFX04wMXNOSVhnYzZTQksyTHEyZzVkcEd3dG9NQ18ybEcyVDlQd0llczBYQWRBWWxZNEcxV1dSVHJ2M3F5UG0zdUQwdmVUSTlxaG9BUGFWQmRjOUxJVTUwWk13S0Jva3MzUHlIX2lPX192?oc=5",
-          "source": "AktienCheck.de",
-          "pubDate": "Tue, 29 Dec 2026 06:40:07 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-29T14:04:35.294Z",
+      "updated": "2026-12-29T22:53:56.279Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -1189,7 +1189,7 @@
         },
         {
           "date": "2026-12-29",
-          "count": 8
+          "count": 9
         }
       ]
     }
@@ -2151,6 +2151,13 @@
       "at": "2026-12-29T14:04:35.290Z",
       "version": "hype-v1",
       "score": 80,
+      "coverage": 1,
+      "signature": "news"
+    },
+    {
+      "at": "2026-12-29T22:53:56.276Z",
+      "version": "hype-v1",
+      "score": 97,
       "coverage": 1,
       "signature": "news"
     }
