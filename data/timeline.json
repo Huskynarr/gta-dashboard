@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:56:05.024Z",
+  "updated": "2026-12-29T01:18:57.727Z",
   "description": "Hourly append-only snapshots of all point-in-time GTA VI signals (null = source unavailable in that run).",
   "snapshots": [
     {
@@ -24317,6 +24317,164 @@
           "release": {
             "count24h": 7,
             "count7d": 42
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-12-29T01:18:57.727Z",
+      "stocks": {
+        "7974": {
+          "price": 9491,
+          "changePct": 0.9,
+          "volume": 1652900
+        },
+        "TTWO": {
+          "price": 210.2,
+          "changePct": -0.5,
+          "volume": 1345588
+        },
+        "RBLX": {
+          "price": 78.48,
+          "changePct": 1.12,
+          "volume": 7466827
+        },
+        "CDR": {
+          "price": 306.9,
+          "changePct": -0.65,
+          "volume": 243868
+        },
+        "UBI": {
+          "price": 4.517,
+          "changePct": -2.25,
+          "volume": 955271
+        },
+        "SONY": {
+          "price": 26.39,
+          "changePct": -0.64,
+          "volume": 3206723
+        },
+        "MSFT": {
+          "price": 463.73,
+          "changePct": -0.62,
+          "volume": 11003117
+        },
+        "NVDA": {
+          "price": 141.85,
+          "changePct": 0.01,
+          "volume": 139791083
+        },
+        "UBER": {
+          "price": 60.86,
+          "changePct": -1.31,
+          "volume": 15334675
+        },
+        "DASH": {
+          "price": 175.22,
+          "changePct": -1.19,
+          "volume": 1842856
+        },
+        "DHER": {
+          "price": 38.81,
+          "changePct": -1.32,
+          "volume": 60737
+        },
+        "GME": {
+          "price": 21.5,
+          "changePct": -3.24,
+          "volume": 5879253
+        },
+        "AMZN": {
+          "price": 274.04,
+          "changePct": -0.06,
+          "volume": 20812721
+        }
+      },
+      "wikipedia": null,
+      "news": {
+        "gta_en": {
+          "count24h": 22,
+          "count7d": 100
+        },
+        "gta_de": {
+          "count24h": 27,
+          "count7d": 100
+        },
+        "lore": {
+          "count24h": 10,
+          "count7d": 100
+        },
+        "sick_de": {
+          "count24h": 5,
+          "count7d": 30
+        },
+        "rockstar": {
+          "count24h": 21,
+          "count7d": 100
+        }
+      },
+      "reddit": null,
+      "redditGta": null,
+      "steam": {
+        "gta5": 30363
+      },
+      "trends": {
+        "de": 1,
+        "us": 0
+      },
+      "rockstar": {
+        "ok": true,
+        "status": 200,
+        "latencyMs": 235
+      },
+      "playstation": {
+        "ok": true,
+        "preloadMention": true
+      },
+      "decix": null,
+      "decixSites": {
+        "NYC": {
+          "current": 1964195823395,
+          "allTimePeak": 2439179990312
+        },
+        "MAD": {
+          "current": 692855572837,
+          "allTimePeak": 1557194566672
+        },
+        "DXB": {
+          "current": 524903976737,
+          "allTimePeak": 1302891556403
+        }
+      },
+      "ixpSites": {
+        "AMS": {
+          "current": 7278068000000,
+          "peak12m": 15822283000000
+        },
+        "LON": {
+          "current": 1401296979768,
+          "peak12m": 3434354559488
+        }
+      },
+      "hype": {
+        "score": 72,
+        "coverage": 1,
+        "topics": {
+          "retail": {
+            "count24h": 0,
+            "count7d": 5
+          },
+          "hardware": {
+            "count24h": 11,
+            "count7d": 74
+          },
+          "creators": {
+            "count24h": 11,
+            "count7d": 51
+          },
+          "release": {
+            "count24h": 6,
+            "count7d": 40
           }
         }
       }
