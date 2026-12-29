@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-29T01:19:14.552Z",
-  "startedAt": "2026-12-29T01:18:57.727Z",
-  "durationMs": 16825,
-  "runSlot": "morning",
+  "lastRun": "2026-12-29T14:04:38.507Z",
+  "startedAt": "2026-12-29T14:04:22.126Z",
+  "durationMs": 16381,
+  "runSlot": "evening",
   "release": {
     "preorder": "2026-06-25T00:00:00+02:00",
     "ps5Preload": "2026-11-10T00:00:00+01:00",
@@ -16,7 +16,7 @@
   "sources": {
     "stocks": "ok",
     "osint": "degraded",
-    "network": "degraded",
+    "network": "ok",
     "decixHistory": "ok",
     "decixSites": "ok",
     "ixpSites": "ok",
@@ -32,20 +32,20 @@
   },
   "counts": {
     "stocks": 13,
-    "stockHistory": 3707,
-    "snapshots": 135,
+    "stockHistory": 3710,
+    "snapshots": 136,
     "wikiSeries": 8,
     "newsQueries": 5,
-    "decixPoints": 573,
-    "decixHistoryPoints": 16595,
+    "decixPoints": 572,
+    "decixHistoryPoints": 16747,
     "decixDailyPeaks": 59,
-    "decixSitePoints": 49793,
-    "ixpSitePoints": 26024,
+    "decixSitePoints": 50252,
+    "ixpSitePoints": 26332,
     "filings": 11,
     "pressReleases": 7,
-    "hypeSnapshots": 136,
-    "timelineSnapshots": 136,
-    "archivedNews": 8849
+    "hypeSnapshots": 137,
+    "timelineSnapshots": 137,
+    "archivedNews": 8932
   },
   "errors": [
     "wiki:gta_en: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Grand_Theft_Auto_VI/daily/20260930/20261229",
@@ -55,7 +55,6 @@
     "wiki:gta5_en: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Grand_Theft_Auto_V/daily/20260930/20261229",
     "wiki:rockstar_en: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Rockstar_Games/daily/20260930/20261229",
     "wiki:sick_stand: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/de.wikipedia/all-access/user/Krankenstand/daily/20260930/20261229",
-    "wiki:sick_ability: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/de.wikipedia/all-access/user/Arbeitsunf%C3%A4higkeit/daily/20260930/20261229",
-    "decix: HTTP 403 Forbidden — https://www.de-cix.net/api/traffic/FRA/2days"
+    "wiki:sick_ability: HTTP 429 We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) — https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/de.wikipedia/all-access/user/Arbeitsunf%C3%A4higkeit/daily/20260930/20261229"
   ]
 }
