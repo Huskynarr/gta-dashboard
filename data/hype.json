@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:01:30.924Z",
+  "updated": "2027-01-01T22:57:49.201Z",
   "topics": [
     {
       "key": "retail",
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "updated": "2027-01-01T14:01:30.924Z",
+      "updated": "2027-01-01T22:57:49.201Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -316,8 +316,8 @@
       "label": "Hardware & Setup",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (PS5 OR Xbox OR OLED OR SSD OR hardware OR bundle) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28PS5+OR+Xbox+OR+OLED+OR+SSD+OR+hardware+OR+bundle%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 45,
-      "count24h": 3,
+      "count7d": 44,
+      "count24h": 4,
       "publisherCount": 21,
       "capped": false,
       "series": [
@@ -347,37 +347,37 @@
         },
         {
           "date": "2027-01-01",
-          "count": 2
+          "count": 4
         }
       ],
       "items": [
         {
+          "title": "GTA 6 - Im aktuellen Update versteckt sich eine heiß ersehnte Änderung: Rockstar muss nur noch auf den roten Knopf drücken - GamePro",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xOHg1dXQxMmluMzRMMVVmUGx6cDhFRmZQR2txbE9nem9jM1oySEpFMUtKOFR6S1FINlRlWmhsaHE4MWk1YjEyNVhpWE44UzkxLVhBQkZULUFvUUhQOE82Z29NSk9JdVlVeUk4RmxwRkdNQ2s?oc=5",
+          "source": "GamePro",
+          "pubDate": "Fri, 01 Jan 2027 20:12:49 GMT"
+        },
+        {
           "title": "GTA 6 Update 1.004 ist im Anmarsch: Rollout, Patchnotes und mehr im Liveticker - GamePro",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUWZzenRJRnRzdWMxbFVXZjVwczBFT0xXVU1PU2RvZF9BRjJqTXFpQ29GNXowTThDVWs3WHRrdXdqUXNIY1dTem82VklNeHN5eG5IVzZTajZIRjlYS1lsdjU4WnBfSy1xbENMbl9MM2lJYlhEdllpSUxGOVI0NHo5d2tqMjM?oc=5",
           "source": "GamePro",
-          "pubDate": "Fri, 01 Jan 2027 11:01:40 GMT"
+          "pubDate": "Fri, 01 Jan 2027 20:10:49 GMT"
         },
         {
           "title": "PS5 Pro kaufen im Januar 2027: Ticker zur Verfügbarkeit und Preis der Konsole - GamePro",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbGdOZURNVjJGREtLMGdKbHh5TWRXTEswTl9PTlBFeVQ4NERha002X25ic1lCUjZFbG9NcGp3RmhfTHB4dlVXS1dkWmZYVUd3TVV0X3pZR3gwTGlSdzkzMks4dWxQcmlkZG5vdVhPZ3Buel8zRUJnRlY2NjlYek5GREI1ejJ1SEU?oc=5",
           "source": "GamePro",
-          "pubDate": "Fri, 01 Jan 2027 10:43:38 GMT"
+          "pubDate": "Fri, 01 Jan 2027 19:48:44 GMT"
         },
         {
-          "title": "Grand Theft Auto VI : Kein Spiel füllt die Gaming-Medien so wie GTA VI - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeU9TNUJXbC0yaExQLXBtcV8yYkFZUTJyQkM5Y0pzWjQzeV9xUkdEQnJKdGZ3cUNldnZBeDZZeWo4X3U2MWRIN2dUUHdMWFk4aTNxbHVJNGZVWHEySmdjN3JqNXNoOERRcVJ0NHJ2Wi11VFhaLVpCSkIzbDNhYXBoYy1QOHc5R0pDZDJGRDh6eklHa05wMEpRZ3VMdWFZUFBtY0w3Zg?oc=5",
-          "source": "XboxDynasty",
-          "pubDate": "Thu, 31 Dec 2026 16:30:00 GMT"
-        },
-        {
-          "title": "Grand Theft Auto VI : Rockstar-Hit stellt alles andere in den Schatten - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd0Z5NlRRUWlEeEtWUkNob0F5TXJPWUFnMExiQzMwSGRFcUNRbkdERXprVExiSEJBUC0wYnppMWwwVExCckN3UTRZY2tzU1FlRVVqejZFeVN5RlgtcEg2QTlpWXl6ZmM5MEpYNDRMa1ZBUDVSU0Z2d1NwaE1PSkRpY00wUEhlellVeVNkNDBXbjMzU2NtdENWeW56SHdUcm5yMXZ3?oc=5",
-          "source": "XboxDynasty",
-          "pubDate": "Thu, 31 Dec 2026 13:30:00 GMT"
+          "title": "In GTA 6 gibt es Paul Walkers Auto - Hier findet ihr den legendären Fast and Furious-Sportwagen auf Vespucci Island - GamePro",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zTjdSUnU3Skp0YXpPWktXY21GSFROMTdqd043NEZjc1lPT25yLV90eC1vd2FIRFAyMVFWaVB4ZXBBQjdLaUYwT3VrbnVDRU9OdmZZUTN5ZzZOY1ZZZzctY2ZaOTVsSE0yaFAxazBrNGEwUWd1?oc=5",
+          "source": "GamePro",
+          "pubDate": "Fri, 01 Jan 2027 14:12:36 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2027-01-01T14:01:30.924Z",
+      "updated": "2027-01-01T22:57:49.201Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -617,7 +617,7 @@
         },
         {
           "date": "2027-01-01",
-          "count": 2
+          "count": 4
         }
       ]
     },
@@ -626,9 +626,9 @@
       "label": "Creator & Social",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (YouTube OR Twitch OR TikTok OR streamer OR creator OR viral) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 49,
-      "count24h": 5,
-      "publisherCount": 18,
+      "count7d": 50,
+      "count24h": 3,
+      "publisherCount": 17,
       "capped": false,
       "series": [
         {
@@ -637,15 +637,15 @@
         },
         {
           "date": "2026-12-27",
-          "count": 9
+          "count": 8
         },
         {
           "date": "2026-12-28",
-          "count": 10
+          "count": 11
         },
         {
           "date": "2026-12-29",
-          "count": 7
+          "count": 6
         },
         {
           "date": "2026-12-30",
@@ -657,10 +657,22 @@
         },
         {
           "date": "2027-01-01",
-          "count": 1
+          "count": 3
         }
       ],
       "items": [
+        {
+          "title": "GTA 6: Dataminer findet versteckten Schalter für schwächere Vignettierung - smartphones24.org",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Denp2dkU2VXk1WHNYdFhXVENmdnotSXp3amdFZUlKSU5IV2RUSWQzOHVBeG5TVk1rR0JpS042VThPaGItVmRZSVVxanFZOEpQMUtOTUFJUE5ZajFSR3o5YTRVNlZGU3o5MWxUbjVDQm8zUQ?oc=5",
+          "source": "smartphones24.org",
+          "pubDate": "Fri, 01 Jan 2027 17:16:00 GMT"
+        },
+        {
+          "title": "GTA 6 verkauft sich weiter wie verrückt – neue Zahlen zeigen das Ausmaß - PC Games.de",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JeEcySElPSnBsNDRnckx5YTdMTzJkODdoZzFJS3JyNkg4V1huV1J5LThTUTEtRl9NVFdMM1ZtSDdMbTNwaWxvQlg1T1BlRVRWbWhuQk8yd3hkSHRtRnNxMU1fSG1zYlZ6LW9OWmdzZF9Ed196Z0N2Rw?oc=5",
+          "source": "PC Games.de",
+          "pubDate": "Fri, 01 Jan 2027 15:30:00 GMT"
+        },
         {
           "title": "98 Prozent positiv auf Steam: Ein düsterer RPG-Geheimtipp feiert einen gewaltigen Erfolg - PC Games.de",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZVRLNHZSc0hvQnlHTDBtRUM3VXpsYWM1d3FkYUNTWFJrcjRJYmdoMzlwYW1uMk1EbVJOS2hNNUtIeTExMFVBMUlxQkR4a19acWZaUk9SdDc0dzhWY0ljYUd6SldTSVYzNWlMdS1TbUI3YzlWMUFNVnBGeHJ5bTNJWjEtTHY0OS1yQWFYeHQxeEZ6TEEteEdDTmc4djN4VUU0WkVBcA?oc=5",
@@ -672,22 +684,10 @@
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWDBCT3dVV2oxT1pCMk1qa0h4QVdYTUtORVpudV85ZzMwdGxOR2xmelZTVGFKN0VEejFqUW1mMmp0V1p5YzNKbFdhS0dkaEZqdUhVN2Z5aFJXOFJuaTViQnRiN1doSmNoNS1zcWw1Q0ptZ0otWjFLNXZKWHVUUXRLQUxZQXA2RDdhYXFDVUlpT3oxOFRLWEJTSmItQVR1NFNWRjRTN0p0OHpkU0JmU2JSOTdSVnpWS3pPaVpvcg?oc=5",
           "source": "PC Games.de",
           "pubDate": "Thu, 31 Dec 2026 17:00:00 GMT"
-        },
-        {
-          "title": "Grand Theft Auto VI : Kein Spiel füllt die Gaming-Medien so wie GTA VI - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeU9TNUJXbC0yaExQLXBtcV8yYkFZUTJyQkM5Y0pzWjQzeV9xUkdEQnJKdGZ3cUNldnZBeDZZeWo4X3U2MWRIN2dUUHdMWFk4aTNxbHVJNGZVWHEySmdjN3JqNXNoOERRcVJ0NHJ2Wi11VFhaLVpCSkIzbDNhYXBoYy1QOHc5R0pDZDJGRDh6eklHa05wMEpRZ3VMdWFZUFBtY0w3Zg?oc=5",
-          "source": "XboxDynasty",
-          "pubDate": "Thu, 31 Dec 2026 16:30:00 GMT"
-        },
-        {
-          "title": "GTA 6: „Zeitverschwendung“ - Kordell-Darsteller verteidigt nach Kritik seine Haltung zum Zocken - PLAY3.DE",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUGNzTUp3Y2FDQUI1ZVEwc2FUaUdyNXJxQlZDV3pWVGJPOUR6ZlpGd3BuNkF2X29wdmxoVnB6Q3RDYXR2cE9VdHF6MDNHb1g5MXRBUE15YkI1RDhjS1JSblM4dXU2d0c3enNvYkdmSmFZUTJtZjI1dFdWTGlWS2lLSUdIOF93ZFRmMXlUNmw5V1VKSkVRaC1ZMWJXaFo3enZhZmVRVUk3SGR1WkdLakt6SU1Ed3Bpc2ItZUpFQ0NJeXY?oc=5",
-          "source": "PLAY3.DE",
-          "pubDate": "Thu, 31 Dec 2026 15:48:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2027-01-01T14:01:30.924Z",
+      "updated": "2027-01-01T22:57:49.201Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -927,7 +927,7 @@
         },
         {
           "date": "2027-01-01",
-          "count": 1
+          "count": 3
         }
       ]
     },
@@ -936,9 +936,9 @@
       "label": "Release & Download",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (preload OR download OR launch OR edition OR Speicherplatz OR Veröffentlichung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28preload+OR+download+OR+launch+OR+edition+OR+Speicherplatz+OR+Ver%C3%B6ffentlichung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 43,
-      "count24h": 4,
-      "publisherCount": 27,
+      "count7d": 41,
+      "count24h": 3,
+      "publisherCount": 26,
       "capped": false,
       "series": [
         {
@@ -947,7 +947,7 @@
         },
         {
           "date": "2026-12-27",
-          "count": 9
+          "count": 8
         },
         {
           "date": "2026-12-28",
@@ -955,7 +955,7 @@
         },
         {
           "date": "2026-12-29",
-          "count": 9
+          "count": 8
         },
         {
           "date": "2026-12-30",
@@ -963,25 +963,25 @@
         },
         {
           "date": "2026-12-31",
-          "count": 1
+          "count": 2
         },
         {
           "date": "2027-01-01",
-          "count": 4
+          "count": 3
         }
       ],
       "items": [
         {
-          "title": "GTA 6 verkauft sich laut Schätzung 65 Millionen Mal, ohne Rabatt im PlayStation Store - Martin Cid Magazine",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWjJtQ01ySHljZGNUR0VLQXZHV2lOdzByenJfbC1LblZqbmljVVN0S1J2MXdaOFhjZlJzS29rR2hTNC1lZVhHZGJnb3VmOGlxVXpPcmNadWFVOG1CY0xUTHpOT05qX0pYUUNUSTVuTlRDR2txTDdVTW5Qdl84TGUwLW5aU2N6VW4yS3FNejlfaW5hTUFHR25sUU9MN3YzeVVJcWZRb1I0SGxGUGRQcl9xU2tGdnVScEZPWGJLRkhR?oc=5",
-          "source": "Martin Cid Magazine",
-          "pubDate": "Fri, 01 Jan 2027 13:42:38 GMT"
-        },
-        {
           "title": "PS5 Pro kaufen im Januar 2027: Ticker zur Verfügbarkeit und Preis der Konsole - GamePro",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbGdOZURNVjJGREtLMGdKbHh5TWRXTEswTl9PTlBFeVQ4NERha002X25ic1lCUjZFbG9NcGp3RmhfTHB4dlVXS1dkWmZYVUd3TVV0X3pZR3gwTGlSdzkzMks4dWxQcmlkZG5vdVhPZ3Buel8zRUJnRlY2NjlYek5GREI1ejJ1SEU?oc=5",
           "source": "GamePro",
-          "pubDate": "Fri, 01 Jan 2027 10:43:38 GMT"
+          "pubDate": "Fri, 01 Jan 2027 19:48:44 GMT"
+        },
+        {
+          "title": "In GTA 6 gibt es Paul Walkers Auto - Hier findet ihr den legendären Fast and Furious-Sportwagen auf Vespucci Island - GamePro",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zTjdSUnU3Skp0YXpPWktXY21GSFROMTdqd043NEZjc1lPT25yLV90eC1vd2FIRFAyMVFWaVB4ZXBBQjdLaUYwT3VrbnVDRU9OdmZZUTN5ZzZOY1ZZZzctY2ZaOTVsSE0yaFAxazBrNGEwUWd1?oc=5",
+          "source": "GamePro",
+          "pubDate": "Fri, 01 Jan 2027 14:12:36 GMT"
         },
         {
           "title": "Viele Innenräume könnten eine wichtige Rolle in GTA 6 Online spielen - EGW.News",
@@ -993,11 +993,11 @@
           "title": "PS5 günstig kaufen im Dezember 2026: Ticker zu Preis und Verfügbarkeit von Disc/Digital Edition - GamePro",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VdWthR0xEbXFOR2QycnZ5RUZjWkE5OXNOaWdQZ043VEFub0FlMFlFdS0zN0ZESlgtRVFEbFZWM3Bkd2xTcHRfQTZKV090TzhBVUwzZVUyejh3UGNZLU56TUpURnpyZXFpdTQ0S0dlM2k5RTFx?oc=5",
           "source": "GamePro",
-          "pubDate": "Fri, 01 Jan 2027 10:12:06 GMT"
+          "pubDate": "Thu, 31 Dec 2026 08:00:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2027-01-01T14:01:30.924Z",
+      "updated": "2027-01-01T22:57:49.201Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -2241,6 +2241,13 @@
       "at": "2027-01-01T14:01:30.919Z",
       "version": "hype-v1",
       "score": 66,
+      "coverage": 1,
+      "signature": "news"
+    },
+    {
+      "at": "2027-01-01T22:57:49.196Z",
+      "version": "hype-v1",
+      "score": 27,
       "coverage": 1,
       "signature": "news"
     }
