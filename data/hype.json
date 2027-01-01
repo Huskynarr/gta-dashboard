@@ -1,20 +1,16 @@
 {
-  "updated": "2026-12-31T22:53:43.753Z",
+  "updated": "2027-01-01T14:01:30.924Z",
   "topics": [
     {
       "key": "retail",
       "label": "Handel & Marken",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (Netto OR Edeka OR supermarket OR retailer OR merchandise OR Kooperation OR Vorbestellung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28Netto+OR+Edeka+OR+supermarket+OR+retailer+OR+merchandise+OR+Kooperation+OR+Vorbestellung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 5,
+      "count7d": 6,
       "count24h": 1,
-      "publisherCount": 3,
+      "publisherCount": 4,
       "capped": false,
       "series": [
-        {
-          "date": "2026-12-25",
-          "count": 0
-        },
         {
           "date": "2026-12-26",
           "count": 2
@@ -38,9 +34,19 @@
         {
           "date": "2026-12-31",
           "count": 1
+        },
+        {
+          "date": "2027-01-01",
+          "count": 1
         }
       ],
       "items": [
+        {
+          "title": "Take-Two Aktie: Direktor Gordon verkauft nach Plan! - Börse Express",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeDBvcEtjTDI0LTFKeVZnWjZhNkVZTndKbnBCd3JGdXdYb21abndybWV5dFQ3WmZpY0hSSFJBVkEtejVJb3dWMTQ4OTgtTmFyX0xha05tWFpOdWJXWlltZ1FNdnh4Z0pQWHJSTFl1VHZzTzctbUh4bXRSblFNenNBVzFMaUVUQlZQRTU0QklQNlBDaWJGUWs1QW1PdG9VVTJGTUpz?oc=5",
+          "source": "Börse Express",
+          "pubDate": "Fri, 01 Jan 2027 01:10:07 GMT"
+        },
         {
           "title": "GTA VI: Laut Analysten 2,5 Millionen Verkäufe in der Weihnachtswoche - DVD-Forum.at",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85Y0NGbkUwSXZ5OC04b3ZCS3dGanBTWHpQeVVqNFo2NGFEZVlkQzZjbkRUb1Faa0REbVZNRW1DX21FZmJUUkIzT2RkcFEzYWp5NWhrRE1qck5QSVhPSWxLMHFMdmJTM0o4RVdJYnp4MlpMRlFW?oc=5",
@@ -58,16 +64,10 @@
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcGtKVHBuSkJTTDlyYzlvS1Y3Ym1tRkVRWHp4T2k0d0otdGJ6Rnl6SEdQenMyVHRjOTNsWEpDbVZleEIwaERMR2t0dXE5Z1FBMEdTVHdBNERXajk5c21UdnROdVpDMHRkS2FBZUF1WDdTWk1lM2s2U0k2b1BIRnliMXpGQQ?oc=5",
           "source": "DVD-Forum.at",
           "pubDate": "Tue, 29 Dec 2026 06:04:04 GMT"
-        },
-        {
-          "title": "Lieber «GTA VI» oder «Orbitals»?: unsere Auswahl der besten Videospiele 2026 - Le Temps",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUkzb0g0Ynd1UU1qOWU4WHJVd3Z0azFRV2Rma0lvTzBndEJ2QjNyQmw5bVEtMUhGX1JmTkxtOXdudTV4djJNZkRWdWE3RFl4cUQzSmFSZDQyaGFwaXhwZ1dxMnVTX0t2dkNPTGlVRVVRdFV5Z24zMUJTUmZESnBYS0VoU2E4OTZyb2gyV0p6c2hpVW83TUFLd1lpZkx1NjlLWl9LMU5hbU83aHhwYk52LWRoY3Q?oc=5",
-          "source": "Le Temps",
-          "pubDate": "Sat, 26 Dec 2026 12:41:29 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-31T22:53:43.753Z",
+      "updated": "2027-01-01T14:01:30.924Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -304,6 +304,10 @@
         {
           "date": "2026-12-31",
           "count": 1
+        },
+        {
+          "date": "2027-01-01",
+          "count": 1
         }
       ]
     },
@@ -312,30 +316,26 @@
       "label": "Hardware & Setup",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (PS5 OR Xbox OR OLED OR SSD OR hardware OR bundle) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28PS5+OR+Xbox+OR+OLED+OR+SSD+OR+hardware+OR+bundle%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 48,
-      "count24h": 8,
-      "publisherCount": 22,
+      "count7d": 45,
+      "count24h": 3,
+      "publisherCount": 21,
       "capped": false,
       "series": [
-        {
-          "date": "2026-12-25",
-          "count": 5
-        },
         {
           "date": "2026-12-26",
           "count": 6
         },
         {
           "date": "2026-12-27",
-          "count": 6
+          "count": 5
         },
         {
           "date": "2026-12-28",
-          "count": 11
+          "count": 12
         },
         {
           "date": "2026-12-29",
-          "count": 7
+          "count": 6
         },
         {
           "date": "2026-12-30",
@@ -343,7 +343,11 @@
         },
         {
           "date": "2026-12-31",
-          "count": 8
+          "count": 6
+        },
+        {
+          "date": "2027-01-01",
+          "count": 2
         }
       ],
       "items": [
@@ -351,13 +355,13 @@
           "title": "GTA 6 Update 1.004 ist im Anmarsch: Rollout, Patchnotes und mehr im Liveticker - GamePro",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUWZzenRJRnRzdWMxbFVXZjVwczBFT0xXVU1PU2RvZF9BRjJqTXFpQ29GNXowTThDVWs3WHRrdXdqUXNIY1dTem82VklNeHN5eG5IVzZTajZIRjlYS1lsdjU4WnBfSy1xbENMbl9MM2lJYlhEdllpSUxGOVI0NHo5d2tqMjM?oc=5",
           "source": "GamePro",
-          "pubDate": "Thu, 31 Dec 2026 20:26:53 GMT"
+          "pubDate": "Fri, 01 Jan 2027 11:01:40 GMT"
         },
         {
-          "title": "PS5 Pro kaufen im Dezember 2026: Ticker zur Verfügbarkeit und Preis der Konsole - GamePro",
+          "title": "PS5 Pro kaufen im Januar 2027: Ticker zur Verfügbarkeit und Preis der Konsole - GamePro",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbGdOZURNVjJGREtLMGdKbHh5TWRXTEswTl9PTlBFeVQ4NERha002X25ic1lCUjZFbG9NcGp3RmhfTHB4dlVXS1dkWmZYVUd3TVV0X3pZR3gwTGlSdzkzMks4dWxQcmlkZG5vdVhPZ3Buel8zRUJnRlY2NjlYek5GREI1ejJ1SEU?oc=5",
           "source": "GamePro",
-          "pubDate": "Thu, 31 Dec 2026 18:53:45 GMT"
+          "pubDate": "Fri, 01 Jan 2027 10:43:38 GMT"
         },
         {
           "title": "Grand Theft Auto VI : Kein Spiel füllt die Gaming-Medien so wie GTA VI - XboxDynasty",
@@ -373,7 +377,7 @@
         }
       ],
       "status": "ok",
-      "updated": "2026-12-31T22:53:43.753Z",
+      "updated": "2027-01-01T14:01:30.924Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -597,7 +601,7 @@
         },
         {
           "date": "2026-12-28",
-          "count": 11
+          "count": 12
         },
         {
           "date": "2026-12-29",
@@ -610,6 +614,10 @@
         {
           "date": "2026-12-31",
           "count": 8
+        },
+        {
+          "date": "2027-01-01",
+          "count": 2
         }
       ]
     },
@@ -618,15 +626,11 @@
       "label": "Creator & Social",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (YouTube OR Twitch OR TikTok OR streamer OR creator OR viral) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28YouTube+OR+Twitch+OR+TikTok+OR+streamer+OR+creator+OR+viral%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 48,
-      "count24h": 8,
-      "publisherCount": 17,
+      "count7d": 49,
+      "count24h": 5,
+      "publisherCount": 18,
       "capped": false,
       "series": [
-        {
-          "date": "2026-12-25",
-          "count": 1
-        },
         {
           "date": "2026-12-26",
           "count": 2
@@ -637,11 +641,11 @@
         },
         {
           "date": "2026-12-28",
-          "count": 12
+          "count": 10
         },
         {
           "date": "2026-12-29",
-          "count": 5
+          "count": 7
         },
         {
           "date": "2026-12-30",
@@ -649,10 +653,20 @@
         },
         {
           "date": "2026-12-31",
-          "count": 8
+          "count": 9
+        },
+        {
+          "date": "2027-01-01",
+          "count": 1
         }
       ],
       "items": [
+        {
+          "title": "98 Prozent positiv auf Steam: Ein düsterer RPG-Geheimtipp feiert einen gewaltigen Erfolg - PC Games.de",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZVRLNHZSc0hvQnlHTDBtRUM3VXpsYWM1d3FkYUNTWFJrcjRJYmdoMzlwYW1uMk1EbVJOS2hNNUtIeTExMFVBMUlxQkR4a19acWZaUk9SdDc0dzhWY0ljYUd6SldTSVYzNWlMdS1TbUI3YzlWMUFNVnBGeHJ5bTNJWjEtTHY0OS1yQWFYeHQxeEZ6TEEteEdDTmc4djN4VUU0WkVBcA?oc=5",
+          "source": "PC Games.de",
+          "pubDate": "Fri, 01 Jan 2027 10:00:00 GMT"
+        },
         {
           "title": "Wer soll das denn alles spielen? Hier kommen die PC-Highlights 2027 - PC Games.de",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWDBCT3dVV2oxT1pCMk1qa0h4QVdYTUtORVpudV85ZzMwdGxOR2xmelZTVGFKN0VEejFqUW1mMmp0V1p5YzNKbFdhS0dkaEZqdUhVN2Z5aFJXOFJuaTViQnRiN1doSmNoNS1zcWw1Q0ptZ0otWjFLNXZKWHVUUXRLQUxZQXA2RDdhYXFDVUlpT3oxOFRLWEJTSmItQVR1NFNWRjRTN0p0OHpkU0JmU2JSOTdSVnpWS3pPaVpvcg?oc=5",
@@ -661,7 +675,7 @@
         },
         {
           "title": "Grand Theft Auto VI : Kein Spiel füllt die Gaming-Medien so wie GTA VI - XboxDynasty",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFNFSEh5RkJGc1Q0S0QtaHpNZzJwYVluUE9IVHhDSFpaQ2VmczhXRmhBYUdaUVRLdXRkUTNSbEs0czFvRFJWU25oSGdjcTZpUkZJV09Pa2t6RFdfbUNuOHNjM3BFeHE1M2pRRkF2TXJBU3o3ZGZ2Rmh6RFFEZk1qQWhhZmV4R0tuZkpGUm1hUWJFcXpLbE9mZFk5al9sZXRZTTNRUUtJUG1DSlhfdFJyWUh6T2JsUHFa?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeU9TNUJXbC0yaExQLXBtcV8yYkFZUTJyQkM5Y0pzWjQzeV9xUkdEQnJKdGZ3cUNldnZBeDZZeWo4X3U2MWRIN2dUUHdMWFk4aTNxbHVJNGZVWHEySmdjN3JqNXNoOERRcVJ0NHJ2Wi11VFhaLVpCSkIzbDNhYXBoYy1QOHc5R0pDZDJGRDh6eklHa05wMEpRZ3VMdWFZUFBtY0w3Zg?oc=5",
           "source": "XboxDynasty",
           "pubDate": "Thu, 31 Dec 2026 16:30:00 GMT"
         },
@@ -670,16 +684,10 @@
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUGNzTUp3Y2FDQUI1ZVEwc2FUaUdyNXJxQlZDV3pWVGJPOUR6ZlpGd3BuNkF2X29wdmxoVnB6Q3RDYXR2cE9VdHF6MDNHb1g5MXRBUE15YkI1RDhjS1JSblM4dXU2d0c3enNvYkdmSmFZUTJtZjI1dFdWTGlWS2lLSUdIOF93ZFRmMXlUNmw5V1VKSkVRaC1ZMWJXaFo3enZhZmVRVUk3SGR1WkdLakt6SU1Ed3Bpc2ItZUpFQ0NJeXY?oc=5",
           "source": "PLAY3.DE",
           "pubDate": "Thu, 31 Dec 2026 15:48:00 GMT"
-        },
-        {
-          "title": "GTA 6: Rockstar stürmt mit beeindruckender Quote die GOTY-Bestenliste - ist Platz 1 noch drin? - PLAY3.DE",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVBlaWQ4WjF3MkRlbHowOGZJYXRwVFBsbzc0RlhOTkdfdXFBRDJiOTB6WElWdmIyVC00MjFHS2FuUzg1OU9xalJMRVhNV3I1ZVE1aExWWEpaRUw0NFFWcDNpTEI0SXVRMGJMcHpxLUhRTWJXLXV3dHo3MXRHc29XWnZVS2F5ZUxSVkdnc1FzOHBFN1pwQ2sxdVFXWldpWU9pZHFFRTZCLUJjcXhNX2pWMUxhaDlnQTg0LTdIX05WUmxFZw?oc=5",
-          "source": "PLAY3.DE",
-          "pubDate": "Thu, 31 Dec 2026 14:10:00 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-31T22:53:43.753Z",
+      "updated": "2027-01-01T14:01:30.924Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -915,7 +923,11 @@
         },
         {
           "date": "2026-12-31",
-          "count": 8
+          "count": 9
+        },
+        {
+          "date": "2027-01-01",
+          "count": 1
         }
       ]
     },
@@ -924,15 +936,11 @@
       "label": "Release & Download",
       "query": "(\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\") (preload OR download OR launch OR edition OR Speicherplatz OR Veröffentlichung) when:7d",
       "feedUrl": "https://news.google.com/rss/search?q=%28%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22%29+%28preload+OR+download+OR+launch+OR+edition+OR+Speicherplatz+OR+Ver%C3%B6ffentlichung%29+when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
-      "count7d": 42,
-      "count24h": 3,
+      "count7d": 43,
+      "count24h": 4,
       "publisherCount": 27,
       "capped": false,
       "series": [
-        {
-          "date": "2026-12-25",
-          "count": 2
-        },
         {
           "date": "2026-12-26",
           "count": 3
@@ -943,11 +951,11 @@
         },
         {
           "date": "2026-12-28",
-          "count": 10
+          "count": 9
         },
         {
           "date": "2026-12-29",
-          "count": 7
+          "count": 9
         },
         {
           "date": "2026-12-30",
@@ -955,37 +963,41 @@
         },
         {
           "date": "2026-12-31",
-          "count": 3
+          "count": 1
+        },
+        {
+          "date": "2027-01-01",
+          "count": 4
         }
       ],
       "items": [
         {
-          "title": "PS5 Pro kaufen im Dezember 2026: Ticker zur Verfügbarkeit und Preis der Konsole - GamePro",
+          "title": "GTA 6 verkauft sich laut Schätzung 65 Millionen Mal, ohne Rabatt im PlayStation Store - Martin Cid Magazine",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWjJtQ01ySHljZGNUR0VLQXZHV2lOdzByenJfbC1LblZqbmljVVN0S1J2MXdaOFhjZlJzS29rR2hTNC1lZVhHZGJnb3VmOGlxVXpPcmNadWFVOG1CY0xUTHpOT05qX0pYUUNUSTVuTlRDR2txTDdVTW5Qdl84TGUwLW5aU2N6VW4yS3FNejlfaW5hTUFHR25sUU9MN3YzeVVJcWZRb1I0SGxGUGRQcl9xU2tGdnVScEZPWGJLRkhR?oc=5",
+          "source": "Martin Cid Magazine",
+          "pubDate": "Fri, 01 Jan 2027 13:42:38 GMT"
+        },
+        {
+          "title": "PS5 Pro kaufen im Januar 2027: Ticker zur Verfügbarkeit und Preis der Konsole - GamePro",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbGdOZURNVjJGREtLMGdKbHh5TWRXTEswTl9PTlBFeVQ4NERha002X25ic1lCUjZFbG9NcGp3RmhfTHB4dlVXS1dkWmZYVUd3TVV0X3pZR3gwTGlSdzkzMks4dWxQcmlkZG5vdVhPZ3Buel8zRUJnRlY2NjlYek5GREI1ejJ1SEU?oc=5",
           "source": "GamePro",
-          "pubDate": "Thu, 31 Dec 2026 18:53:45 GMT"
+          "pubDate": "Fri, 01 Jan 2027 10:43:38 GMT"
+        },
+        {
+          "title": "Viele Innenräume könnten eine wichtige Rolle in GTA 6 Online spielen - EGW.News",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaC1Bc2xvcEhmNElRQnlvcU5IWlRVSllaYWpfZDJuNElZZ2hJVmF1Z3FQbDJWZlM5Z2M5SG4xRzZZTkc3S3M5cE5jeXNRVV9kNmxFRkVrOGRkQWpGemVkQnQ0a3Jyb1hRYXUtSEg5X1FST0N2VlJfNXNDam5mY2JSbF9pWUpHVjJnNzhETGVSWVRZOVM2d0Rj?oc=5",
+          "source": "EGW.News",
+          "pubDate": "Fri, 01 Jan 2027 10:39:58 GMT"
         },
         {
           "title": "PS5 günstig kaufen im Dezember 2026: Ticker zu Preis und Verfügbarkeit von Disc/Digital Edition - GamePro",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VdWthR0xEbXFOR2QycnZ5RUZjWkE5OXNOaWdQZ043VEFub0FlMFlFdS0zN0ZESlgtRVFEbFZWM3Bkd2xTcHRfQTZKV090TzhBVUwzZVUyejh3UGNZLU56TUpURnpyZXFpdTQ0S0dlM2k5RTFx?oc=5",
           "source": "GamePro",
-          "pubDate": "Thu, 31 Dec 2026 17:26:50 GMT"
-        },
-        {
-          "title": "GTA VI: Laut Analysten 2,5 Millionen Verkäufe in der Weihnachtswoche - DVD-Forum.at",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85Y0NGbkUwSXZ5OC04b3ZCS3dGanBTWHpQeVVqNFo2NGFEZVlkQzZjbkRUb1Faa0REbVZNRW1DX21FZmJUUkIzT2RkcFEzYWp5NWhrRE1qck5QSVhPSWxLMHFMdmJTM0o4RVdJYnp4MlpMRlFW?oc=5",
-          "source": "DVD-Forum.at",
-          "pubDate": "Thu, 31 Dec 2026 05:45:44 GMT"
-        },
-        {
-          "title": "Eine Grand Theft Auto VI-Modifikation ermöglicht es, mit einem Shuttle aus dem Weltraum nach Vice City zu fliegen. - GameGPU",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVFpUjJPQWZocGt0YUVtSTI0ZFdXQjZyVGZ4WmNEWjlUVnRyaF9QdXVhdEkybmRjYkNaUklTbGowc2wzRldpdDFpUTZxN0VzcUx0TVJFM0ltN0JSNDZucW14Z1A1TXlqaUI3SG8xUGU4bFcwR0EwVFNMeTB4MEJGbmFxcjljVlVjZ2t1SnZsUW4xMHhWd3RyQXA3VHo0WThmbGhneGtVZVpCMFNUTE9hWkZFeTZUakJLM0htU1VrbUN3c0U?oc=5",
-          "source": "GameGPU",
-          "pubDate": "Wed, 30 Dec 2026 21:10:01 GMT"
+          "pubDate": "Fri, 01 Jan 2027 10:12:06 GMT"
         }
       ],
       "status": "ok",
-      "updated": "2026-12-31T22:53:43.753Z",
+      "updated": "2027-01-01T14:01:30.924Z",
       "history": [
         {
           "date": "2026-11-03",
@@ -1222,6 +1234,10 @@
         {
           "date": "2026-12-31",
           "count": 3
+        },
+        {
+          "date": "2027-01-01",
+          "count": 4
         }
       ]
     }
@@ -2218,6 +2234,13 @@
       "at": "2026-12-31T22:53:43.749Z",
       "version": "hype-v1",
       "score": 89,
+      "coverage": 1,
+      "signature": "news"
+    },
+    {
+      "at": "2027-01-01T14:01:30.919Z",
+      "version": "hype-v1",
+      "score": 66,
       "coverage": 1,
       "signature": "news"
     }
